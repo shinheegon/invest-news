@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T13:19:57+09:00",
+ "updatedAt": "2026-11-29T03:31:31+09:00",
  "cases": [
   {
    "name": "GRT(900290)",
@@ -72244,6 +72244,148 @@
    "theme": "AI반도체설계(팹리스/IP)",
    "status": "pending",
    "checks": []
+  },
+  {
+   "name": "넥사다이내믹스(351320)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-11-29",
+   "signals": [
+    "buried-contract-rebound",
+    "755억AI서버추가수주",
+    "74일째가격무반응"
+   ],
+   "theme": "AI서버/데이터센터 장비",
+   "status": "pending",
+   "checks": [],
+   "convScore": 4,
+   "convTier": "mid",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "⚠️열세테마",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-11-29"
+  },
+  {
+   "name": "파두(440110)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-11-29",
+   "signals": [
+    "구체촉발재",
+    "253억신규SSD컨트롤러계약",
+    "매출대비22%"
+   ],
+   "theme": "AI반도체설계(팹리스/IP)",
+   "status": "pending",
+   "checks": [],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "승세테마",
+    "구체촉발재"
+   ],
+   "convStampedAt": "2026-11-29"
+  },
+  {
+   "name": "아이엘(307180)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-11-29",
+   "signals": [
+    "XYNOVA독점계약",
+    "11/27+14.53%이미반응",
+    "후발진입경고"
+   ],
+   "theme": "로봇/피지컬AI",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "대동기어(008830)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-11-29",
+   "signals": [
+    "中JV추진",
+    "11/10+13.34%이미반응",
+    "후발진입경고"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "세미파이브(490470)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-11-29",
+   "signals": [
+    "11/17+21%이미반응",
+    "후발진입경고"
+   ],
+   "theme": "AI반도체설계(팹리스/IP)",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "한국피아이엠(448970)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-11-29",
+   "signals": [
+    "theme-first-only",
+    "구체재료미확인",
+    "후발진입경고"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "자람테크놀로지(389020)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-11-29",
+   "signals": [
+    "theme-first-only",
+    "구체재료미확인",
+    "후발진입경고"
+   ],
+   "theme": "AI반도체설계(팹리스/IP)",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "라온로보틱스(232680)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-11-29",
+   "signals": [
+    "반도체로봇팹테마동반급등",
+    "구체재료미확인",
+    "후발진입경고"
+   ],
+   "theme": "반도체 공장 로봇팹 전환",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "제닉스로보틱스(381620)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-11-29",
+   "signals": [
+    "반도체로봇팹테마동반급등",
+    "구체재료미확인",
+    "후발진입경고"
+   ],
+   "theme": "반도체 공장 로봇팹 전환",
+   "status": "pending",
+   "checks": []
   }
  ],
  "stats": {
@@ -72253,8 +72395,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 411,
-  "total": 798,
+  "pending": 420,
+  "total": 807,
   "byType": {
    "leading": {
     "verified": 163,
