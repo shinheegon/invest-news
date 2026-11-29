@@ -1,96 +1,22 @@
 {
-  "updatedAt": "2026-11-29T12:08:00+09:00",
+  "updatedAt": "2026-11-30T03:50:00+09:00",
   "session": "AM",
-  "note": "11/29(일) AM 재갱신 — 한국·미국 모두 휴장(주말)이라 신규 종가는 없음. 지수·환율은 11/27(금) 확정치 유지. VIX는 11/27 확정 종가로 갱신(23.81, 전일 대비 추가 하락). 다음 거래일은 한국·미국 모두 11/30(월). 투자권유 아님.",
-  "stock_fng": {
-    "value": 9,
-    "label": "Extreme Fear",
-    "source": "https://www.benzinga.com/markets/market-summary/26/11/63665601/dow-gains-over-150-points-but-nasdaq-settles-lower-investor-sentiment-improves-fear-greed-index-remains-in-extreme-fear-zone"
-  },
+  "note": "11/30(월) AM — 한국·미국 모두 오늘 거래 재개(월요일). 이 시각 기준 최신 확정 종가는 여전히 11/27(금) 반일장(美)·정규장(韓)이며, 오늘 한국장 개장(09:00) 전 수치다. 공포탐욕지수는 11/29(일) 25(Fear)로 전주 10(Extreme Fear)에서 개선. 금값은 달러약세 속 소폭 하락. 투자권유 아님.",
+  "stock_fng": { "value": 25, "label": "Fear", "source": "https://palmafutures.substack.com/p/sunday-post-recap-and-week-ahead-895" },
   "indices": [
-    {
-      "name": "코스피",
-      "value": "4,915.68",
-      "change": "+4.34%(+204.47p, 11/27 확정 종가·주말 변동없음)",
-      "source": "https://www.yna.co.kr/view/AKR20261127120451008"
-    },
-    {
-      "name": "코스닥",
-      "value": "708.99",
-      "change": "+8.13%(+53.28p, 11/27 확정 종가·주말 변동없음)",
-      "source": "https://www.hankyung.com/article/202611275241i"
-    },
-    {
-      "name": "다우존스",
-      "value": "50,774.94",
-      "change": "+1.18%(11/27 반일장 확정, 주간 +5.5%·2022년 10월 이후 최대 주간상승)",
-      "source": "https://247wallst.com/investing/2026/11/28/the-dow-jones-just-had-its-best-week-since-october-2022/"
-    },
-    {
-      "name": "S&P 500",
-      "value": "7,298.34",
-      "change": "+1.61%(11/27 반일장 확정, 주간 +5.6%)",
-      "source": "https://www.newspim.com/news/view/20261128000012"
-    },
-    {
-      "name": "나스닥",
-      "value": "24,129.50",
-      "change": "+2.31%(11/27 반일장 확정, 주간 +6.7%)",
-      "source": "https://www.fnnews.com/news/202611280329020279"
-    },
-    {
-      "name": "VIX",
-      "value": "23.81",
-      "change": "-11.16%(11/27 확정 종가, 전일 26.80에서 추가 급락)",
-      "source": "https://247wallst.com/investing/2026/11/28/the-dow-jones-just-had-its-best-week-since-october-2022/"
-    },
-    {
-      "name": "美 10년물",
-      "value": "4.88%",
-      "change": "+8.8bp(11/27, 증시 급등에 금리 재평가)",
-      "source": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447053"
-    },
-    {
-      "name": "달러인덱스(DXY)",
-      "value": "103.82",
-      "change": "0(11/27 저녁 기준 횡보·주말 변동없음)",
-      "source": "https://www.tokenpost.kr/news/economy/445501"
-    },
-    {
-      "name": "원/달러",
-      "value": "1,337.90",
-      "change": "-4.8원(11/27 15:30 기준가, 증시 반등·월말 네고에 하락·주말 변동없음)",
-      "source": "https://www.yna.co.kr/view/AKR20261127077500008"
-    },
-    {
-      "name": "美 기준금리",
-      "value": "3.75~4.00%",
-      "change": "0(유효금리 3.88%) · 12월 FOMC(12/8~9) 25bp 인상 확률 ~95%(50bp 인상 확률도 13.5%로 상승) — 10월 PCE 3.8%(근원 3.3%)로 재가속",
-      "source": "https://unbiasedheadlines.com/article/fed-enters-dec-8-9-meeting-with-inflation-at-38-and-markets-pricing-95-odds"
-    },
-    {
-      "name": "한국 기준금리",
-      "value": "3.25%",
-      "change": "0(11/26 금통위 3.00%→3.25% 인상 후 유지, 올해 3번째 인상)",
-      "source": "https://www.news1.kr/economy/trend/6366779"
-    },
-    {
-      "name": "美 CPI",
-      "value": "2.8%(10월 근원 CPI)",
-      "change": "Fed 선호 PCE는 3.8%(근원 3.3%)로 재가속 — 10월 헤드라인CPI는 정부shutdown 데이터공백으로 발표 지연",
-      "source": "https://unbiasedheadlines.com/article/fed-enters-dec-8-9-meeting-with-inflation-at-38-and-markets-pricing-95-odds"
-    },
-    {
-      "name": "韓 CPI",
-      "value": "2.8%",
-      "change": "0(10월 확정치) · 11월 수치는 12/1(월) 발표 예정",
-      "source": "https://www.hankyung.com/article/2026112332227"
-    },
-    {
-      "name": "금(Gold)",
-      "value": "3,678.10",
-      "change": "+0.6%(최근 반등, 연중 고점 대비 약 30~33% 하락 구간에서 월가 바닥론 확산)",
-      "source": "https://www.hankyung.com/article/2026112753341"
-    }
+    { "name": "코스피", "value": "4,915.68", "change": "+4.34%(+204.47p, 11/27 확정 종가·오늘 09:00 개장 예정)", "source": "https://www.yna.co.kr/view/AKR20261127120451008" },
+    { "name": "코스닥", "value": "708.99", "change": "+8.13%(+53.28p, 11/27 확정 종가·오늘 개장 예정)", "source": "https://www.hankyung.com/article/202611275241i" },
+    { "name": "다우존스", "value": "50,774.94", "change": "+1.18%(11/27 반일장 확정, 주간 +5.5%·2022년 10월 이후 최대 주간상승)", "source": "https://247wallst.com/investing/2026/11/28/the-dow-jones-just-had-its-best-week-since-october-2022/" },
+    { "name": "S&P 500", "value": "7,298.34", "change": "+1.61%(11/27 반일장 확정, 주간 +5.6%)", "source": "https://www.newspim.com/news/view/20261128000012" },
+    { "name": "나스닥", "value": "24,129.50", "change": "+2.31%(11/27 반일장 확정, 주간 +6.7%)", "source": "https://www.fnnews.com/news/202611280329020279" },
+    { "name": "VIX", "value": "23.81", "change": "-11.16%(11/27 확정 종가, 주말 변동없음)", "source": "https://247wallst.com/investing/2026/11/28/the-dow-jones-just-had-its-best-week-since-october-2022/" },
+    { "name": "美 10년물", "value": "4.88%", "change": "+8.8bp(11/27, 증시 급등에 금리 재평가)", "source": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447053" },
+    { "name": "달러인덱스(DXY)", "value": "103.82", "change": "0(11/27 저녁 기준 횡보)", "source": "https://www.tokenpost.kr/news/economy/445501" },
+    { "name": "원/달러", "value": "1,337.90", "change": "-4.8원(11/27 15:30 기준가, 월말 네고물량에 하락)", "source": "https://www.yna.co.kr/view/AKR20261127077500008" },
+    { "name": "美 기준금리", "value": "3.75~4.00%", "change": "0(유효 3.88%) · 12월 FOMC(12/8~9) 25bp 인상 확률 ~99.8%(일부 50bp 가능성도 거론) — 10월 PCE 3.8%(근원 3.3%) 재가속", "source": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112923422585779a1f309431_1" },
+    { "name": "한국 기준금리", "value": "3.25%", "change": "0(11/26 금통위 3.00%→3.25% 인상 후 유지, 올해 3번째 인상)", "source": "https://www.news1.kr/economy/trend/6366779" },
+    { "name": "美 CPI", "value": "2.8%(10월 근원 CPI)", "change": "Fed 선호 PCE는 3.8%(근원 3.3%)로 재가속", "source": "https://www.fnnews.com/news/202611271008447276" },
+    { "name": "韓 CPI", "value": "2.8%", "change": "0(10월 확정치) · 11월 수치는 12/1(화) 발표 예정", "source": "https://www.hankyung.com/article/2026112332227" },
+    { "name": "금(Gold)", "value": "3,656", "change": "-0.6%(11/29 아시아시간 기준, 달러 약세 속 전주 대비 소폭 하락)", "source": "https://www.thekorean.today/62455" }
   ]
 }

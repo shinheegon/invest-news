@@ -1451,6 +1451,18 @@
   "현대차(005380)": {
    "articles": [
     {
+     "date": "2026-11-30",
+     "source": "연합인포맥스",
+     "title": "국민성장펀드, 현대차 새만금 등 5건 4.3조 지원",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447086"
+    },
+    {
+     "date": "2026-11-30",
+     "source": "연합뉴스·경제",
+     "title": "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원",
+     "link": "https://www.yna.co.kr/view/AKR20261128036900002"
+    },
+    {
      "date": "2026-11-29",
      "source": "한국경제·경제",
      "title": "\"한때 100만대 넘게 팔았는데\"…현대차, 중국서 다시 승부수 [최수진의 모빌리티톡]",
@@ -2157,18 +2169,6 @@
      "source": "한국경제·경제",
      "title": "\"랜드로버 노렸다\" 극찬 쏟아졌는데…현대차 내부 뒤집은 '車' [최수진의 모빌리티톡]",
      "link": "https://www.hankyung.com/article/202610081261g"
-    },
-    {
-     "date": "2026-10-09",
-     "source": "연합뉴스·경제",
-     "title": "[특징주] 현대차·기아, '원화 강세' 실적 우려에 연이틀 하락세(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261008050351008"
-    },
-    {
-     "date": "2026-10-09",
-     "source": "연합뉴스·경제",
-     "title": "[시승기] 강인하지만 부드럽다…현대차 '디 올 뉴 투싼'",
-     "link": "https://www.yna.co.kr/view/AKR20261008179100003"
     }
    ]
   },
@@ -3666,6 +3666,12 @@
   },
   "두산(000150)": {
    "articles": [
+    {
+     "date": "2026-11-30",
+     "source": "연합뉴스·경제",
+     "title": "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원",
+     "link": "https://www.yna.co.kr/view/AKR20261128036900002"
+    },
     {
      "date": "2026-11-28",
      "source": "연합인포맥스",
@@ -6193,6 +6199,12 @@
   "엔비디아(NVDA)": {
    "articles": [
     {
+     "date": "2026-11-30",
+     "source": "뉴시스·경제",
+     "title": "젠슨 황 돌아왔지만…엔비디아 간판 행사 기조연설은 불투명",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887564"
+    },
+    {
      "date": "2026-11-28",
      "source": "한국경제·경제",
      "title": "엔비디아와 트럼프의 국가자본주의(Nvidia and Trump's State Capitalism) [이번주 WSJ]",
@@ -6905,12 +6917,6 @@
      "source": "한국경제·증권",
      "title": "젠슨 황 없는 엔비디아 \"고객사 자금지원, 좀 더 면밀하게 살펴볼 것\" [어닝콜 전문]",
      "link": "https://www.hankyung.com/article/202611183431i"
-    },
-    {
-     "date": "2026-11-18",
-     "source": "한국경제·증권",
-     "title": "월가 \"엔비디아 AI 반도체 수요 건재\"…\"아직 신중해야\" 의견도",
-     "link": "https://www.hankyung.com/article/202611183378i"
     }
    ]
   },
@@ -9329,6 +9335,12 @@
   "메타(META)": {
    "articles": [
     {
+     "date": "2026-11-30",
+     "source": "파이낸셜·증권",
+     "title": "'AI 비서' 생태계에 베팅…메타·앤스로픽 40% 가까이 투자 [이런 펀드 어때요?]",
+     "link": "https://www.fnnews.com/news/202611291800061870"
+    },
+    {
      "date": "2026-11-18",
      "source": "한국경제·경제",
      "title": "아마존·구글·메타 반대해도…美, 중국산 데이터센터 장비 막는다",
@@ -10890,6 +10902,12 @@
   },
   "한미반도체(042700)": {
    "articles": [
+    {
+     "date": "2026-11-30",
+     "source": "etoday.co.kr",
+     "title": "- 한미반도체(042700): 11/30 SK하이닉스로부터 HBM 기술혁신·안정적 양산 지원 공로로 감사패를 받았다 — 2015년부터 이어진 TC본더 협력으로 1",
+     "link": "https://www.etoday.co.kr/news/view/2642321"
+    },
     {
      "date": "2026-11-29",
      "source": "newspim.com",
@@ -12722,6 +12740,12 @@
   },
   "대한항공(003490)": {
    "articles": [
+    {
+     "date": "2026-11-30",
+     "source": "연합뉴스·경제",
+     "title": "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원",
+     "link": "https://www.yna.co.kr/view/AKR20261128036900002"
+    },
     {
      "date": "2026-11-26",
      "source": "한국경제·경제",
@@ -30857,6 +30881,18 @@
   "SK(034730)": {
    "articles": [
     {
+     "date": "2026-11-30",
+     "source": "한국경제·경제",
+     "title": "SK, 'K-AI 얼라이언스' 구상…100조 규모 AI생태계 구축",
+     "link": "https://www.hankyung.com/article/2026112972601"
+    },
+    {
+     "date": "2026-11-30",
+     "source": "연합뉴스·경제",
+     "title": "SK 사회적가치연구원, 사회연대경제 활성화 공로 대통령표창",
+     "link": "https://www.yna.co.kr/view/AKR20261129029400003"
+    },
+    {
      "date": "2026-11-29",
      "source": "연합인포맥스",
      "title": "SK AI위원회, K-AI 얼라이언스 '100개사·100조원' 생태계로 키운다",
@@ -31563,18 +31599,6 @@
      "source": "한국경제·경제",
      "title": "'쿠팡, 美 로비 천문학적' 논란에…\"삼성·SK 보다 적다\" 반박",
      "link": "https://www.hankyung.com/article/202607169566i"
-    },
-    {
-     "date": "2026-07-16",
-     "source": "MarketWatch",
-     "title": "Turbo-charged SK Hynix volatility shows no sign of abating as AI euphoria swings to fatigue",
-     "link": "https://www.marketwatch.com/story/turbo-charged-sk-hynix-volatility-shows-no-sign-of-abating-as-ai-euphoria-swings-to-fatigue-f5a5b95b?mod=mw_rss_topstories"
-    },
-    {
-     "date": "2026-07-15",
-     "source": "연합뉴스·경제",
-     "title": "충남도, 삼성·SK 투자 뒷받침…인허가부터 전력·용수 지원",
-     "link": "https://www.yna.co.kr/view/AKR20260715154100063"
     }
    ]
   },
@@ -43811,6 +43835,12 @@
   "대상(001680)": {
    "articles": [
     {
+     "date": "2026-11-30",
+     "source": "연합뉴스·경제",
+     "title": "[게시판] 행안부, '재난 피해자 보험청구 혁신' 성과로 적극행정 대상",
+     "link": "https://www.yna.co.kr/view/AKR20261129021700530"
+    },
+    {
      "date": "2026-11-29",
      "source": "뉴시스·경제",
      "title": "과세 대상 1주택자 53%↑…세액은 두 배 넘어 '역대 최대'[날아든 종부세①]",
@@ -44523,12 +44553,6 @@
      "source": "연합뉴스·경제",
      "title": "삼성물산 패션, 신규 고객 대상 '멤버십 위크'…\"최대 20% 할인\"",
      "link": "https://www.yna.co.kr/view/AKR20261023053100030"
-    },
-    {
-     "date": "2026-10-23",
-     "source": "연합뉴스·경제",
-     "title": "남양유업, B2B 고객사 대상 유제품 활용 레시피 시연회",
-     "link": "https://www.yna.co.kr/view/AKR20261023029000030"
     }
    ]
   },
@@ -51012,6 +51036,12 @@
   },
   "GS(078930)": {
    "articles": [
+    {
+     "date": "2026-11-30",
+     "source": "한국경제·경제",
+     "title": "GS, 15조 데이터센터 첫삽…허태수 \"글로벌 AI허브로\"",
+     "link": "https://www.hankyung.com/article/2026112972551"
+    },
     {
      "date": "2026-11-29",
      "source": "한국경제·경제",
@@ -65129,6 +65159,12 @@
   "빙그레(005180)": {
    "articles": [
     {
+     "date": "2026-11-30",
+     "source": "한국경제·증권",
+     "title": "항공사는 날고 빙그레는 녹았다…엇갈린 4분기 실적 전망치",
+     "link": "https://www.hankyung.com/article/202611296950i"
+    },
+    {
      "date": "2026-11-21",
      "source": "한국경제·경제",
      "title": "빙그레 '클린라벨' 출시…고급 아이스크림 공략",
@@ -65708,6 +65744,12 @@
   },
   "현대글로비스(086280)": {
    "articles": [
+    {
+     "date": "2026-11-30",
+     "source": "한국경제·경제",
+     "title": "현대글로비스, 車 1만대 싣는 '세계 최대 운반선' 투입",
+     "link": "https://www.hankyung.com/article/2026112972561"
+    },
     {
      "date": "2026-11-29",
      "source": "연합뉴스·경제",
@@ -68523,6 +68565,18 @@
   "국민연금": {
    "articles": [
     {
+     "date": "2026-11-30",
+     "source": "한국경제·증권",
+     "title": "내 노후자금 어쩌나…\"국민연금, 석 달 만에 202조 날아갔다\"",
+     "link": "https://www.hankyung.com/article/2026112974877"
+    },
+    {
+     "date": "2026-11-30",
+     "source": "뉴시스·경제",
+     "title": "국민연금 202조 수익 날아갔다…경제 전문가 \"더 심각한 상황 올 수도\"",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887666"
+    },
+    {
      "date": "2026-11-28",
      "source": "연합인포맥스",
      "title": "국민연금 3분기말 운용수익률 13.28%…적립금 200조 급감",
@@ -69229,18 +69283,6 @@
      "source": "아시아경제",
      "title": "\"신입생 매년 들어와 수요 탄탄\" 국민연금도 투자…'큰 손'이 1조 쏟아부은 대학기숙사",
      "link": "https://view.asiae.co.kr/article/2026090314112917781"
-    },
-    {
-     "date": "2026-09-04",
-     "source": "연합뉴스·경제",
-     "title": "국민연금, 하반기 신입직원 90명 채용…'MZ 면접관' 도입",
-     "link": "https://www.yna.co.kr/view/AKR20260904046300530"
-    },
-    {
-     "date": "2026-09-02",
-     "source": "연합뉴스·경제",
-     "title": "경총, 국민연금 개선방안 제시…\"기여한 만큼 보장받아야\"",
-     "link": "https://www.yna.co.kr/view/AKR20260902093200003"
     }
    ]
   },
@@ -77999,6 +78041,12 @@
   "한전(015760)": {
    "articles": [
     {
+     "date": "2026-11-30",
+     "source": "뉴시스·경제",
+     "title": "한전, 굿 인플루언서 어워즈 수상…에너지 공공기관 최초",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887593"
+    },
+    {
      "date": "2026-11-28",
      "source": "뉴시스·경제",
      "title": "전봇대 오르는 구렁이 막아라…한전, '뱀 정전 위험지도' 만든다",
@@ -80243,7 +80291,17 @@
      "link": "https://www.fnnews.com/news/202611271508001342"
     }
    ]
+  },
+  "SK온": {
+   "articles": [
+    {
+     "date": "2026-11-30",
+     "source": "한국경제·경제",
+     "title": "SK온·SK이노, 헝가리서 발달장애인 음악축제",
+     "link": "https://www.hankyung.com/article/2026112972211"
+    }
+   ]
   }
  },
- "updatedAt": "2026-11-29T11:55:15+09:00"
+ "updatedAt": "2026-11-30T03:38:13+09:00"
 }

@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-11-29T11:56:05+09:00",
+ "updatedAt": "2026-11-30T03:39:42+09:00",
  "note": "원본 헤드라인의 반복 언급을 탐지한 조사 후보이며 투자권유가 아니다. 동일 기사 재실행은 한 번만 집계하고, 순수 악재 반복과 모호한 회사명은 제외한다.",
  "window": 30,
- "corpusToday": 597,
- "trackedCompanies": 603,
+ "corpusToday": 479,
+ "trackedCompanies": 597,
  "companies": [
   {
    "code": "001510",
@@ -11,13 +11,13 @@
    "market": "KOSPI",
    "cap": 3694,
    "total": 18,
-   "recent": 8,
+   "recent": 4,
    "activeDays": 11,
    "firstSeen": "2026-11-04",
    "lastSeen": "2026-11-29",
-   "score": 52.1,
+   "score": 32.7,
    "riskMentions": 0,
-   "catalystMentions": 1,
+   "catalystMentions": 0,
    "samples": [
     {
      "date": "2026-11-29",
@@ -34,16 +34,44 @@
    ]
   },
   {
+   "code": "267980",
+   "name": "매일유업",
+   "market": "KOSDAQ",
+   "cap": 2640,
+   "total": 8,
+   "recent": 3,
+   "activeDays": 6,
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-11-30",
+   "score": 22.7,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-11-30",
+     "title": "[신상잇슈] 농심 '불오징어집'·매일유업 '따옴 유기농 아기상어'"
+    },
+    {
+     "date": "2026-11-29",
+     "title": "[신상잇슈] 농심 '불오징어집'·매일유업 '따옴 유기농 아기상어'"
+    },
+    {
+     "date": "2026-11-28",
+     "title": "[신상잇슈] 농심 '불오징어집'·매일유업 '따옴 유기농 아기상어'"
+    }
+   ]
+  },
+  {
    "code": "001290",
    "name": "상상인증권",
    "market": "KOSPI",
    "cap": 834,
-   "total": 8,
-   "recent": 4,
-   "activeDays": 6,
-   "firstSeen": "2026-10-31",
+   "total": 7,
+   "recent": 3,
+   "activeDays": 5,
+   "firstSeen": "2026-11-17",
    "lastSeen": "2026-11-29",
-   "score": 27.5,
+   "score": 21.2,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
@@ -58,90 +86,6 @@
     {
      "date": "2026-11-28",
      "title": "[게시판] 상상인증권 주원 대표이사, '사람 살리는 금융' 캠페인 동참"
-    }
-   ]
-  },
-  {
-   "code": "040300",
-   "name": "YTN",
-   "market": "KOSDAQ",
-   "cap": 953,
-   "total": 4,
-   "recent": 3,
-   "activeDays": 3,
-   "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-28",
-   "score": 18.6,
-   "riskMentions": 0,
-   "catalystMentions": 3,
-   "samples": [
-    {
-     "date": "2026-11-28",
-     "title": "유진그룹 \"YTN 인수 의혹 허위\"…뉴스타파 상대 손배소 예고"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "유진그룹, YTN 인수 개입 의혹 전면 부인…\"허위 보도 법적 대응\""
-    },
-    {
-     "date": "2026-11-27",
-     "title": "유진그룹, YTN 인수 개입 의혹 부인…뉴스타파에 법적 대응 예고"
-    }
-   ]
-  },
-  {
-   "code": "016610",
-   "name": "DB증권",
-   "market": "KOSPI",
-   "cap": 3387,
-   "total": 7,
-   "recent": 2,
-   "activeDays": 6,
-   "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-28",
-   "score": 18.3,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-11-28",
-     "title": "[인사] DB증권"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "[인사] DB증권"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "DB증권·솔라나 재단, 부산서 블록체인 해커톤 개최…토큰증권 사업모델 발굴"
-    }
-   ]
-  },
-  {
-   "code": "034830",
-   "name": "한국토지신탁",
-   "market": "KOSPI",
-   "cap": 2439,
-   "total": 5,
-   "recent": 2,
-   "activeDays": 5,
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-11-28",
-   "score": 17.3,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-11-28",
-     "title": "마포로1구역 25지구 재개발 한국토지신탁과 신탁방식으로 추진"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "마포로1구역 25지구 재개발 한국토지신탁과 신탁방식으로 추진"
-    },
-    {
-     "date": "2026-11-21",
-     "title": "수원 매탄1구역, 한국토지신탁 사업시행자 지정…488가구로 탈바꿈"
     }
    ]
   },
@@ -174,34 +118,6 @@
    ]
   },
   {
-   "code": "267980",
-   "name": "매일유업",
-   "market": "KOSDAQ",
-   "cap": 2640,
-   "total": 7,
-   "recent": 2,
-   "activeDays": 5,
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-11-29",
-   "score": 16.3,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-11-29",
-     "title": "[신상잇슈] 농심 '불오징어집'·매일유업 '따옴 유기농 아기상어'"
-    },
-    {
-     "date": "2026-11-28",
-     "title": "[신상잇슈] 농심 '불오징어집'·매일유업 '따옴 유기농 아기상어'"
-    },
-    {
-     "date": "2026-11-24",
-     "title": "매일유업, 61억원 규모 자기주식 소각 결정"
-    }
-   ]
-  },
-  {
    "code": "468530",
    "name": "프로티나",
    "market": "KOSDAQ",
@@ -226,158 +142,6 @@
     {
      "date": "2026-11-25",
      "title": "프로티나, 해외 4개사와 AI 항체 검증 협력 논의…연내 후속 미팅 추진"
-    }
-   ]
-  },
-  {
-   "code": "016250",
-   "name": "SGC E&C",
-   "market": "KOSDAQ",
-   "cap": 510,
-   "total": 3,
-   "recent": 2,
-   "activeDays": 3,
-   "firstSeen": "2026-11-05",
-   "lastSeen": "2026-11-28",
-   "score": 14.2,
-   "riskMentions": 0,
-   "catalystMentions": 2,
-   "samples": [
-    {
-     "date": "2026-11-28",
-     "title": "SGC E&C, 1200억원 규모 용인 반도체 캠퍼스 신축 수주"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "SGC E&C, 1200억원 규모 용인 반도체 캠퍼스 신축 수주"
-    },
-    {
-     "date": "2026-11-05",
-     "title": "SGC E&C 이희송 부사장, 해외건설 공로 동탑산업훈장"
-    }
-   ]
-  },
-  {
-   "code": "253450",
-   "name": "스튜디오드래곤",
-   "market": "KOSDAQ",
-   "cap": 10806,
-   "total": 8,
-   "recent": 2,
-   "activeDays": 4,
-   "firstSeen": "2026-11-06",
-   "lastSeen": "2026-11-27",
-   "score": 13.8,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-11-27",
-     "title": "\"스튜디오드래곤, 中 시장 재개방 준비된 기업…목표가↑\"-대신"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "\"中 시장 재개방 수혜 기대…스튜디오드래곤 목표가 29%↑\""
-    },
-    {
-     "date": "2026-11-26",
-     "title": "\"스튜디오드래곤, 中 시장 재개방 준비된 기업…목표가↑\"-대신"
-    }
-   ]
-  },
-  {
-   "code": "330590",
-   "name": "롯데리츠",
-   "market": "KOSPI",
-   "cap": 10114,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-11-27",
-   "lastSeen": "2026-11-28",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-11-28",
-     "title": "금리 인상에 롯데리츠 목표가 14% 하향…\"호텔 임대수익이 방어\""
-    },
-    {
-     "date": "2026-11-27",
-     "title": "금리 인상에 롯데리츠 목표가 14% 하향…\"호텔 임대수익이 방어\""
-    }
-   ]
-  },
-  {
-   "code": "351320",
-   "name": "넥사다이내믹스",
-   "market": "KOSDAQ",
-   "cap": 2094,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-11-27",
-   "lastSeen": "2026-11-28",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 2,
-   "samples": [
-    {
-     "date": "2026-11-28",
-     "title": "넥사다이내믹스, AI 서버 755억 추가 수주…하반기 누적 1000억 넘어"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "넥사다이내믹스, AI 서버 755억 추가 수주…하반기 누적 1000억 넘어"
-    }
-   ]
-  },
-  {
-   "code": "115180",
-   "name": "큐리언트",
-   "market": "KOSDAQ",
-   "cap": 4568,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-11-27",
-   "lastSeen": "2026-11-28",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-11-28",
-     "title": "큐리언트, 유증 초과 청약에 '급등'…\"다음은 지수편입\" [종목+]"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "큐리언트, 유증 초과 청약에 '급등'…\"다음은 지수편입\" [종목+]"
-    }
-   ]
-  },
-  {
-   "code": "451800",
-   "name": "한화리츠",
-   "market": "KOSPI",
-   "cap": 8019,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-11-27",
-   "lastSeen": "2026-11-28",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-11-28",
-     "title": "한화리츠, 한화손보 서소문 사옥 815억에 매입 추진…총자산 2.2조 전망"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "한화리츠, 한화손보 서소문 사옥 815억원에 매입 추진"
     }
    ]
   },
