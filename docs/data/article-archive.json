@@ -734,6 +734,12 @@
     },
     {
      "date": "2026-11-29",
+     "source": "연합인포맥스",
+     "title": "삼성전자, CES 2027서 자체 개발 휴머노이드 첫 공개",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447080"
+    },
+    {
+     "date": "2026-11-29",
      "source": "digitalfocus.news",
      "title": "- 삼성전자(005930): 2027년 HBM 공급물량·가격 협상을 이미 완료(완판)했다고 밝혔다. Gb당 추정 가격은 $4.5로 마이크론·SK하이닉스보다 최대 ",
      "link": "https://www.digitalfocus.news/news/articleView.html?idxno=24709"
@@ -1439,17 +1445,17 @@
      "source": "아시아경제",
      "title": "\"삼성전자 40% 빠졌는데 반전 온다?\"…증권가서 나온 '파격 전망'",
      "link": "https://view.asiae.co.kr/article/2026110409443712225"
-    },
-    {
-     "date": "2026-11-04",
-     "source": "아시아경제",
-     "title": "\"삼성전자 19만원·SK하이닉스 90만원\"…반도체 조정장 속 하방 시나리오 제시한 전문가",
-     "link": "https://view.asiae.co.kr/article/2026110315465494573"
     }
    ]
   },
   "현대차(005380)": {
    "articles": [
+    {
+     "date": "2026-11-29",
+     "source": "한국경제·경제",
+     "title": "\"한때 100만대 넘게 팔았는데\"…현대차, 중국서 다시 승부수 [최수진의 모빌리티톡]",
+     "link": "https://www.hankyung.com/article/202611275204g"
+    },
     {
      "date": "2026-11-28",
      "source": "한국경제·경제",
@@ -2163,12 +2169,6 @@
      "source": "연합뉴스·경제",
      "title": "[시승기] 강인하지만 부드럽다…현대차 '디 올 뉴 투싼'",
      "link": "https://www.yna.co.kr/view/AKR20261008179100003"
-    },
-    {
-     "date": "2026-10-08",
-     "source": "연합뉴스·경제",
-     "title": "[특징주] 현대차·기아, '원화 강세' 실적 우려에 연이틀 하락세",
-     "link": "https://www.yna.co.kr/view/AKR20261008050300008"
     }
    ]
   },
@@ -18489,6 +18489,12 @@
   "LG전자(066570)": {
    "articles": [
     {
+     "date": "2026-11-29",
+     "source": "연합뉴스·경제",
+     "title": "LG전자, 멕시코 대학에 브랜드 체험공간 마련",
+     "link": "https://www.yna.co.kr/view/AKR20261129021800003"
+    },
+    {
      "date": "2026-11-28",
      "source": "한국경제·경제",
      "title": "[단독] 조주완 LG전자 전 사장, 부산대 초대 AX융합연구원장 선임",
@@ -19201,12 +19207,6 @@
      "source": "한국경제·경제",
      "title": "LG전자, 제주 히트펌프 보급 1위 사업자 선정",
      "link": "https://www.hankyung.com/article/2026080201051"
-    },
-    {
-     "date": "2026-08-02",
-     "source": "한국경제·경제",
-     "title": "LG전자 '모듈러 주택' 홈쇼핑에서 판다",
-     "link": "https://www.hankyung.com/article/2026080202191"
     }
    ]
   },
@@ -23628,6 +23628,12 @@
   },
   "농협은행": {
    "articles": [
+    {
+     "date": "2026-11-29",
+     "source": "연합뉴스·경제",
+     "title": "농협은행, 내년 경영전략 확정…AI 은행·슈퍼플랫폼 추진",
+     "link": "https://www.yna.co.kr/view/AKR20261128051400002"
+    },
     {
      "date": "2026-11-27",
      "source": "연합뉴스·경제",
@@ -30851,6 +30857,24 @@
   "SK(034730)": {
    "articles": [
     {
+     "date": "2026-11-29",
+     "source": "연합인포맥스",
+     "title": "SK AI위원회, K-AI 얼라이언스 '100개사·100조원' 생태계로 키운다",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447077"
+    },
+    {
+     "date": "2026-11-29",
+     "source": "연합뉴스·경제",
+     "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+     "link": "https://www.yna.co.kr/view/AKR20261128000200003"
+    },
+    {
+     "date": "2026-11-29",
+     "source": "연합뉴스·경제",
+     "title": "SK, AI 기업 100개 모아 100조원 생태계 구축한다",
+     "link": "https://www.yna.co.kr/view/AKR20261129020300003"
+    },
+    {
      "date": "2026-11-27",
      "source": "파이낸셜·증권",
      "title": "'중복상장 해소'로 에코플랜트 품는 SK, 반도체 호황에 지주사 가치 부각",
@@ -31551,24 +31575,6 @@
      "source": "연합뉴스·경제",
      "title": "충남도, 삼성·SK 투자 뒷받침…인허가부터 전력·용수 지원",
      "link": "https://www.yna.co.kr/view/AKR20260715154100063"
-    },
-    {
-     "date": "2026-07-15",
-     "source": "MarketWatch",
-     "title": "Why the huge premium on SK Hynix’s U.S. listing may prove short-lived.",
-     "link": "https://www.marketwatch.com/story/why-the-huge-premium-on-sk-hynixs-u-s-listing-may-prove-short-lived-582045f2?mod=mw_rss_topstories"
-    },
-    {
-     "date": "2026-07-14",
-     "source": "MarketWatch",
-     "title": "Micron and other chip stocks feel the pain of imported volatility — blame SK Hynix",
-     "link": "https://www.marketwatch.com/story/micron-and-other-chip-stocks-feel-the-pain-of-imported-volatility-blame-sk-hynix-f705a0fd?mod=mw_rss_topstories"
-    },
-    {
-     "date": "2026-07-13",
-     "source": "한국경제·증권",
-     "title": "\"한화오션, 캐나다 불발됐지만 그리스 사우디 모로코 등 기대\"-SK",
-     "link": "https://www.hankyung.com/article/2026071306446"
     }
    ]
   },
@@ -31716,6 +31722,12 @@
   },
   "LG유플러스(032640)": {
    "articles": [
+    {
+     "date": "2026-11-29",
+     "source": "연합인포맥스",
+     "title": "LG유플러스, 30일부터 5G 단독모드 전국망 상용화",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447074"
+    },
     {
      "date": "2026-11-22",
      "source": "연합인포맥스",
@@ -36175,6 +36187,12 @@
   "두산에너빌리티(034020)": {
    "articles": [
     {
+     "date": "2026-11-29",
+     "source": "연합뉴스·경제",
+     "title": "수은, 두산에너빌리티 SMR 전용공장에 7천억원 지원",
+     "link": "https://www.yna.co.kr/view/AKR20261128051500002"
+    },
+    {
      "date": "2026-11-28",
      "source": "뉴시스·경제",
      "title": "두산에너빌리티, 영주 첫 '트리븐' 단지 765가구 분양",
@@ -39312,6 +39330,12 @@
   },
   "CJ대한통운(000120)": {
    "articles": [
+    {
+     "date": "2026-11-29",
+     "source": "연합뉴스·경제",
+     "title": "\"통관까지 3분\"…CJ대한통운, 인천항에 해상특송센터 본격 가동",
+     "link": "https://www.yna.co.kr/view/AKR20261128040100030"
+    },
     {
      "date": "2026-11-16",
      "source": "연합인포맥스",
@@ -43787,6 +43811,12 @@
   "대상(001680)": {
    "articles": [
     {
+     "date": "2026-11-29",
+     "source": "뉴시스·경제",
+     "title": "과세 대상 1주택자 53%↑…세액은 두 배 넘어 '역대 최대'[날아든 종부세①]",
+     "link": "https://www.newsis.com/view/NISX20261127_0003886668"
+    },
+    {
      "date": "2026-11-28",
      "source": "한국경제·경제",
      "title": "심승일 삼정가스그룹회장, '제조혁신 CEO 대상' 수상",
@@ -44499,12 +44529,6 @@
      "source": "연합뉴스·경제",
      "title": "남양유업, B2B 고객사 대상 유제품 활용 레시피 시연회",
      "link": "https://www.yna.co.kr/view/AKR20261023029000030"
-    },
-    {
-     "date": "2026-10-23",
-     "source": "아시아경제",
-     "title": "삼일PwC, 프랜차이즈 본사 대상 전략 세미나 개최",
-     "link": "https://view.asiae.co.kr/article/2026102309164218402"
     }
    ]
   },
@@ -59359,6 +59383,12 @@
   "강원랜드(035250)": {
    "articles": [
     {
+     "date": "2026-11-29",
+     "source": "연합뉴스·경제",
+     "title": "채용형 인턴 '계약 종료' 구두 통보한 강원랜드…부당해고 판결",
+     "link": "https://www.yna.co.kr/view/AKR20261127164700004"
+    },
+    {
      "date": "2026-11-20",
      "source": "파이낸셜·증권",
      "title": "\"배당은 내년, 실적 회복은 2028년\"…강원랜드 목표가 하향",
@@ -65678,6 +65708,12 @@
   },
   "현대글로비스(086280)": {
    "articles": [
+    {
+     "date": "2026-11-29",
+     "source": "연합뉴스·경제",
+     "title": "현대글로비스 \"중국 車 수출 내년 1천500만대…선대 확대 속도\"",
+     "link": "https://www.yna.co.kr/view/AKR20261128036800003"
+    },
     {
      "date": "2026-11-26",
      "source": "연합뉴스·경제",
@@ -80209,5 +80245,5 @@
    ]
   }
  },
- "updatedAt": "2026-11-29T03:06:19+09:00"
+ "updatedAt": "2026-11-29T11:55:15+09:00"
 }
