@@ -1,6 +1,128 @@
 {
- "updatedAt": "2026-11-30T12:40:41+09:00",
+ "updatedAt": "2026-12-01T08:49:24+09:00",
  "cases": [
+  {
+   "name": "삼현(217660)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "북미대형고객사단독수주",
+    "캐파확장계획(연50만개)",
+    "신규출몰"
+   ],
+   "theme": "휴머노이드(액추에이터)",
+   "status": "pending",
+   "checks": [],
+   "convScore": 4,
+   "convTier": "mid",
+   "convSignals": [
+    "승세테마",
+    "구체촉발재"
+   ],
+   "convStampedAt": "2026-12-01"
+  },
+  {
+   "name": "라이콤(388790)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "대형방산사공급계약(55억)",
+    "레이저모듈첫양산수주",
+    "이틀째반복"
+   ],
+   "theme": "방산 레이저모듈(⚠️우주/방산 열세테마 주의)",
+   "status": "pending",
+   "checks": [],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-01"
+  },
+  {
+   "name": "그래피(318060)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "해외인증(EU)",
+    "신규출몰",
+    "이틀째반복"
+   ],
+   "theme": "치과용 3D프린팅 소재 수출",
+   "status": "pending",
+   "checks": [],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-01"
+  },
+  {
+   "name": "대한조선(439260)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "신규출몰",
+    "이틀째반복",
+    "수출확대매크로우호"
+   ],
+   "theme": "조선",
+   "status": "pending",
+   "checks": [],
+   "convScore": 5,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-01"
+  },
+  {
+   "name": "웰크론(065950)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "방산수출확대",
+    "신규출몰",
+    "이틀째반복"
+   ],
+   "theme": "방산 방호장비 수출(⚠️우주/방산 열세테마 주의)",
+   "status": "pending",
+   "checks": [],
+   "convScore": 2,
+   "convTier": "low",
+   "convSignals": [
+    "반복포착",
+    "⚠️열세테마",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-01"
+  },
+  {
+   "name": "인디에프(014990)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "이미26퍼센트급등",
+    "지정학이벤트성(김정은방중)",
+    "펀더멘털무관"
+   ],
+   "theme": "남북경협(후발 진입 경고)",
+   "status": "pending",
+   "checks": []
+  },
   {
    "name": "GRT(900290)",
    "type": "leading",
@@ -72517,8 +72639,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 427,
-  "total": 814,
+  "pending": 433,
+  "total": 820,
   "byType": {
    "leading": {
     "verified": 163,

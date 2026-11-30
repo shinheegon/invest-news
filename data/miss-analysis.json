@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T12:40:41+09:00",
+ "updatedAt": "2026-12-01T08:49:24+09:00",
  "note": "빗나감 자동 원인분류 + 자기발전 필터. 투자권유 아님.",
  "summary": {
   "resolved": 263,
@@ -207,26 +207,14 @@
  },
  "macro": {
   "regime": "위험회피",
-  "kospi5d": 8.06,
-  "kosdaq5d": 10.77,
+  "kospi5d": 9.05,
+  "kosdaq5d": 7.54,
   "fearGreed": 25.0,
   "vix": 23.81,
   "guidance": "소형주 언더퍼폼 국면 — 포착 수를 줄이고 승세테마×구체촉발재만 최고확신으로. 열세테마·약신호 전면 배제.",
-  "asOf": "2026-11-30"
+  "asOf": "2026-12-01"
  },
  "history": [
-  {
-   "date": "2026-09-28",
-   "resolved": 263,
-   "missRate": 51.7,
-   "causeShares": {
-    "weak_signal": 45.6,
-    "idiosyncratic": 39.7,
-    "macro_riskoff": 11.0,
-    "theme_headwind": 2.2,
-    "late_entry": 1.5
-   }
-  },
   {
    "date": "2026-09-29",
    "resolved": 263,
@@ -934,7 +922,19 @@
     "theme_headwind": 2.2,
     "late_entry": 1.5
    }
+  },
+  {
+   "date": "2026-12-01",
+   "resolved": 263,
+   "missRate": 51.7,
+   "causeShares": {
+    "weak_signal": 45.6,
+    "idiosyncratic": 39.7,
+    "macro_riskoff": 11.0,
+    "theme_headwind": 2.2,
+    "late_entry": 1.5
+   }
   }
  ],
- "develop": "직전(2026-11-29) 대비 빗나감률 51.7%→51.7% (+0.0p). 최다 원인=‘신호 약함(구체 촉발재 없음)’. 필터에 반영됨."
+ "develop": "직전(2026-11-30) 대비 빗나감률 51.7%→51.7% (+0.0p). 최다 원인=‘신호 약함(구체 촉발재 없음)’. 필터에 반영됨."
 }

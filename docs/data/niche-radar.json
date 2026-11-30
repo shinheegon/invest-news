@@ -1,35 +1,147 @@
 {
- "updatedAt": "2026-11-30T12:16:27+09:00",
+ "updatedAt": "2026-12-01T08:18:57+09:00",
  "note": "원본 헤드라인의 반복 언급을 탐지한 조사 후보이며 투자권유가 아니다. 동일 기사 재실행은 한 번만 집계하고, 순수 악재 반복과 모호한 회사명은 제외한다.",
  "window": 30,
- "corpusToday": 843,
- "trackedCompanies": 609,
+ "corpusToday": 572,
+ "trackedCompanies": 611,
  "companies": [
   {
-   "code": "001510",
-   "name": "SK증권",
-   "market": "KOSPI",
-   "cap": 3694,
-   "total": 18,
+   "code": "388790",
+   "name": "라이콤",
+   "market": "KOSDAQ",
+   "cap": 897,
+   "total": 4,
    "recent": 4,
-   "activeDays": 11,
-   "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-29",
-   "score": 32.7,
+   "activeDays": 2,
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
+   "score": 21.5,
+   "riskMentions": 0,
+   "catalystMentions": 4,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "라이콤, LIG디펜스앤에어로스페이스와 55억원 규모 공급계약[공시]"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "라이콤, '천광' 레이저 모듈 첫 양산 수주…55억원 규모"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "라이콤, LIG디펜스앤에어로스페이스와 55억원 규모 공급계약[공시]"
+    }
+   ]
+  },
+  {
+   "code": "085660",
+   "name": "차바이오텍",
+   "market": "KOSDAQ",
+   "cap": 6936,
+   "total": 7,
+   "recent": 2,
+   "activeDays": 7,
+   "firstSeen": "2026-11-05",
+   "lastSeen": "2026-12-01",
+   "score": 20.3,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "차바이오텍, 514억 프로젝트 시동…판교에 'K바이오' 성장 거점"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "차바이오텍, 514억 프로젝트 시동…판교에 'K바이오' 성장 거점"
+    },
+    {
+     "date": "2026-11-24",
+     "title": "\"세포치료 넘어 자가면역 신약까지…\" 차바이오텍, 국가과제 발판 눈길"
+    }
+   ]
+  },
+  {
+   "code": "129920",
+   "name": "대성하이텍",
+   "market": "KOSDAQ",
+   "cap": 1036,
+   "total": 7,
+   "recent": 2,
+   "activeDays": 7,
+   "firstSeen": "2026-11-11",
+   "lastSeen": "2026-12-01",
+   "score": 20.3,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "폴더블폰 기어 기술이 '로봇 손'으로…대성하이텍, 부품 양산 경쟁력 주목"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "폴더블폰 기어 기술이 '로봇 손'으로…대성하이텍, 부품 양산 경쟁력 주목"
+    },
+    {
+     "date": "2026-11-25",
+     "title": "스마트폰 접던 기술로 '로봇손' 만든다…대성하이텍, 新성장축 확보"
+    }
+   ]
+  },
+  {
+   "code": "032350",
+   "name": "롯데관광개발",
+   "market": "KOSPI",
+   "cap": 9160,
+   "total": 12,
+   "recent": 2,
+   "activeDays": 8,
+   "firstSeen": "2026-11-02",
+   "lastSeen": "2026-12-01",
+   "score": 19.9,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "롯데관광개발, 나인앤컴퍼니 인수 PEF에 400억 출자...VIP 가족 겨냥"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "롯데관광개발 \"씨씨지아이케이패션사모투자 합자회사株 400억 취득\""
+    },
+    {
+     "date": "2026-11-26",
+     "title": "롯데관광개발, 목표가 반토막에도…\"성장세는 유효\""
+    }
+   ]
+  },
+  {
+   "code": "207760",
+   "name": "미스터블루",
+   "market": "KOSDAQ",
+   "cap": 325,
+   "total": 6,
+   "recent": 2,
+   "activeDays": 6,
+   "firstSeen": "2026-11-05",
+   "lastSeen": "2026-12-01",
+   "score": 18.8,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
     {
-     "date": "2026-11-29",
-     "title": "SK증권, 차기 각자 대표이사 후보에 박삼규, 최창훈 추천"
+     "date": "2026-12-01",
+     "title": "미스터블루, '한한령 빗장' 풀리나…무협 4대천왕 IP 재조명"
     },
     {
-     "date": "2026-11-28",
-     "title": "SK증권, 차기 각자 대표이사 후보에 박삼규·최창훈 추천"
+     "date": "2026-11-30",
+     "title": "미스터블루, '한한령 빗장' 풀리나…무협 4대천왕 IP 재조명"
     },
     {
-     "date": "2026-11-28",
-     "title": "SK증권, 차기 각자 대표이사 후보에 박삼규, 최창훈 추천"
+     "date": "2026-11-17",
+     "title": "\"자체 플랫폼으로 유통비용 절감\" 미스터블루, 3분기 영업손실 개선"
     }
    ]
   },
@@ -39,11 +151,11 @@
    "market": "KOSDAQ",
    "cap": 2640,
    "total": 8,
-   "recent": 3,
+   "recent": 2,
    "activeDays": 6,
    "firstSeen": "2026-11-17",
    "lastSeen": "2026-11-30",
-   "score": 22.7,
+   "score": 17.8,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
@@ -62,86 +174,58 @@
    ]
   },
   {
-   "code": "001290",
-   "name": "상상인증권",
-   "market": "KOSPI",
-   "cap": 834,
-   "total": 7,
-   "recent": 3,
-   "activeDays": 5,
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-11-29",
-   "score": 21.2,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-11-29",
-     "title": "[게시판] 상상인증권 주원 대표이사, '사람 살리는 금융' 캠페인 동참"
-    },
-    {
-     "date": "2026-11-28",
-     "title": "상상인증권, '사람 살리는 금융' 캠페인 동참"
-    },
-    {
-     "date": "2026-11-28",
-     "title": "[게시판] 상상인증권 주원 대표이사, '사람 살리는 금융' 캠페인 동참"
-    }
-   ]
-  },
-  {
-   "code": "460860",
-   "name": "동국제강",
-   "market": "KOSPI",
-   "cap": 4122,
-   "total": 3,
-   "recent": 3,
-   "activeDays": 2,
-   "firstSeen": "2026-11-28",
-   "lastSeen": "2026-11-29",
-   "score": 17.1,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-11-29",
-     "title": "동국제강 '오너 4세' 장선익 사장 승진"
-    },
-    {
-     "date": "2026-11-28",
-     "title": "동국제강 오너 4세 장선익 사장 승진…대대적 그룹 인사"
-    },
-    {
-     "date": "2026-11-28",
-     "title": "동국제강 '오너 4세' 장선익 사장 승진"
-    }
-   ]
-  },
-  {
-   "code": "468530",
-   "name": "프로티나",
+   "code": "315640",
+   "name": "딥노이드",
    "market": "KOSDAQ",
-   "cap": 7874,
+   "cap": 431,
    "total": 5,
    "recent": 2,
-   "activeDays": 4,
-   "firstSeen": "2026-11-05",
-   "lastSeen": "2026-11-28",
-   "score": 15.3,
+   "activeDays": 5,
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-12-01",
+   "score": 17.3,
    "riskMentions": 0,
    "catalystMentions": 2,
    "samples": [
     {
-     "date": "2026-11-28",
-     "title": "프로티나, 유럽 제약사와 11억원 계약…염증성 질환 임상 2상에 바이오마커 적용"
+     "date": "2026-12-01",
+     "title": "딥노이드, 병변 스스로 찾는 AI 확보…'딥뉴로' 고도화 시동"
     },
     {
-     "date": "2026-11-28",
-     "title": "프로티나, 유럽 빅파마와 11억 계약…바이오마커 글로벌 임상 2상 첫 적용"
+     "date": "2026-11-30",
+     "title": "딥노이드, 병변 스스로 찾는 AI 확보…'딥뉴로' 고도화 시동"
     },
     {
-     "date": "2026-11-25",
-     "title": "프로티나, 해외 4개사와 AI 항체 검증 협력 논의…연내 후속 미팅 추진"
+     "date": "2026-11-20",
+     "title": "딥노이드, 암 전이 판독에 AI 접목…'전문의 정확도' 91.5%로 개선"
+    }
+   ]
+  },
+  {
+   "code": "009410",
+   "name": "태영건설",
+   "market": "KOSPI",
+   "cap": 4455,
+   "total": 6,
+   "recent": 2,
+   "activeDays": 5,
+   "firstSeen": "2026-11-16",
+   "lastSeen": "2026-12-01",
+   "score": 16.8,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "태영건설, 유상증자…신한투자증권 등에 3자 배정"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "태영건설, 380억원 유상증자…신한투자증권 등에 제3자배정"
+    },
+    {
+     "date": "2026-11-21",
+     "title": "태영건설, 27일 '고창 데시앙' 견본주택 개관…본격 분양"
     }
    ]
   },
@@ -174,26 +258,174 @@
    ]
   },
   {
-   "code": "053950",
-   "name": "경남제약",
+   "code": "092040",
+   "name": "아미코젠",
    "market": "KOSDAQ",
-   "cap": 270,
+   "cap": 646,
+   "total": 3,
+   "recent": 2,
+   "activeDays": 3,
+   "firstSeen": "2026-11-13",
+   "lastSeen": "2026-12-01",
+   "score": 14.2,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "아미코젠, '한·중 배지' 생산망 잇는다…송도공장 상업화 속도"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "아미코젠, '한·중 배지' 생산망 잇는다…송도공장 상업화 속도"
+    },
+    {
+     "date": "2026-11-13",
+     "title": "아미코젠, 中 배지 강자와 맞손…송도 GMP 공장 '제2 생산기지'로"
+    }
+   ]
+  },
+  {
+   "code": "065950",
+   "name": "웰크론",
+   "market": "KOSDAQ",
+   "cap": 278,
    "total": 2,
    "recent": 2,
    "activeDays": 2,
-   "firstSeen": "2026-11-28",
-   "lastSeen": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "score": 12.7,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
     {
-     "date": "2026-11-29",
-     "title": "경남제약, 40억원 유상증자…㈜엑스에 제3자배정"
+     "date": "2026-12-01",
+     "title": "'방탄판 1위' 웰크론, 장갑차 방호장비로 수출 넓힌다"
     },
     {
-     "date": "2026-11-28",
-     "title": "경남제약, 40억원 유상증자…㈜엑스에 제3자배정"
+     "date": "2026-11-30",
+     "title": "'방탄판 1위' 웰크론, 장갑차 방호장비로 수출 넓힌다"
+    }
+   ]
+  },
+  {
+   "code": "318060",
+   "name": "그래피",
+   "market": "KOSDAQ",
+   "cap": 1000,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "그래피, 치과용 3D프린팅 소재 5종 유럽 인증…33개국 공략"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "그래피, 치과용 3D프린팅 소재 5종 유럽 인증…33개국 공략"
+    }
+   ]
+  },
+  {
+   "code": "014990",
+   "name": "인디에프",
+   "market": "KOSPI",
+   "cap": 298,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "김정은 방중 소식에 남북경협주 동반 강세…인디에프 26%대 급등 [종목 NOW]"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "김정은 방중 소식에 남북경협주 동반 강세…인디에프 26%대 급등 [종목 NOW]"
+    }
+   ]
+  },
+  {
+   "code": "439260",
+   "name": "대한조선",
+   "market": "KOSPI",
+   "cap": 13883,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "대한조선, 목표가 52.6% 하향…고선가 수주·주주환원 확대가 관건"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "대한조선, 목표가 52.6% 하향…고선가 수주·주주환원 확대가 관건"
+    }
+   ]
+  },
+  {
+   "code": "263020",
+   "name": "디케이앤디",
+   "market": "KOSDAQ",
+   "cap": 369,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "디케이앤디, 자사주 19만주 소각 완료…10억원치 추가 매입 추진[공시]"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "디케이앤디, 자사주 19만주 소각 완료…10억원치 추가 매입 추진[공시]"
+    }
+   ]
+  },
+  {
+   "code": "189330",
+   "name": "씨이랩",
+   "market": "KOSDAQ",
+   "cap": 563,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "씨이랩, AI 인프라 수주잔고 3603억…내년 GPU·피지컬 AI 사업 확대"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "씨이랩, AI 인프라 수주잔고 3603억…내년 GPU·피지컬 AI 사업 확대"
     }
    ]
   }
