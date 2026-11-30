@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T04:09:07+09:00",
+ "updatedAt": "2026-11-30T12:40:41+09:00",
  "cases": [
   {
    "name": "GRT(900290)",
@@ -72494,6 +72494,20 @@
    "theme": "로봇/피지컬AI",
    "status": "pending",
    "checks": []
+  },
+  {
+   "name": "인탑스(049070)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-11-30",
+   "signals": [
+    "삼성CES2027휴머노이드기대감",
+    "당일상한가+29.94%",
+    "이미반영후발"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": []
   }
  ],
  "stats": {
@@ -72503,8 +72517,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 426,
-  "total": 813,
+  "pending": 427,
+  "total": 814,
   "byType": {
    "leading": {
     "verified": 163,
