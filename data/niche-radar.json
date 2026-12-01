@@ -1,10 +1,66 @@
 {
- "updatedAt": "2026-12-01T08:18:57+09:00",
+ "updatedAt": "2026-12-01T19:34:31+09:00",
  "note": "원본 헤드라인의 반복 언급을 탐지한 조사 후보이며 투자권유가 아니다. 동일 기사 재실행은 한 번만 집계하고, 순수 악재 반복과 모호한 회사명은 제외한다.",
  "window": 30,
- "corpusToday": 572,
- "trackedCompanies": 611,
+ "corpusToday": 1023,
+ "trackedCompanies": 620,
  "companies": [
+  {
+   "code": "030210",
+   "name": "다올투자증권",
+   "market": "KOSPI",
+   "cap": 2321,
+   "total": 13,
+   "recent": 6,
+   "activeDays": 4,
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-12-01",
+   "score": 30.8,
+   "riskMentions": 0,
+   "catalystMentions": 6,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "유진투자증권, 다올투자증권 지분 50% 인수…\"양사 합병 추진\""
+    },
+    {
+     "date": "2026-12-01",
+     "title": "유진투자증권, 다올투자증권 인수 추진…이병철 회장 지분 협상"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "유진투자증권, 다올투자증권 경영권 3000억원에 인수"
+    }
+   ]
+  },
+  {
+   "code": "005180",
+   "name": "빙그레",
+   "market": "KOSPI",
+   "cap": 6808,
+   "total": 12,
+   "recent": 4,
+   "activeDays": 8,
+   "firstSeen": "2026-11-16",
+   "lastSeen": "2026-12-01",
+   "score": 29.6,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "요플레·투게더 값 줄줄이 오르나…빙그레 출고가 인상"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "올들어 이익 늘린 빙그레…물가 회의 전날 가격 인상 발표"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "빙그레, 이달 요플레·투게더 등 일부 제품 가격 인상"
+    }
+   ]
+  },
   {
    "code": "388790",
    "name": "라이콤",
@@ -254,6 +310,34 @@
     {
      "date": "2026-11-25",
      "title": "\"서흥, 하드캡슐 부문 매출 성장 재개될 것…목표가 2.4만원\"-상상인"
+    }
+   ]
+  },
+  {
+   "code": "082270",
+   "name": "젬백스",
+   "market": "KOSDAQ",
+   "cap": 3975,
+   "total": 7,
+   "recent": 2,
+   "activeDays": 4,
+   "firstSeen": "2026-11-04",
+   "lastSeen": "2026-12-01",
+   "score": 14.3,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "[오전시황]코스피 5300선 회복…SK하이닉스 4%대 상승, 젬백스 사업 매각에 상한가"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "[마감시황] 코스피 4거래일 연속 반등…미래에셋생명·젬백스 상한가"
+    },
+    {
+     "date": "2026-11-10",
+     "title": "젬백스, 국제 PSP 심포지엄 'Neuro2026' 메인 스폰서 참가…72주 임상 결과 발표"
     }
    ]
   },

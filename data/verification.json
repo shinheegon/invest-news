@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T08:49:24+09:00",
+ "updatedAt": "2026-12-01T20:19:56+09:00",
  "cases": [
   {
    "name": "삼현(217660)",
@@ -72630,6 +72630,193 @@
    "theme": "로봇/휴머노이드",
    "status": "pending",
    "checks": []
+  },
+  {
+   "name": "그래피(318060)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "EU인증획득",
+    "33개국공략",
+    "메가젠임플란트150억계약",
+    "아직미반영"
+   ],
+   "theme": "치과용 3D프린팅 소재 수출",
+   "status": "pending",
+   "checks": [],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-01"
+  },
+  {
+   "name": "삼현(217660)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "북미대형고객사단독수주",
+    "캐파확장계획",
+    "NDA비공개"
+   ],
+   "theme": "휴머노이드(액추에이터)",
+   "status": "pending",
+   "checks": [],
+   "convScore": 4,
+   "convTier": "mid",
+   "convSignals": [
+    "승세테마",
+    "구체촉발재"
+   ],
+   "convStampedAt": "2026-12-01"
+  },
+  {
+   "name": "씨이랩(189330)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "수주잔고3603억",
+    "기관커버리지확산전"
+   ],
+   "theme": "AI인프라/피지컬AI",
+   "status": "pending",
+   "checks": [],
+   "convScore": 4,
+   "convTier": "mid",
+   "convSignals": [
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-01"
+  },
+  {
+   "name": "씨이랩(189330)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "AI인프라수주잔고공개",
+    "이틀째반복"
+   ],
+   "theme": "AI인프라/피지컬AI",
+   "status": "pending",
+   "checks": [],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-01"
+  },
+  {
+   "name": "파두(440110)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "SSD컨트롤러수주이미반영",
+    "폭넓게보도"
+   ],
+   "theme": "AI반도체설계(팹리스/IP)",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "가온칩스(399720)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "K온디바이스AI프로젝트2주전피크",
+    "이미반영"
+   ],
+   "theme": "AI반도체설계(팹리스/IP)",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "우림피티에스(101170)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "보스턴다이내믹스공급11/28상한가이미반영"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "아이씨에이치(368600)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "이틀연속10%대급등이미반영"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "한국피아이엠(448900)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "11월중수차례급등",
+    "실적부진재료괴리"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "유일로보틱스(388720)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "개별촉발재없음",
+    "섹터동반급등"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "유진로봇(056080)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "개별촉발재없음",
+    "섹터동반급등"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "아이씨티케이",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-01",
+   "signals": [
+    "해킹공포반사수혜",
+    "자체호재공시없음"
+   ],
+   "theme": "해킹보안",
+   "status": "pending",
+   "checks": []
   }
  ],
  "stats": {
@@ -72639,8 +72826,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 433,
-  "total": 820,
+  "pending": 445,
+  "total": 832,
   "byType": {
    "leading": {
     "verified": 163,
