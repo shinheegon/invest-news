@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T20:19:56+09:00",
+ "updatedAt": "2026-12-02T17:20:38+09:00",
  "cases": [
   {
    "name": "삼현(217660)",
@@ -72817,6 +72817,65 @@
    "theme": "해킹보안",
    "status": "pending",
    "checks": []
+  },
+  {
+   "name": "대원전선(006340)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-02",
+   "signals": [
+    "BAAJA법통과수혜",
+    "신규출몰",
+    "가격반응+13.92%"
+   ],
+   "theme": "전력기기(AI데이터센터 전력망)",
+   "status": "pending",
+   "checks": [],
+   "convScore": -3,
+   "convTier": "low",
+   "convSignals": [
+    "⚠️열세테마"
+   ],
+   "convStampedAt": "2026-12-02"
+  },
+  {
+   "name": "KBI메탈(024840)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-02",
+   "signals": [
+    "BAAJA법통과수혜",
+    "신규출몰",
+    "상한가"
+   ],
+   "theme": "전력기기(AI데이터센터 전력망)",
+   "status": "pending",
+   "checks": [],
+   "convScore": -3,
+   "convTier": "low",
+   "convSignals": [
+    "⚠️열세테마"
+   ],
+   "convStampedAt": "2026-12-02"
+  },
+  {
+   "name": "계양전기(012200)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-02",
+   "signals": [
+    "BAAJA법통과수혜",
+    "3개월공백후재등장"
+   ],
+   "theme": "전력기기(AI데이터센터 전력망)",
+   "status": "pending",
+   "checks": [],
+   "convScore": -3,
+   "convTier": "low",
+   "convSignals": [
+    "⚠️열세테마"
+   ],
+   "convStampedAt": "2026-12-02"
   }
  ],
  "stats": {
@@ -72826,8 +72885,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 445,
-  "total": 832,
+  "pending": 448,
+  "total": 835,
   "byType": {
    "leading": {
     "verified": 163,
