@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-02T16:49:57+09:00",
+ "updatedAt": "2026-12-03T02:21:03+09:00",
  "note": "원본 헤드라인의 반복 언급을 탐지한 조사 후보이며 투자권유가 아니다. 동일 기사 재실행은 한 번만 집계하고, 순수 악재 반복과 모호한 회사명은 제외한다.",
  "window": 30,
- "corpusToday": 591,
- "trackedCompanies": 607,
+ "corpusToday": 602,
+ "trackedCompanies": 611,
  "companies": [
   {
    "code": "030210",
@@ -39,11 +39,11 @@
    "market": "KOSPI",
    "cap": 6808,
    "total": 12,
-   "recent": 4,
+   "recent": 3,
    "activeDays": 8,
    "firstSeen": "2026-11-16",
    "lastSeen": "2026-12-01",
-   "score": 29.6,
+   "score": 24.7,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
@@ -62,114 +62,58 @@
    ]
   },
   {
-   "code": "388790",
-   "name": "라이콤",
+   "code": "355690",
+   "name": "에이텀",
    "market": "KOSDAQ",
-   "cap": 897,
-   "total": 4,
-   "recent": 4,
-   "activeDays": 2,
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-01",
-   "score": 21.5,
-   "riskMentions": 0,
-   "catalystMentions": 4,
-   "samples": [
-    {
-     "date": "2026-12-01",
-     "title": "라이콤, LIG디펜스앤에어로스페이스와 55억원 규모 공급계약[공시]"
-    },
-    {
-     "date": "2026-12-01",
-     "title": "라이콤, '천광' 레이저 모듈 첫 양산 수주…55억원 규모"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "라이콤, LIG디펜스앤에어로스페이스와 55억원 규모 공급계약[공시]"
-    }
-   ]
-  },
-  {
-   "code": "085660",
-   "name": "차바이오텍",
-   "market": "KOSDAQ",
-   "cap": 6936,
-   "total": 7,
+   "cap": 499,
+   "total": 10,
    "recent": 2,
-   "activeDays": 7,
-   "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-01",
-   "score": 20.3,
+   "activeDays": 8,
+   "firstSeen": "2026-11-06",
+   "lastSeen": "2026-12-03",
+   "score": 20.9,
    "riskMentions": 0,
    "catalystMentions": 2,
    "samples": [
     {
-     "date": "2026-12-01",
-     "title": "차바이오텍, 514억 프로젝트 시동…판교에 'K바이오' 성장 거점"
+     "date": "2026-12-03",
+     "title": "에이텀, 전기차 충전부품 美·中 특허 출원…북미 상용차 겨냥"
     },
     {
-     "date": "2026-11-30",
-     "title": "차바이오텍, 514억 프로젝트 시동…판교에 'K바이오' 성장 거점"
+     "date": "2026-12-02",
+     "title": "에이텀, 전기차 충전부품 美·中 특허 출원…북미 상용차 겨냥"
     },
     {
-     "date": "2026-11-24",
-     "title": "\"세포치료 넘어 자가면역 신약까지…\" 차바이오텍, 국가과제 발판 눈길"
+     "date": "2026-11-18",
+     "title": "에이텀, 베트남 법인 생산구조 개편 \"내년 흑자전환 추진\""
     }
    ]
   },
   {
-   "code": "129920",
-   "name": "대성하이텍",
-   "market": "KOSDAQ",
-   "cap": 1036,
+   "code": "034830",
+   "name": "한국토지신탁",
+   "market": "KOSPI",
+   "cap": 2439,
    "total": 7,
    "recent": 2,
    "activeDays": 7,
-   "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-01",
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-12-03",
    "score": 20.3,
-   "riskMentions": 0,
-   "catalystMentions": 2,
-   "samples": [
-    {
-     "date": "2026-12-01",
-     "title": "폴더블폰 기어 기술이 '로봇 손'으로…대성하이텍, 부품 양산 경쟁력 주목"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "폴더블폰 기어 기술이 '로봇 손'으로…대성하이텍, 부품 양산 경쟁력 주목"
-    },
-    {
-     "date": "2026-11-25",
-     "title": "스마트폰 접던 기술로 '로봇손' 만든다…대성하이텍, 新성장축 확보"
-    }
-   ]
-  },
-  {
-   "code": "207760",
-   "name": "미스터블루",
-   "market": "KOSDAQ",
-   "cap": 325,
-   "total": 6,
-   "recent": 2,
-   "activeDays": 6,
-   "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-01",
-   "score": 18.8,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
     {
-     "date": "2026-12-01",
-     "title": "미스터블루, '한한령 빗장' 풀리나…무협 4대천왕 IP 재조명"
+     "date": "2026-12-03",
+     "title": "평촌 A-9 통합재건축, 한국토지신탁 예비사업시행자 지정 신청"
     },
     {
-     "date": "2026-11-30",
-     "title": "미스터블루, '한한령 빗장' 풀리나…무협 4대천왕 IP 재조명"
+     "date": "2026-12-02",
+     "title": "평촌 A-9 통합재건축, 한국토지신탁 예비사업시행자 지정 신청"
     },
     {
-     "date": "2026-11-17",
-     "title": "\"자체 플랫폼으로 유통비용 절감\" 미스터블루, 3분기 영업손실 개선"
+     "date": "2026-11-28",
+     "title": "마포로1구역 25지구 재개발 한국토지신탁과 신탁방식으로 추진"
     }
    ]
   },
@@ -202,47 +146,23 @@
    ]
   },
   {
-   "code": "315640",
-   "name": "딥노이드",
-   "market": "KOSDAQ",
-   "cap": 431,
-   "total": 5,
-   "recent": 2,
-   "activeDays": 5,
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-01",
-   "score": 17.3,
-   "riskMentions": 0,
-   "catalystMentions": 2,
-   "samples": [
-    {
-     "date": "2026-12-01",
-     "title": "딥노이드, 병변 스스로 찾는 AI 확보…'딥뉴로' 고도화 시동"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "딥노이드, 병변 스스로 찾는 AI 확보…'딥뉴로' 고도화 시동"
-    },
-    {
-     "date": "2026-11-20",
-     "title": "딥노이드, 암 전이 판독에 AI 접목…'전문의 정확도' 91.5%로 개선"
-    }
-   ]
-  },
-  {
    "code": "053690",
    "name": "한미글로벌",
    "market": "KOSPI",
    "cap": 1543,
-   "total": 6,
+   "total": 7,
    "recent": 2,
-   "activeDays": 5,
+   "activeDays": 6,
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-02",
-   "score": 16.8,
+   "lastSeen": "2026-12-03",
+   "score": 18.3,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "한미글로벌, '자율주행 시대 건설산업의 새로운 기회' 포럼 개최"
+    },
     {
      "date": "2026-12-02",
      "title": "한미글로벌, '자율주행 시대 건설산업의 새로운 기회' 포럼 개최"
@@ -250,10 +170,62 @@
     {
      "date": "2026-11-30",
      "title": "한미글로벌·따뜻한동행, 장애 청년 9명에 맞춤형 첨단보조기구 지원"
+    }
+   ]
+  },
+  {
+   "code": "441270",
+   "name": "파인엠텍",
+   "market": "KOSDAQ",
+   "cap": 2433,
+   "total": 7,
+   "recent": 2,
+   "activeDays": 6,
+   "firstSeen": "2026-11-10",
+   "lastSeen": "2026-12-03",
+   "score": 18.3,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "파인디앤씨, 50억원 유상증자…파인엠텍에 제3자배정"
     },
     {
-     "date": "2026-11-12",
-     "title": "한미글로벌, 가덕도신공항 여객터미널 설계단계 사업관리 수주"
+     "date": "2026-12-02",
+     "title": "파인디앤씨, 50억원 유상증자…파인엠텍에 제3자배정"
+    },
+    {
+     "date": "2026-11-24",
+     "title": "파인엠텍, 3분기 최대 실적에 4분기 북미 효과…메리츠證 \"상승여력 118%\""
+    }
+   ]
+  },
+  {
+   "code": "005960",
+   "name": "동부건설",
+   "market": "KOSPI",
+   "cap": 1393,
+   "total": 8,
+   "recent": 2,
+   "activeDays": 6,
+   "firstSeen": "2026-11-13",
+   "lastSeen": "2026-12-03",
+   "score": 17.8,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "동부건설, 수원화성 성곽길 걸으며 임직원 소통"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "동부건설, 수원화성 성곽길 걸으며 임직원 소통"
+    },
+    {
+     "date": "2026-11-27",
+     "title": "동부건설, 전 현장 안전점검…중대재해 예방 총력"
     }
    ]
   },
@@ -314,30 +286,86 @@
    ]
   },
   {
-   "code": "038540",
-   "name": "상상인",
-   "market": "KOSDAQ",
-   "cap": 1014,
+   "code": "0219E0",
+   "name": "KODEX 200커버드콜액티브",
+   "market": "KOSPI",
+   "cap": 9937,
+   "total": 4,
+   "recent": 2,
+   "activeDays": 4,
+   "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-03",
+   "score": 15.8,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "삼성전자 특별배당 효과…KODEX 200커버드콜액티브 분배율 2.24%"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "삼성전자 특별배당 효과…KODEX 200커버드콜액티브 분배율 2.24%"
+    },
+    {
+     "date": "2026-11-27",
+     "title": "삼성전자 특별배당 효과…KODEX 200커버드콜액티브 분배금 확대"
+    }
+   ]
+  },
+  {
+   "code": "023590",
+   "name": "다우기술",
+   "market": "KOSPI",
+   "cap": 12921,
+   "total": 5,
+   "recent": 2,
+   "activeDays": 4,
+   "firstSeen": "2026-11-05",
+   "lastSeen": "2026-12-03",
+   "score": 15.3,
+   "riskMentions": 0,
+   "catalystMentions": 1,
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "다우기술, 英 AVI '중앙일보 투자 재검토' 거부…특별위 설치 않기로"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "다우기술, 회사채 수요예측서 모집액 6배 넘는 주문…13bp 언더"
+    },
+    {
+     "date": "2026-11-16",
+     "title": "영국계 운용사 AVI \"다우기술의 중앙일보 인수 반대\""
+    }
+   ]
+  },
+  {
+   "code": "071320",
+   "name": "지역난방공사",
+   "market": "KOSPI",
+   "cap": 7341,
    "total": 5,
    "recent": 2,
    "activeDays": 4,
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-03",
    "score": 15.3,
-   "riskMentions": 1,
-   "catalystMentions": 1,
+   "riskMentions": 0,
+   "catalystMentions": 0,
    "samples": [
     {
-     "date": "2026-11-30",
-     "title": "\"코스피, 고점 대비 46% 하락…연말 작은 호재에도 급등 가능\"-상상인"
+     "date": "2026-12-03",
+     "title": "지역난방공사, '새로:한난 혁신콘서트'…AI 열관리 플랫폼 '한난대상'"
     },
     {
-     "date": "2026-11-30",
-     "title": "\"씨젠, 3분기 환율에 주춤했지만…비호흡기 시약 앞세워 성장 이어갈 것\"-상상인"
+     "date": "2026-12-02",
+     "title": "지역난방공사, '새로:한난 혁신콘서트'…AI 열관리 플랫폼 '한난대상'"
     },
     {
-     "date": "2026-11-25",
-     "title": "\"서흥, 하드캡슐 부문 매출 성장 재개될 것…목표가 2.4만원\"-상상인"
+     "date": "2026-11-12",
+     "title": "지역난방공사, 3분기 영업손실 79억원…적자 전환"
     }
    ]
   },
@@ -370,174 +398,30 @@
    ]
   },
   {
-   "code": "092040",
-   "name": "아미코젠",
+   "code": "290650",
+   "name": "엘앤씨바이오",
    "market": "KOSDAQ",
-   "cap": 646,
+   "cap": 14177,
    "total": 3,
    "recent": 2,
    "activeDays": 3,
-   "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-01",
+   "firstSeen": "2026-11-18",
+   "lastSeen": "2026-12-03",
    "score": 14.2,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
     {
-     "date": "2026-12-01",
-     "title": "아미코젠, '한·중 배지' 생산망 잇는다…송도공장 상업화 속도"
+     "date": "2026-12-03",
+     "title": "[바이오스냅] 엘앤씨바이오 '리투오', 뉴질랜드서 인허가"
     },
     {
-     "date": "2026-11-30",
-     "title": "아미코젠, '한·중 배지' 생산망 잇는다…송도공장 상업화 속도"
+     "date": "2026-12-02",
+     "title": "[바이오스냅] 엘앤씨바이오 '리투오', 뉴질랜드서 인허가"
     },
     {
-     "date": "2026-11-13",
-     "title": "아미코젠, 中 배지 강자와 맞손…송도 GMP 공장 '제2 생산기지'로"
-    }
-   ]
-  },
-  {
-   "code": "065950",
-   "name": "웰크론",
-   "market": "KOSDAQ",
-   "cap": 278,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-01",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-01",
-     "title": "'방탄판 1위' 웰크론, 장갑차 방호장비로 수출 넓힌다"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "'방탄판 1위' 웰크론, 장갑차 방호장비로 수출 넓힌다"
-    }
-   ]
-  },
-  {
-   "code": "318060",
-   "name": "그래피",
-   "market": "KOSDAQ",
-   "cap": 1000,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-01",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-01",
-     "title": "그래피, 치과용 3D프린팅 소재 5종 유럽 인증…33개국 공략"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "그래피, 치과용 3D프린팅 소재 5종 유럽 인증…33개국 공략"
-    }
-   ]
-  },
-  {
-   "code": "014990",
-   "name": "인디에프",
-   "market": "KOSPI",
-   "cap": 298,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-01",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-01",
-     "title": "김정은 방중 소식에 남북경협주 동반 강세…인디에프 26%대 급등 [종목 NOW]"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "김정은 방중 소식에 남북경협주 동반 강세…인디에프 26%대 급등 [종목 NOW]"
-    }
-   ]
-  },
-  {
-   "code": "439260",
-   "name": "대한조선",
-   "market": "KOSPI",
-   "cap": 13883,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-01",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 2,
-   "samples": [
-    {
-     "date": "2026-12-01",
-     "title": "대한조선, 목표가 52.6% 하향…고선가 수주·주주환원 확대가 관건"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "대한조선, 목표가 52.6% 하향…고선가 수주·주주환원 확대가 관건"
-    }
-   ]
-  },
-  {
-   "code": "263020",
-   "name": "디케이앤디",
-   "market": "KOSDAQ",
-   "cap": 369,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-01",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-01",
-     "title": "디케이앤디, 자사주 19만주 소각 완료…10억원치 추가 매입 추진[공시]"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "디케이앤디, 자사주 19만주 소각 완료…10억원치 추가 매입 추진[공시]"
-    }
-   ]
-  },
-  {
-   "code": "189330",
-   "name": "씨이랩",
-   "market": "KOSDAQ",
-   "cap": 563,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-01",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 2,
-   "samples": [
-    {
-     "date": "2026-12-01",
-     "title": "씨이랩, AI 인프라 수주잔고 3603억…내년 GPU·피지컬 AI 사업 확대"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "씨이랩, AI 인프라 수주잔고 3603억…내년 GPU·피지컬 AI 사업 확대"
+     "date": "2026-11-18",
+     "title": "엘앤씨바이오, 파라과이서 '리투오·리투오 파인' 허가"
     }
    ]
   },
@@ -562,6 +446,250 @@
     {
      "date": "2026-12-01",
      "title": "\"전투기부터 6G까지…\" 빛과전자, 광부품 국산화 승부수"
+    }
+   ]
+  },
+  {
+   "code": "134580",
+   "name": "엔키AX",
+   "market": "KOSDAQ",
+   "cap": 937,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "'웹툰 캐릭터'와 대화했더니 결제액 1.9배…엔키AX, 내년 영업익 증가 전망"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "'웹툰 캐릭터'와 대화했더니 결제액 1.9배…엔키AX, 내년 영업익 증가 전망"
+    }
+   ]
+  },
+  {
+   "code": "0039P0",
+   "name": "매드업",
+   "market": "KOSDAQ",
+   "cap": 1573,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "매드업, AI로 광고업 판 바꾼다…내년 영업익 60% 성장 전망"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "매드업, AI로 광고업 판 바꾼다…내년 영업익 60% 성장 전망"
+    }
+   ]
+  },
+  {
+   "code": "171090",
+   "name": "선익시스템",
+   "market": "KOSDAQ",
+   "cap": 7424,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "선익시스템, 코스닥대상 금융위원장상…태양전지로 사업 영역 확대"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "선익시스템, 코스닥대상 금융위원장상…태양전지로 사업 영역 확대"
+    }
+   ]
+  },
+  {
+   "code": "043340",
+   "name": "에쎈테크",
+   "market": "KOSDAQ",
+   "cap": 193,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "에쎈테크, '친환경 냉매 전환' 올라탔다…핵심 부품 판매 52%↑"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "에쎈테크, '친환경 냉매 전환' 올라탔다…핵심 부품 판매 52%↑"
+    }
+   ]
+  },
+  {
+   "code": "046120",
+   "name": "오르비텍",
+   "market": "KOSDAQ",
+   "cap": 880,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "오르비텍, 항공사업부 330억원에 양도…원자력·방사선 사업 집중"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "오르비텍, 항공사업부 330억원에 양도…원자력·방사선 사업 집중"
+    }
+   ]
+  },
+  {
+   "code": "251370",
+   "name": "와이엠티",
+   "market": "KOSDAQ",
+   "cap": 966,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "와이엠티, 中서 대면적 유리기판 공개…AI 서버용 도금 시장 공략"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "와이엠티, 中서 대면적 유리기판 공개…AI 서버용 도금 시장 공략"
+    }
+   ]
+  },
+  {
+   "code": "382800",
+   "name": "지앤비에스 에코",
+   "market": "KOSDAQ",
+   "cap": 1240,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "지앤비에스 에코, 창사 첫 증설에 이익 성장 가속…\"PER 4.4배 저평가\""
+    },
+    {
+     "date": "2026-12-02",
+     "title": "지앤비에스 에코, 창사 첫 증설에 이익 성장 가속…\"PER 4.4배 저평가\""
+    }
+   ]
+  },
+  {
+   "code": "049120",
+   "name": "파인디앤씨",
+   "market": "KOSDAQ",
+   "cap": 239,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "파인디앤씨, 50억원 유상증자…파인엠텍에 제3자배정"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "파인디앤씨, 50억원 유상증자…파인엠텍에 제3자배정"
+    }
+   ]
+  },
+  {
+   "code": "001130",
+   "name": "대한제분",
+   "market": "KOSPI",
+   "cap": 1690,
+   "total": 2,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
+   "score": 12.7,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "title": "포스코엔 5.7억달러, 개인 돈으론 대한제분…버핏이 담은 한국株"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "포스코엔 5.7억달러, 개인 돈으론 대한제분…버핏이 담은 한국株"
+    }
+   ]
+  },
+  {
+   "code": "388790",
+   "name": "라이콤",
+   "market": "KOSDAQ",
+   "cap": 897,
+   "total": 4,
+   "recent": 2,
+   "activeDays": 2,
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
+   "score": 11.8,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "title": "라이콤, LIG디펜스앤에어로스페이스와 55억원 규모 공급계약[공시]"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "라이콤, '천광' 레이저 모듈 첫 양산 수주…55억원 규모"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "라이콤, LIG디펜스앤에어로스페이스와 55억원 규모 공급계약[공시]"
     }
    ]
   }
