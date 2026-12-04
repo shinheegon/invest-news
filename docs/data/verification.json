@@ -1,6 +1,25 @@
 {
- "updatedAt": "2026-12-03T21:53:57+09:00",
+ "updatedAt": "2026-12-04T20:29:18+09:00",
  "cases": [
+  {
+   "name": "벡트로보틱스(457600)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-04",
+   "signals": [
+    "美AI전문가이사선임추진",
+    "초전도체신사업전환"
+   ],
+   "theme": "AI플랫폼/초전도체",
+   "status": "pending",
+   "checks": [],
+   "convScore": 2,
+   "convTier": "low",
+   "convSignals": [
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-04"
+  },
   {
    "name": "삼현(217660)",
    "type": "discovery",
@@ -72885,8 +72904,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 448,
-  "total": 835,
+  "pending": 449,
+  "total": 836,
   "byType": {
    "leading": {
     "verified": 163,
