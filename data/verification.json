@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T20:29:18+09:00",
+ "updatedAt": "2026-12-05T04:24:58+09:00",
  "cases": [
   {
    "name": "벡트로보틱스(457600)",
@@ -72895,6 +72895,133 @@
     "⚠️열세테마"
    ],
    "convStampedAt": "2026-12-02"
+  },
+  {
+   "name": "티엠씨(217590)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-05",
+   "signals": [
+    "캐파증설417억",
+    "AI전력테마ETF주간+48%",
+    "3일째저빈도반복"
+   ],
+   "theme": "AI전력/데이터센터",
+   "status": "pending",
+   "checks": [],
+   "convScore": 4,
+   "convTier": "mid",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "⚠️열세테마",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-05"
+  },
+  {
+   "name": "에이치케이(044780)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-05",
+   "signals": [
+    "실적턴어라운드3Q흑자전환",
+    "수주확대재점등"
+   ],
+   "theme": "AI전력/데이터센터",
+   "status": "pending",
+   "checks": [],
+   "convScore": 4,
+   "convTier": "mid",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "⚠️열세테마",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-05"
+  },
+  {
+   "name": "머큐리(100590)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-05",
+   "signals": [
+    "반복포착4회후재점등",
+    "생산기지구축",
+    "영업익198%증가"
+   ],
+   "theme": "AI전력/데이터센터",
+   "status": "pending",
+   "checks": [],
+   "convScore": 2,
+   "convTier": "low",
+   "convSignals": [
+    "반복포착",
+    "⚠️열세테마",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-05"
+  },
+  {
+   "name": "이엠앤아이",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-05",
+   "signals": [
+    "정부실증과제주관기관선정",
+    "공백후재등장"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": [],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "승세테마",
+    "구체촉발재"
+   ],
+   "convStampedAt": "2026-12-05"
+  },
+  {
+   "name": "대성하이텍(129920)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-05",
+   "signals": [
+    "9일연속반복",
+    "CES모멘텀으로+27.2%이미반영"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "에이텀(355690)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-05",
+   "signals": [
+    "누적35회최상위권",
+    "커버리지확산완료"
+   ],
+   "theme": "AI전력/전기차부품",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "코나아이(052400)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-05",
+   "signals": [
+    "+21%급등후반납",
+    "단기과열"
+   ],
+   "theme": "지역화폐",
+   "status": "pending",
+   "checks": []
   }
  ],
  "stats": {
@@ -72904,8 +73031,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 449,
-  "total": 836,
+  "pending": 456,
+  "total": 843,
   "byType": {
    "leading": {
     "verified": 163,
