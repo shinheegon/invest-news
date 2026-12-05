@@ -3,6 +3,12 @@
   "SK하이닉스(000660)": {
    "articles": [
     {
+     "date": "2026-12-06",
+     "source": "한국경제·증권",
+     "title": "美 공장 지으려다 中 허가에 막혀…SK하이닉스, 뉴욕 투자 철회 보도",
+     "link": "https://www.hankyung.com/article/2026120510407"
+    },
+    {
      "date": "2026-12-05",
      "source": "한국경제·경제",
      "title": "[속보] \"SK하이닉스, 美 450억달러 '낸드 공장 계획' 철회\"",
@@ -715,12 +721,6 @@
      "source": "연합인포맥스",
      "title": "SK하이닉스, 일본서 첫 '파트너스데이' 열었다…협력사와 방향성 공유",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4442240"
-    },
-    {
-     "date": "2026-10-31",
-     "source": "연합뉴스·경제",
-     "title": "SK하이닉스, 미주총괄 신설…HBM 이끈 안현 사장 배치",
-     "link": "https://www.yna.co.kr/view/AKR20261030072400003"
     }
    ]
   },
@@ -1451,6 +1451,12 @@
   "현대차(005380)": {
    "articles": [
     {
+     "date": "2026-12-06",
+     "source": "한국경제·경제",
+     "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
+     "link": "https://www.hankyung.com/article/2026120405761"
+    },
+    {
      "date": "2026-12-04",
      "source": "한국경제·증권",
      "title": "전기차 세액공제 호재, 현대차·기아 재평가 기대",
@@ -2163,12 +2169,6 @@
      "source": "연합인포맥스",
      "title": "현대차 정의선, 인도 모디 총리 만나…현지 성장 전략 설명",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4439110"
-    },
-    {
-     "date": "2026-10-13",
-     "source": "한국경제·경제",
-     "title": "현대차·테이트 '현대 커미션' 개막…타렉 아투이, '소리 풍경' 선보여",
-     "link": "https://www.hankyung.com/article/202610137773g"
     }
    ]
   },
@@ -6289,6 +6289,36 @@
   "엔비디아(NVDA)": {
    "articles": [
     {
+     "date": "2026-12-06",
+     "source": "한국경제·증권",
+     "title": "엔비디아 8% 급락…AI 수익성 우려에 나스닥 2.3% 하락 [월가 업&다운]",
+     "link": "https://www.hankyung.com/article/202612050956i"
+    },
+    {
+     "date": "2026-12-06",
+     "source": "한국경제·증권",
+     "title": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
+     "link": "https://www.hankyung.com/article/2026120509717"
+    },
+    {
+     "date": "2026-12-06",
+     "source": "뉴시스·경제",
+     "title": "엔비디아 이사회 \"젠슨 황 추문 깊이 조사하고 있다\"(종합)",
+     "link": "https://www.newsis.com/view/NISX20261205_0003896920"
+    },
+    {
+     "date": "2026-12-06",
+     "source": "뉴시스·경제",
+     "title": "\"엔비디아 보고서 제출 연기\" 소식에 뉴욕 증시 하락",
+     "link": "https://www.newsis.com/view/NISX20261205_0003896866"
+    },
+    {
+     "date": "2026-12-06",
+     "source": "m.news.nate.com",
+     "title": "- 엔비디아(NVDA) -7.81%(시총 약 2,500억달러 증발) — 이사회의 CEO 조사(수출통제 위반 여부)로 20년 만에 10-Q(분기보고서) 제출 연기.",
+     "link": "https://m.news.nate.com/view/20261205n02678"
+    },
+    {
      "date": "2026-12-05",
      "source": "한국경제·증권",
      "title": "엔비디아 7% 급락…오픈AI 성장 둔화 우려에 뉴욕증시 출렁[월가 업&다운]",
@@ -6977,36 +7007,6 @@
      "source": "연합뉴스·경제",
      "title": "[게시판] 하나운용, 엔비디아·AI 반도체 전망 웹세미나",
      "link": "https://www.yna.co.kr/view/AKR20261120110900008"
-    },
-    {
-     "date": "2026-11-21",
-     "source": "뉴시스·경제",
-     "title": "엔비디아 스캔들 후폭풍…中 AI 굴기에 '직격탄', 딥시크·알리바바 비상",
-     "link": "https://www.newsis.com/view/NISX20261120_0003876648"
-    },
-    {
-     "date": "2026-11-20",
-     "source": "한국경제·증권",
-     "title": "﻿엔비디아는 시스코의 재현인가 [조윤남의 사이클투자]",
-     "link": "https://www.hankyung.com/article/202611196403i"
-    },
-    {
-     "date": "2026-11-20",
-     "source": "한국경제·증권",
-     "title": "하루 늦게 덮친 엔비디아 후폭풍…韓 네오클라우드 '급락' [종목+]",
-     "link": "https://www.hankyung.com/article/2026111979176"
-    },
-    {
-     "date": "2026-11-20",
-     "source": "한국경제·증권",
-     "title": "엔비디아 이어 AMD도 '中 리스크'…삼전닉스 또 '와르르'",
-     "link": "https://www.hankyung.com/article/2026112092776"
-    },
-    {
-     "date": "2026-11-20",
-     "source": "한국경제·증권",
-     "title": "엔비디아 이어 AMD까지…\"AI서버 중국으로 넘어가\" 공매도 보고서 발칵",
-     "link": "https://www.hankyung.com/article/202611209209i"
     }
    ]
   },
@@ -11000,6 +11000,12 @@
   },
   "리노공업(058470)": {
    "articles": [
+    {
+     "date": "2026-12-06",
+     "source": "연합뉴스·경제",
+     "title": "노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"",
+     "link": "https://www.yna.co.kr/view/AKR20261205028900530"
+    },
     {
      "date": "2026-11-25",
      "source": "연합뉴스·경제",
@@ -25145,6 +25151,12 @@
   "테슬라(TSLA)": {
    "articles": [
     {
+     "date": "2026-12-06",
+     "source": "한국경제·경제",
+     "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
+     "link": "https://www.hankyung.com/article/2026120405761"
+    },
+    {
      "date": "2026-12-04",
      "source": "뉴시스·경제",
      "title": "\"테슬라·스페이스X, 성탄절 합병 발표 목표\"…테슬라 \"합의 안 돼\"",
@@ -25857,12 +25869,6 @@
      "source": "한국경제·경제",
      "title": "테슬라 로보택시 '눈'… 삼성·LG가 독점 공급 [퇴근길 30초 경제]",
      "link": "https://www.hankyung.com/article/202608044871H"
-    },
-    {
-     "date": "2026-08-04",
-     "source": "한국경제·경제",
-     "title": "[단독] 테슬라 로보택시의 '눈' 싹쓸이…삼성전기-LG이노텍 '잭팟'",
-     "link": "https://www.hankyung.com/article/202608044095i"
     }
    ]
   },
@@ -28230,6 +28236,12 @@
   },
   "하이트진로(000080)": {
    "articles": [
+    {
+     "date": "2026-12-06",
+     "source": "연합뉴스·경제",
+     "title": "[신상잇슈] 하이트진로 '일품진로 겨울 에디션'·파리바게뜨 '베리밤'",
+     "link": "https://www.yna.co.kr/view/AKR20261204108600030"
+    },
     {
      "date": "2026-11-20",
      "source": "연합뉴스·경제",
@@ -76677,6 +76689,12 @@
   "스타벅스(SBUX)": {
    "articles": [
     {
+     "date": "2026-12-06",
+     "source": "한국경제·경제",
+     "title": "공짜로 받은 컵을 2만원에?…줄서기 알바 등장한 스타벅스",
+     "link": "https://www.hankyung.com/article/2026120513217"
+    },
+    {
      "date": "2026-11-27",
      "source": "연합뉴스·경제",
      "title": "스타벅스 \"4분기 흑자 전환 목표…신규 출점보다 내실 강화\"(종합)",
@@ -82849,7 +82867,37 @@
      "link": "https://view.asiae.co.kr/article/2026120410242156040"
     }
    ]
+  },
+  "브릴스(468670)": {
+   "articles": [
+    {
+     "date": "2026-12-06",
+     "source": "아시아경제",
+     "title": "브릴스, 전진 대표 '이노비즈협회장 표창' 수상",
+     "link": "https://view.asiae.co.kr/article/2026120308374937784"
+    }
+   ]
+  },
+  "애니플러스(310200)": {
+   "articles": [
+    {
+     "date": "2026-12-06",
+     "source": "아시아경제",
+     "title": "애니플러스 \"내년 영업이익 올해보다 두배 이상 뛸 것\"",
+     "link": "https://view.asiae.co.kr/article/2026120308260057457"
+    }
+   ]
+  },
+  "와이즈버즈(273060)": {
+   "articles": [
+    {
+     "date": "2026-12-06",
+     "source": "아시아경제",
+     "title": "[클릭 e종목]\"와이즈버즈, CB 전액 상환…2027년 PER 4.1배 저평가\"",
+     "link": "https://view.asiae.co.kr/article/2026120307483696520"
+    }
+   ]
   }
  },
- "updatedAt": "2026-12-05T03:54:57+09:00"
+ "updatedAt": "2026-12-06T03:43:51+09:00"
 }

@@ -1,52 +1,28 @@
 {
- "updatedAt": "2026-12-05T03:55:42+09:00",
+ "updatedAt": "2026-12-06T03:44:48+09:00",
  "note": "원본 헤드라인의 반복 언급을 탐지한 조사 후보이며 투자권유가 아니다. 동일 기사 재실행은 한 번만 집계하고, 순수 악재 반복과 모호한 회사명은 제외한다.",
  "window": 30,
- "corpusToday": 650,
- "trackedCompanies": 606,
+ "corpusToday": 507,
+ "trackedCompanies": 600,
  "companies": [
-  {
-   "code": "052400",
-   "name": "코나아이",
-   "market": "KOSDAQ",
-   "cap": 5213,
-   "total": 7,
-   "recent": 6,
-   "activeDays": 4,
-   "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-05",
-   "score": 33.7,
-   "riskMentions": 2,
-   "catalystMentions": 3,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "[특징주] 코나아이, 지역화폐 예산확대에 21% 급등후 하락 마감(종합)"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "지역화폐 예산 확충 소식에…코나아이 연이틀 급등"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "[특징주] 코나아이, 지역화폐 예산확대에 21% 급등후 하락 마감(종합)"
-    }
-   ]
-  },
   {
    "code": "355690",
    "name": "에이텀",
    "market": "KOSDAQ",
    "cap": 574,
-   "total": 13,
-   "recent": 4,
+   "total": 12,
+   "recent": 3,
    "activeDays": 10,
-   "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-05",
-   "score": 33.1,
+   "firstSeen": "2026-11-07",
+   "lastSeen": "2026-12-06",
+   "score": 28.7,
    "riskMentions": 0,
-   "catalystMentions": 4,
+   "catalystMentions": 3,
    "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "에이텀, 전기차 ICCU 핵심 자성체 초슬림 통합 설계…북미·국내 전장사 적용 확대"
+    },
     {
      "date": "2026-12-05",
      "title": "에이텀, 전기차 ICCU 핵심 자성체 초슬림 통합 설계…북미·국내 전장사 적용 확대"
@@ -54,38 +30,34 @@
     {
      "date": "2026-12-04",
      "title": "에이텀, 전기차 ICCU 핵심 자성체 초슬림 통합 설계…북미·국내 전장사 적용 확대"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "에이텀, 전기차 충전부품 美·中 특허 출원…북미 상용차 겨냥"
     }
    ]
   },
   {
-   "code": "024850",
-   "name": "HLB이노베이션",
+   "code": "044780",
+   "name": "에이치케이",
    "market": "KOSDAQ",
-   "cap": 6981,
-   "total": 7,
-   "recent": 5,
-   "activeDays": 5,
+   "cap": 235,
+   "total": 8,
+   "recent": 3,
+   "activeDays": 8,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-05",
-   "score": 30.9,
+   "lastSeen": "2026-12-06",
+   "score": 26.7,
    "riskMentions": 0,
-   "catalystMentions": 0,
+   "catalystMentions": 3,
    "samples": [
     {
+     "date": "2026-12-06",
+     "title": "에이치케이, 전력설비 호황에 레이저 장비 수주 확대…잇단 교체 발주"
+    },
+    {
      "date": "2026-12-05",
-     "title": "HLB이노베이션, '주당 신주 0.05주 배정' 무상증자 결정"
+     "title": "에이치케이, 전력설비 호황에 레이저 장비 수주 확대…잇단 교체 발주"
     },
     {
      "date": "2026-12-04",
-     "title": "HLB이노베이션, '주당 신주 0.05주 배정' 무상증자 결정"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "HLB이노베이션, 주당 0.05주 무상증자 결정"
+     "title": "에이치케이, 전력설비 호황에 레이저 장비 수주 확대…잇단 교체 발주"
     }
    ]
   },
@@ -94,54 +66,54 @@
    "name": "한양증권",
    "market": "KOSPI",
    "cap": 2833,
-   "total": 11,
-   "recent": 4,
-   "activeDays": 8,
+   "total": 12,
+   "recent": 3,
+   "activeDays": 9,
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-05",
-   "score": 30.1,
+   "lastSeen": "2026-12-06",
+   "score": 26.7,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "한양증권, 매도증권 담보융자 이자율 연 9%→4.9%"
+    },
     {
      "date": "2026-12-05",
      "title": "한양증권, 매도증권 담보융자 이자율 연 9%→4.9%"
     },
     {
      "date": "2026-12-04",
-     "title": "한양증권, 매도증권 담보융자 이자율 연 9%→4.9%"
-    },
-    {
-     "date": "2026-12-03",
      "title": "한양증권, 매도증권 담보융자 이자율 연 9%→4.9%"
     }
    ]
   },
   {
-   "code": "0273T0",
-   "name": "TIGER 미국3개지수액티브",
-   "market": "KOSPI",
-   "cap": 2047,
-   "total": 6,
+   "code": "052400",
+   "name": "코나아이",
+   "market": "KOSDAQ",
+   "cap": 5213,
+   "total": 8,
    "recent": 4,
    "activeDays": 5,
-   "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-05",
-   "score": 26.5,
-   "riskMentions": 0,
+   "firstSeen": "2026-11-20",
+   "lastSeen": "2026-12-06",
+   "score": 25.5,
+   "riskMentions": 3,
    "catalystMentions": 3,
    "samples": [
     {
+     "date": "2026-12-06",
+     "title": "[특징주] 코나아이, 지역화폐 예산확대에 21% 급등후 하락 마감(종합)"
+    },
+    {
      "date": "2026-12-05",
-     "title": "미래에셋운용, 'TIGER 미국3개지수액티브' ETF로 장기 적립식 투자 해법 제시"
+     "title": "[특징주] 코나아이, 지역화폐 예산확대에 21% 급등후 하락 마감(종합)"
     },
     {
      "date": "2026-12-04",
-     "title": "미래에셋운용, 'TIGER 미국3개지수액티브' ETF로 장기 적립식 투자 해법 제시"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "미래에셋운용, 'TIGER 미국3개지수액티브' ETF로 장기 적립식 투자 해법 제시"
+     "title": "지역화폐 예산 확충 소식에…코나아이 연이틀 급등"
     }
    ]
   },
@@ -153,51 +125,51 @@
    "total": 7,
    "recent": 3,
    "activeDays": 7,
-   "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-05",
+   "firstSeen": "2026-11-07",
+   "lastSeen": "2026-12-06",
    "score": 25.2,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
     {
+     "date": "2026-12-06",
+     "title": "제이알글로벌리츠, 채무변제안 가결…사채권자 찬성률 97.96%"
+    },
+    {
      "date": "2026-12-05",
      "title": "제이알글로벌리츠, 채무변제안 가결…사채권자 찬성률 97.96%"
     },
     {
      "date": "2026-12-04",
-     "title": "제이알글로벌리츠, 채무변제안 가결…사채권자 찬성률 97.96%"
-    },
-    {
-     "date": "2026-12-03",
      "title": "제이알글로벌리츠, 채무변제안 가결…사채권자 찬성률 97.96%"
     }
    ]
   },
   {
-   "code": "457600",
-   "name": "벡트로보틱스",
-   "market": "KOSDAQ",
-   "cap": 406,
-   "total": 5,
-   "recent": 4,
-   "activeDays": 4,
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-05",
-   "score": 25.0,
+   "code": "272450",
+   "name": "진에어",
+   "market": "KOSPI",
+   "cap": 4134,
+   "total": 9,
+   "recent": 3,
+   "activeDays": 7,
+   "firstSeen": "2026-11-13",
+   "lastSeen": "2026-12-06",
+   "score": 24.2,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
     {
+     "date": "2026-12-06",
+     "title": "진에어·에어부산, 어린이 환자 위문행사"
+    },
+    {
      "date": "2026-12-05",
-     "title": "벡트로보틱스, 美 '슈퍼매틱스 AI 플랫폼' 핵심 인사 이사 선임 추진"
+     "title": "진에어·에어부산, 어린이 환자 위문행사"
     },
     {
      "date": "2026-12-04",
-     "title": "벡트로보틱스, 美 '슈퍼매틱스 AI 플랫폼' 핵심 인사 이사 선임 추진"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "벡트로보틱스, 초전도체 신사업에 '美 AI 전문가' 전진배치…이사회 합류 추진"
+     "title": "진에어·에어부산, 어린이 환자 위문행사"
     }
    ]
   },
@@ -230,6 +202,174 @@
    ]
   },
   {
+   "code": "0273T0",
+   "name": "TIGER 미국3개지수액티브",
+   "market": "KOSPI",
+   "cap": 2047,
+   "total": 7,
+   "recent": 3,
+   "activeDays": 6,
+   "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-06",
+   "score": 23.2,
+   "riskMentions": 0,
+   "catalystMentions": 3,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "미래에셋운용, 'TIGER 미국3개지수액티브' ETF로 장기 적립식 투자 해법 제시"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "미래에셋운용, 'TIGER 미국3개지수액티브' ETF로 장기 적립식 투자 해법 제시"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "미래에셋운용, 'TIGER 미국3개지수액티브' ETF로 장기 적립식 투자 해법 제시"
+    }
+   ]
+  },
+  {
+   "code": "024850",
+   "name": "HLB이노베이션",
+   "market": "KOSDAQ",
+   "cap": 6981,
+   "total": 8,
+   "recent": 3,
+   "activeDays": 6,
+   "firstSeen": "2026-11-09",
+   "lastSeen": "2026-12-06",
+   "score": 22.7,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "HLB이노베이션, '주당 신주 0.05주 배정' 무상증자 결정"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "HLB이노베이션, '주당 신주 0.05주 배정' 무상증자 결정"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "HLB이노베이션, '주당 신주 0.05주 배정' 무상증자 결정"
+    }
+   ]
+  },
+  {
+   "code": "259630",
+   "name": "엠플러스",
+   "market": "KOSDAQ",
+   "cap": 1002,
+   "total": 5,
+   "recent": 3,
+   "activeDays": 5,
+   "firstSeen": "2026-11-16",
+   "lastSeen": "2026-12-06",
+   "score": 22.1,
+   "riskMentions": 0,
+   "catalystMentions": 3,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "[클릭 e종목]\"엠플러스, 방산·전고체 배터리로 수주 다변화…글로벌 공급망 진입\""
+    },
+    {
+     "date": "2026-12-05",
+     "title": "[클릭 e종목]\"엠플러스, 방산·전고체 배터리로 수주 다변화…글로벌 공급망 진입\""
+    },
+    {
+     "date": "2026-12-04",
+     "title": "[클릭 e종목]\"엠플러스, 방산·전고체 배터리로 수주 다변화…글로벌 공급망 진입\""
+    }
+   ]
+  },
+  {
+   "code": "273060",
+   "name": "와이즈버즈",
+   "market": "KOSDAQ",
+   "cap": 536,
+   "total": 5,
+   "recent": 3,
+   "activeDays": 5,
+   "firstSeen": "2026-11-18",
+   "lastSeen": "2026-12-06",
+   "score": 22.1,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "[클릭 e종목]\"와이즈버즈, CB 전액 상환…2027년 PER 4.1배 저평가\""
+    },
+    {
+     "date": "2026-12-05",
+     "title": "[클릭 e종목]\"와이즈버즈, CB 전액 상환…2027년 PER 4.1배 저평가\""
+    },
+    {
+     "date": "2026-12-04",
+     "title": "[클릭 e종목]\"와이즈버즈, CB 전액 상환…2027년 PER 4.1배 저평가\""
+    }
+   ]
+  },
+  {
+   "code": "419530",
+   "name": "SAMG엔터",
+   "market": "KOSDAQ",
+   "cap": 1480,
+   "total": 5,
+   "recent": 3,
+   "activeDays": 5,
+   "firstSeen": "2026-11-18",
+   "lastSeen": "2026-12-06",
+   "score": 22.1,
+   "riskMentions": 0,
+   "catalystMentions": 3,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "SAMG엔터 '메탈카드봇', 반다이와 일본 시장 진출…내년 4월 완구 출시"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "SAMG엔터 '메탈카드봇', 반다이와 일본 시장 진출…내년 4월 완구 출시"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "SAMG엔터 '메탈카드봇', 반다이와 일본 시장 진출…내년 4월 완구 출시"
+    }
+   ]
+  },
+  {
+   "code": "457600",
+   "name": "벡트로보틱스",
+   "market": "KOSDAQ",
+   "cap": 406,
+   "total": 6,
+   "recent": 3,
+   "activeDays": 5,
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-06",
+   "score": 21.6,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "벡트로보틱스, 美 '슈퍼매틱스 AI 플랫폼' 핵심 인사 이사 선임 추진"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "벡트로보틱스, 美 '슈퍼매틱스 AI 플랫폼' 핵심 인사 이사 선임 추진"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "벡트로보틱스, 美 '슈퍼매틱스 AI 플랫폼' 핵심 인사 이사 선임 추진"
+    }
+   ]
+  },
+  {
    "code": "347700",
    "name": "스피어",
    "market": "KOSDAQ",
@@ -258,86 +398,226 @@
    ]
   },
   {
-   "code": "273060",
-   "name": "와이즈버즈",
+   "code": "357880",
+   "name": "SKAI",
    "market": "KOSDAQ",
-   "cap": 536,
+   "cap": 682,
    "total": 4,
    "recent": 3,
    "activeDays": 4,
-   "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-05",
+   "firstSeen": "2026-11-10",
+   "lastSeen": "2026-12-06",
    "score": 20.6,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
     {
+     "date": "2026-12-06",
+     "title": "SKAI·KAIST, 제조 피지컬AI 세계 1강 도전…글로벌 빅테크 서울 집결"
+    },
+    {
      "date": "2026-12-05",
-     "title": "[클릭 e종목]\"와이즈버즈, CB 전액 상환…2027년 PER 4.1배 저평가\""
+     "title": "SKAI·KAIST, 제조 피지컬AI 세계 1강 도전…글로벌 빅테크 서울 집결"
     },
     {
      "date": "2026-12-04",
-     "title": "[클릭 e종목]\"와이즈버즈, CB 전액 상환…2027년 PER 4.1배 저평가\""
-    },
-    {
-     "date": "2026-12-03",
-     "title": "[클릭 e종목]\"와이즈버즈, CB 전액 상환…2027년 PER 4.1배 저평가\""
+     "title": "SKAI·KAIST, 제조 피지컬AI 세계 1강 도전…글로벌 빅테크 서울 집결"
     }
    ]
   },
   {
-   "code": "419530",
-   "name": "SAMG엔터",
+   "code": "405920",
+   "name": "나라셀라",
    "market": "KOSDAQ",
-   "cap": 1480,
+   "cap": 198,
    "total": 4,
    "recent": 3,
    "activeDays": 4,
-   "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-05",
+   "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-06",
    "score": 20.6,
    "riskMentions": 0,
    "catalystMentions": 3,
    "samples": [
     {
+     "date": "2026-12-06",
+     "title": "자체 효모·감압 증류 프리미엄 소주…나라셀라, '나라25' 출시"
+    },
+    {
      "date": "2026-12-05",
-     "title": "SAMG엔터 '메탈카드봇', 반다이와 일본 시장 진출…내년 4월 완구 출시"
+     "title": "자체 효모·감압 증류 프리미엄 소주…나라셀라, '나라25' 출시"
     },
     {
      "date": "2026-12-04",
-     "title": "SAMG엔터 '메탈카드봇', 반다이와 일본 시장 진출…내년 4월 완구 출시"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "SAMG엔터 '메탈카드봇', 반다이와 일본 시장 진출…내년 4월 완구 출시"
+     "title": "자체 효모·감압 증류 프리미엄 소주…나라셀라, '나라25' 출시"
     }
    ]
   },
   {
-   "code": "044780",
-   "name": "에이치케이",
-   "market": "KOSDAQ",
-   "cap": 235,
-   "total": 7,
-   "recent": 2,
-   "activeDays": 7,
-   "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-05",
-   "score": 20.3,
+   "code": "0273G0",
+   "name": "IBK K-AI반도체코어테크TOP3채권혼합50",
+   "market": "KOSPI",
+   "cap": 252,
+   "total": 4,
+   "recent": 3,
+   "activeDays": 4,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-06",
+   "score": 20.6,
    "riskMentions": 0,
-   "catalystMentions": 2,
+   "catalystMentions": 0,
    "samples": [
     {
+     "date": "2026-12-06",
+     "title": "IBK운용, 'IBK K-AI반도체코어테크TOP3채권혼합50 ETF' 신규 상장"
+    },
+    {
      "date": "2026-12-05",
-     "title": "에이치케이, 전력설비 호황에 레이저 장비 수주 확대…잇단 교체 발주"
+     "title": "IBK운용, 'IBK K-AI반도체코어테크TOP3채권혼합50 ETF' 신규 상장"
     },
     {
      "date": "2026-12-04",
-     "title": "에이치케이, 전력설비 호황에 레이저 장비 수주 확대…잇단 교체 발주"
+     "title": "IBK운용, 'IBK K-AI반도체코어테크TOP3채권혼합50 ETF' 신규 상장"
+    }
+   ]
+  },
+  {
+   "code": "084650",
+   "name": "랩지노믹스",
+   "market": "KOSDAQ",
+   "cap": 396,
+   "total": 4,
+   "recent": 3,
+   "activeDays": 4,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-06",
+   "score": 20.6,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "랩지노믹스, 취약X증후군 진단키트 유럽 기술이전"
     },
     {
-     "date": "2026-11-13",
-     "title": "에이치케이, 3분기 매출 56%↑에 흑자전환…美 리쇼어링 수혜 가시화"
+     "date": "2026-12-05",
+     "title": "랩지노믹스, 취약X증후군 진단키트 유럽 기술이전"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "랩지노믹스, 취약X증후군 진단키트 유럽 기술이전"
+    }
+   ]
+  },
+  {
+   "code": "468670",
+   "name": "브릴스",
+   "market": "KOSDAQ",
+   "cap": 1339,
+   "total": 4,
+   "recent": 3,
+   "activeDays": 4,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-06",
+   "score": 20.6,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "브릴스, 전진 대표 '이노비즈협회장 표창' 수상"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "브릴스, 전진 대표 '이노비즈협회장 표창' 수상"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "브릴스, 전진 대표 '이노비즈협회장 표창' 수상"
+    }
+   ]
+  },
+  {
+   "code": "310200",
+   "name": "애니플러스",
+   "market": "KOSDAQ",
+   "cap": 1343,
+   "total": 4,
+   "recent": 3,
+   "activeDays": 4,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-06",
+   "score": 20.6,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "애니플러스 \"내년 영업이익 올해보다 두배 이상 뛸 것\""
+    },
+    {
+     "date": "2026-12-05",
+     "title": "애니플러스 \"내년 영업이익 올해보다 두배 이상 뛸 것\""
+    },
+    {
+     "date": "2026-12-04",
+     "title": "애니플러스 \"내년 영업이익 올해보다 두배 이상 뛸 것\""
+    }
+   ]
+  },
+  {
+   "code": "287840",
+   "name": "인투셀",
+   "market": "KOSDAQ",
+   "cap": 2063,
+   "total": 4,
+   "recent": 3,
+   "activeDays": 4,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-06",
+   "score": 20.6,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "인투셀, ADC 플랫폼·파이프라인 동시 확장…임상 초기 기술이전 추진"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "인투셀, ADC 플랫폼·파이프라인 동시 확장…임상 초기 기술이전 추진"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "인투셀, ADC 플랫폼·파이프라인 동시 확장…임상 초기 기술이전 추진"
+    }
+   ]
+  },
+  {
+   "code": "217590",
+   "name": "티엠씨",
+   "market": "KOSPI",
+   "cap": 2332,
+   "total": 4,
+   "recent": 3,
+   "activeDays": 4,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-06",
+   "score": 20.6,
+   "riskMentions": 0,
+   "catalystMentions": 3,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "티엠씨, 417억원 규모 중전압 케이블 생산시설 투자"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "티엠씨, 417억원 규모 중전압 케이블 생산시설 투자"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "티엠씨, 417억원 규모 중전압 케이블 생산시설 투자"
     }
    ]
   },
@@ -370,411 +650,23 @@
    ]
   },
   {
-   "code": "272450",
-   "name": "진에어",
-   "market": "KOSPI",
-   "cap": 4134,
-   "total": 9,
-   "recent": 2,
-   "activeDays": 7,
-   "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-05",
-   "score": 19.3,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "진에어·에어부산, 어린이 환자 위문행사"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "진에어·에어부산, 어린이 환자 위문행사"
-    },
-    {
-     "date": "2026-12-02",
-     "title": "진에어, 국내 LCC 최초 스타링크 도입…기내 와이파이 전면 무료"
-    }
-   ]
-  },
-  {
-   "code": "0273G0",
-   "name": "IBK K-AI반도체코어테크TOP3채권혼합50",
-   "market": "KOSPI",
-   "cap": 252,
-   "total": 3,
-   "recent": 3,
-   "activeDays": 3,
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-05",
-   "score": 19.1,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "IBK운용, 'IBK K-AI반도체코어테크TOP3채권혼합50 ETF' 신규 상장"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "IBK운용, 'IBK K-AI반도체코어테크TOP3채권혼합50 ETF' 신규 상장"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "IBK운용, 'IBK K-AI반도체코어테크TOP3채권혼합50 ETF' 신규 상장"
-    }
-   ]
-  },
-  {
-   "code": "084650",
-   "name": "랩지노믹스",
-   "market": "KOSDAQ",
-   "cap": 396,
-   "total": 3,
-   "recent": 3,
-   "activeDays": 3,
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-05",
-   "score": 19.1,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "랩지노믹스, 취약X증후군 진단키트 유럽 기술이전"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "랩지노믹스, 취약X증후군 진단키트 유럽 기술이전"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "랩지노믹스, 취약X증후군 진단키트 유럽 기술이전"
-    }
-   ]
-  },
-  {
-   "code": "468670",
-   "name": "브릴스",
-   "market": "KOSDAQ",
-   "cap": 1339,
-   "total": 3,
-   "recent": 3,
-   "activeDays": 3,
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-05",
-   "score": 19.1,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "브릴스, 전진 대표 '이노비즈협회장 표창' 수상"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "브릴스, 전진 대표 '이노비즈협회장 표창' 수상"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "브릴스, 전진 대표 '이노비즈협회장 표창' 수상"
-    }
-   ]
-  },
-  {
-   "code": "310200",
-   "name": "애니플러스",
-   "market": "KOSDAQ",
-   "cap": 1343,
-   "total": 3,
-   "recent": 3,
-   "activeDays": 3,
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-05",
-   "score": 19.1,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "애니플러스 \"내년 영업이익 올해보다 두배 이상 뛸 것\""
-    },
-    {
-     "date": "2026-12-04",
-     "title": "애니플러스 \"내년 영업이익 올해보다 두배 이상 뛸 것\""
-    },
-    {
-     "date": "2026-12-03",
-     "title": "애니플러스 \"내년 영업이익 올해보다 두배 이상 뛸 것\""
-    }
-   ]
-  },
-  {
-   "code": "287840",
-   "name": "인투셀",
-   "market": "KOSDAQ",
-   "cap": 2063,
-   "total": 3,
-   "recent": 3,
-   "activeDays": 3,
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-05",
-   "score": 19.1,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "인투셀, ADC 플랫폼·파이프라인 동시 확장…임상 초기 기술이전 추진"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "인투셀, ADC 플랫폼·파이프라인 동시 확장…임상 초기 기술이전 추진"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "인투셀, ADC 플랫폼·파이프라인 동시 확장…임상 초기 기술이전 추진"
-    }
-   ]
-  },
-  {
-   "code": "217590",
-   "name": "티엠씨",
-   "market": "KOSPI",
-   "cap": 2332,
-   "total": 3,
-   "recent": 3,
-   "activeDays": 3,
-   "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-05",
-   "score": 19.1,
-   "riskMentions": 0,
-   "catalystMentions": 3,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "티엠씨, 417억원 규모 중전압 케이블 생산시설 투자"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "티엠씨, 417억원 규모 중전압 케이블 생산시설 투자"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "티엠씨, 417억원 규모 중전압 케이블 생산시설 투자"
-    }
-   ]
-  },
-  {
-   "code": "0039P0",
-   "name": "매드업",
-   "market": "KOSDAQ",
-   "cap": 1827,
-   "total": 4,
-   "recent": 3,
-   "activeDays": 3,
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-04",
-   "score": 18.6,
-   "riskMentions": 0,
-   "catalystMentions": 3,
-   "samples": [
-    {
-     "date": "2026-12-04",
-     "title": "\"AI 광고로 영업익 확대·고객 기반 확대…매드업, 목표가 유지\" [클릭 e종목]"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "매드업, AI로 광고업 판 바꾼다…내년 영업익 60% 성장 전망"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "\"AI 광고로 영업익 확대·고객 기반 확대…매드업, 목표가 유지\" [클릭 e종목]"
-    }
-   ]
-  },
-  {
-   "code": "259630",
-   "name": "엠플러스",
-   "market": "KOSDAQ",
-   "cap": 1002,
-   "total": 4,
-   "recent": 2,
-   "activeDays": 4,
-   "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-05",
-   "score": 15.8,
-   "riskMentions": 0,
-   "catalystMentions": 2,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "[클릭 e종목]\"엠플러스, 방산·전고체 배터리로 수주 다변화…글로벌 공급망 진입\""
-    },
-    {
-     "date": "2026-12-04",
-     "title": "[클릭 e종목]\"엠플러스, 방산·전고체 배터리로 수주 다변화…글로벌 공급망 진입\""
-    },
-    {
-     "date": "2026-11-17",
-     "title": "엠플러스, '전고체 배터리' 양산시장 뚫었다…글로벌 기업서 200억대 수주"
-    }
-   ]
-  },
-  {
-   "code": "256940",
-   "name": "킵스파마",
-   "market": "KOSDAQ",
-   "cap": 909,
-   "total": 4,
-   "recent": 2,
-   "activeDays": 4,
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-05",
-   "score": 15.8,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "킵스파마, '항암제 포트폴리오' 확장 통했다…빅씽크 매출 168% 급증"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "킵스파마, '항암제 포트폴리오' 확장 통했다…빅씽크 매출 168% 급증"
-    },
-    {
-     "date": "2026-11-24",
-     "title": "킵스파마, 항암 신약 '린파자 병용' 성과 가시화…2027년 승부수"
-    }
-   ]
-  },
-  {
-   "code": "032800",
-   "name": "판타지오",
-   "market": "KOSDAQ",
-   "cap": 210,
-   "total": 4,
-   "recent": 2,
-   "activeDays": 4,
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-05",
-   "score": 15.8,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "판타지오, 시청률 23% '김부장'으로 제작사상 수상…콘텐츠 경쟁력 부각"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "판타지오, 시청률 23% '김부장'으로 제작사상 수상…콘텐츠 경쟁력 부각"
-    },
-    {
-     "date": "2026-11-18",
-     "title": "판타지오, 7~9월 매출 252억원…드라마 제작 성과 확대"
-    }
-   ]
-  },
-  {
-   "code": "357880",
-   "name": "SKAI",
-   "market": "KOSDAQ",
-   "cap": 682,
-   "total": 3,
-   "recent": 2,
-   "activeDays": 3,
-   "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-05",
-   "score": 14.2,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "SKAI·KAIST, 제조 피지컬AI 세계 1강 도전…글로벌 빅테크 서울 집결"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "SKAI·KAIST, 제조 피지컬AI 세계 1강 도전…글로벌 빅테크 서울 집결"
-    },
-    {
-     "date": "2026-11-10",
-     "title": "SKAI, 건보공단 허위취득 탐지 시스템 구축…그래프DB로 부정가입 잡는다"
-    }
-   ]
-  },
-  {
-   "code": "017810",
-   "name": "풀무원",
-   "market": "KOSPI",
-   "cap": 2912,
-   "total": 3,
-   "recent": 2,
-   "activeDays": 3,
-   "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-05",
-   "score": 14.2,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "[게시판] 풀무원, AI 경영시스템 국제표준 'ISO 42001' 인증 획득"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "[게시판] 풀무원, AI 경영시스템 국제표준 'ISO 42001' 인증 획득"
-    },
-    {
-     "date": "2026-11-20",
-     "title": "풀무원 미국법인, 현지 두부 자회사에 운영자금 532억원 투입"
-    }
-   ]
-  },
-  {
-   "code": "405920",
-   "name": "나라셀라",
-   "market": "KOSDAQ",
-   "cap": 198,
-   "total": 3,
-   "recent": 2,
-   "activeDays": 3,
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-05",
-   "score": 14.2,
-   "riskMentions": 0,
-   "catalystMentions": 2,
-   "samples": [
-    {
-     "date": "2026-12-05",
-     "title": "자체 효모·감압 증류 프리미엄 소주…나라셀라, '나라25' 출시"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "자체 효모·감압 증류 프리미엄 소주…나라셀라, '나라25' 출시"
-    },
-    {
-     "date": "2026-11-26",
-     "title": "'국내 와인 수입사 첫 상장' 나라셀라, 소주 시장 진출"
-    }
-   ]
-  },
-  {
    "code": "100590",
    "name": "머큐리",
    "market": "KOSDAQ",
    "cap": 782,
-   "total": 4,
-   "recent": 2,
-   "activeDays": 3,
+   "total": 5,
+   "recent": 3,
+   "activeDays": 4,
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-05",
-   "score": 13.8,
+   "lastSeen": "2026-12-06",
+   "score": 20.1,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "머큐리, 문경에 광케이블 생산기지 구축…AI 인프라 시장 공략"
+    },
     {
      "date": "2026-12-05",
      "title": "머큐리, 문경에 광케이블 생산기지 구축…AI 인프라 시장 공략"
@@ -782,10 +674,6 @@
     {
      "date": "2026-12-04",
      "title": "머큐리, 문경에 광케이블 생산기지 구축…AI 인프라 시장 공략"
-    },
-    {
-     "date": "2026-11-10",
-     "title": "머큐리, 3분기 영업익 40억…전분기 대비 198% 증가"
     }
    ]
   },
@@ -794,15 +682,19 @@
    "name": "에어부산",
    "market": "KOSPI",
    "cap": 3323,
-   "total": 5,
-   "recent": 2,
-   "activeDays": 3,
+   "total": 6,
+   "recent": 3,
+   "activeDays": 4,
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-05",
-   "score": 13.3,
+   "lastSeen": "2026-12-06",
+   "score": 19.6,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "진에어·에어부산, 어린이 환자 위문행사"
+    },
     {
      "date": "2026-12-05",
      "title": "진에어·에어부산, 어린이 환자 위문행사"
@@ -810,10 +702,6 @@
     {
      "date": "2026-12-04",
      "title": "진에어·에어부산, 어린이 환자 위문행사"
-    },
-    {
-     "date": "2026-11-13",
-     "title": "진에어·에어서울·에어부산 합병 인가…내년 3월17일 통합 LCC 출범"
     }
    ]
   },
@@ -822,15 +710,19 @@
    "name": "이노시뮬레이션",
    "market": "KOSDAQ",
    "cap": 224,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
+   "total": 3,
+   "recent": 3,
+   "activeDays": 3,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-05",
-   "score": 12.7,
+   "lastSeen": "2026-12-06",
+   "score": 19.1,
    "riskMentions": 0,
-   "catalystMentions": 2,
+   "catalystMentions": 3,
    "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "[클릭 e종목]\"이노시뮬레이션, 방산 수주 확대에 4분기 실적 반등…피지컬AI 플랫폼 주목\""
+    },
     {
      "date": "2026-12-05",
      "title": "[클릭 e종목]\"이노시뮬레이션, 방산 수주 확대에 4분기 실적 반등…피지컬AI 플랫폼 주목\""
@@ -838,6 +730,118 @@
     {
      "date": "2026-12-04",
      "title": "[클릭 e종목]\"이노시뮬레이션, 방산 수주 확대에 4분기 실적 반등…피지컬AI 플랫폼 주목\""
+    }
+   ]
+  },
+  {
+   "code": "027040",
+   "name": "서울전자통신",
+   "market": "KOSDAQ",
+   "cap": 351,
+   "total": 3,
+   "recent": 3,
+   "activeDays": 3,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
+   "score": 19.1,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "서울전자통신, 151억원 제3자 배정 유상증자"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "서울전자통신, 151억원 제3자 배정 유상증자"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "서울전자통신, 151억원 제3자 배정 유상증자"
+    }
+   ]
+  },
+  {
+   "code": "418250",
+   "name": "시큐레터",
+   "market": "KOSDAQ",
+   "cap": 500,
+   "total": 3,
+   "recent": 3,
+   "activeDays": 3,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
+   "score": 19.1,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "시큐레터, 3억원 유상증자…임차성에 제3자배정"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "시큐레터, 3억원 유상증자…임차성에 제3자배정"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "시큐레터, 3억원 유상증자…임차성에 제3자배정"
+    }
+   ]
+  },
+  {
+   "code": "156100",
+   "name": "엘앤케이바이오",
+   "market": "KOSDAQ",
+   "cap": 1103,
+   "total": 3,
+   "recent": 3,
+   "activeDays": 3,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
+   "score": 19.1,
+   "riskMentions": 0,
+   "catalystMentions": 3,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "엘앤케이바이오, 높이확장형 케이지 브라질 허가…내년 공급 개시"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "엘앤케이바이오, 높이확장형 케이지 브라질 허가…내년 공급 개시"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "엘앤케이바이오, 높이확장형 케이지 브라질 허가…내년 공급 개시"
+    }
+   ]
+  },
+  {
+   "code": "018000",
+   "name": "유니슨",
+   "market": "KOSDAQ",
+   "cap": 2467,
+   "total": 3,
+   "recent": 3,
+   "activeDays": 3,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
+   "score": 19.1,
+   "riskMentions": 0,
+   "catalystMentions": 3,
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "title": "유니슨, 경영 안정성 강화·글로벌 사업 확대 위한 임시 이사회 개최"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "유니슨, 경영 안정성 강화·글로벌 사업 확대 위한 임시 이사회 개최"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "유니슨, 경영 안정성 강화·글로벌 사업 확대 위한 임시 이사회 개최"
     }
    ]
   }
