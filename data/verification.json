@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T04:13:16+09:00",
+ "updatedAt": "2026-12-06T12:42:37+09:00",
  "cases": [
   {
    "name": "벡트로보틱스(457600)",
@@ -73022,6 +73022,114 @@
    "theme": "지역화폐",
    "status": "pending",
    "checks": []
+  },
+  {
+   "name": "이노시뮬레이션(274400)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-06",
+   "signals": [
+    "방산수주확대4분기실적반등",
+    "피지컬AI플랫폼결합",
+    "신규출몰"
+   ],
+   "theme": "방산/피지컬AI(⚠️방산 경계테마)",
+   "status": "pending",
+   "checks": [],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-06"
+  },
+  {
+   "name": "엠플러스(259630)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-06",
+   "signals": [
+    "방산·전고체배터리수주다변화",
+    "글로벌공급망진입",
+    "3주침묵후재점등"
+   ],
+   "theme": "방산·이차전지(⚠️이중 경계테마)",
+   "status": "pending",
+   "checks": [],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-06"
+  },
+  {
+   "name": "SKAI(357880)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-06",
+   "signals": [
+    "KAIST제조피지컬AI협업선언",
+    "⚠️구체계약수치미확인(약신호)"
+   ],
+   "theme": "피지컬AI",
+   "status": "pending",
+   "checks": [],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-06"
+  },
+  {
+   "name": "스피어(347700)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-06",
+   "signals": [
+    "美우주항공특수합금연속계약122.7억",
+    "5천만달러수출의탑",
+    "3주침묵후재점등"
+   ],
+   "theme": "우주/방산(⚠️경계테마)",
+   "status": "pending",
+   "checks": [],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-06"
+  },
+  {
+   "name": "에스엠코어(007820)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-06",
+   "signals": [
+    "SK하이닉스向OHT로드맵확보",
+    "기관커버리지전혀없음",
+    "반복재확인"
+   ],
+   "theme": "반도체공장 로봇팹 전환",
+   "status": "pending",
+   "checks": [],
+   "convScore": 5,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "승세테마"
+   ],
+   "convStampedAt": "2026-12-06"
   }
  ],
  "stats": {
@@ -73031,8 +73139,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 456,
-  "total": 843,
+  "pending": 461,
+  "total": 848,
   "byType": {
    "leading": {
     "verified": 163,
