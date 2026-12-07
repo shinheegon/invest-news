@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T04:05:31+09:00",
+ "updatedAt": "2026-12-07T12:44:29+09:00",
  "cases": [
   {
    "name": "벡트로보틱스(457600)",
@@ -73130,6 +73130,19 @@
     "승세테마"
    ],
    "convStampedAt": "2026-12-06"
+  },
+  {
+   "name": "삼성SDS(018260)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-07",
+   "signals": [
+    "PQC전환수혜기대로장중+14.29%급등",
+    "이미반영"
+   ],
+   "theme": "양자내성암호(PQC)/보안",
+   "status": "pending",
+   "checks": []
   }
  ],
  "stats": {
@@ -73139,8 +73152,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 461,
-  "total": 848,
+  "pending": 462,
+  "total": 849,
   "byType": {
    "leading": {
     "verified": 163,
