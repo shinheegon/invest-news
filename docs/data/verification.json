@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T17:03:50+09:00",
+ "updatedAt": "2026-12-09T07:27:43+09:00",
  "cases": [
   {
    "name": "벡트로보틱스(457600)",
@@ -73205,6 +73205,228 @@
     "틈새레이더"
    ],
    "convStampedAt": "2026-12-08"
+  },
+  {
+   "name": "오브젠(417860)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-09",
+   "signals": [
+    "MS매니지드파트너선정"
+   ],
+   "theme": "AI서비스/시스템통합",
+   "status": "pending",
+   "checks": [],
+   "convScore": 4,
+   "convTier": "mid",
+   "convSignals": [
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-09"
+  },
+  {
+   "name": "벡트로보틱스(457600)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-09",
+   "signals": [
+    "美파트너기술연계",
+    "이사선임추진"
+   ],
+   "theme": "AI플랫폼/초전도체",
+   "status": "pending",
+   "checks": [],
+   "convScore": 5,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-09"
+  },
+  {
+   "name": "다이나믹솔루션(290660)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-09",
+   "signals": [
+    "M&A즉시매출편입",
+    "재점등"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": [],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "승세테마",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-09"
+  },
+  {
+   "name": "티엠씨(217590)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-09",
+   "signals": [
+    "캐파증설",
+    "반복포착9회"
+   ],
+   "theme": "AI전력/데이터센터",
+   "status": "pending",
+   "checks": [],
+   "convScore": 2,
+   "convTier": "low",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "⚠️열세테마"
+   ],
+   "convStampedAt": "2026-12-09"
+  },
+  {
+   "name": "정원엔시스(045510)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-09",
+   "signals": [
+    "경영진선임",
+    "매출턴어라운드438%"
+   ],
+   "theme": "AI인프라/피지컬AI",
+   "status": "pending",
+   "checks": [],
+   "convScore": 5,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-09"
+  },
+  {
+   "name": "GRT(900290)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-09",
+   "signals": [
+    "해외법인설립",
+    "⚠️열세경계테마"
+   ],
+   "theme": "반도체소재 공급망",
+   "status": "pending",
+   "checks": [],
+   "convScore": 4,
+   "convTier": "mid",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "⚠️열세테마",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-09"
+  },
+  {
+   "name": "오브젠(417860)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-09",
+   "signals": [
+    "대형파트너인증"
+   ],
+   "theme": "AI서비스/시스템통합",
+   "status": "pending",
+   "checks": [],
+   "convScore": 4,
+   "convTier": "mid",
+   "convSignals": [
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-09"
+  },
+  {
+   "name": "티엠씨(217590)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-09",
+   "signals": [
+    "캐파증설",
+    "반복포착"
+   ],
+   "theme": "AI전력/데이터센터",
+   "status": "pending",
+   "checks": [],
+   "convScore": 2,
+   "convTier": "low",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "⚠️열세테마"
+   ],
+   "convStampedAt": "2026-12-09"
+  },
+  {
+   "name": "다이나믹솔루션(290660)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-09",
+   "signals": [
+    "M&A즉시매출편입"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": [],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "승세테마",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-09"
+  },
+  {
+   "name": "에이치케이(044780)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-09",
+   "signals": [
+    "이미부상단계",
+    "후발위험"
+   ],
+   "theme": "반도체장비/완성차장비",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "아이엘(307180)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-09",
+   "signals": [
+    "이미부상단계",
+    "후발위험"
+   ],
+   "theme": "피지컬AI(조선업)",
+   "status": "pending",
+   "checks": []
+  },
+  {
+   "name": "SKAI(357880)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-09",
+   "signals": [
+    "theme-first-only",
+    "구체재료부재"
+   ],
+   "theme": "피지컬AI",
+   "status": "pending",
+   "checks": []
   }
  ],
  "stats": {
@@ -73214,8 +73436,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 465,
-  "total": 852,
+  "pending": 477,
+  "total": 864,
   "byType": {
    "leading": {
     "verified": 163,
