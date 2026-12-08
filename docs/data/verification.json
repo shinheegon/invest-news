@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T12:44:29+09:00",
+ "updatedAt": "2026-12-08T09:23:41+09:00",
  "cases": [
   {
    "name": "벡트로보틱스(457600)",
@@ -73143,6 +73143,47 @@
    "theme": "양자내성암호(PQC)/보안",
    "status": "pending",
    "checks": []
+  },
+  {
+   "name": "애드바이오텍(179530)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-08",
+   "signals": [
+    "지분51%M&A신시장진입",
+    "공동구매임박",
+    "조기포착"
+   ],
+   "theme": "K뷰티(중앙아시아)",
+   "status": "pending",
+   "checks": [],
+   "convScore": 2,
+   "convTier": "low",
+   "convSignals": [
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-08"
+  },
+  {
+   "name": "정원엔시스(045510)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-08",
+   "signals": [
+    "경영진신사업총괄선임",
+    "매출턴어라운드(438%↑)",
+    "107일공백후재점등"
+   ],
+   "theme": "피지컬AI/AI인프라",
+   "status": "pending",
+   "checks": [],
+   "convScore": 5,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-08"
   }
  ],
  "stats": {
@@ -73152,8 +73193,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 462,
-  "total": 849,
+  "pending": 464,
+  "total": 851,
   "byType": {
    "leading": {
     "verified": 163,
