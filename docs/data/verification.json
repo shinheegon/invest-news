@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T09:23:41+09:00",
+ "updatedAt": "2026-12-08T17:03:50+09:00",
  "cases": [
   {
    "name": "벡트로보틱스(457600)",
@@ -73184,6 +73184,27 @@
     "틈새레이더"
    ],
    "convStampedAt": "2026-12-08"
+  },
+  {
+   "name": "아이엘(307180)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-08",
+   "signals": [
+    "10거래일연속반복(누적13회)",
+    "이미부상단계",
+    "후발진입경고"
+   ],
+   "theme": "피지컬AI(조선업)",
+   "status": "pending",
+   "checks": [],
+   "convScore": 2,
+   "convTier": "low",
+   "convSignals": [
+    "반복포착",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-08"
   }
  ],
  "stats": {
@@ -73193,8 +73214,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 464,
-  "total": 851,
+  "pending": 465,
+  "total": 852,
   "byType": {
    "leading": {
     "verified": 163,
