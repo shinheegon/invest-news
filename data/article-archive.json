@@ -4,9 +4,21 @@
    "articles": [
     {
      "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "초고수들, SK하이닉스 보통주 담고 레버리지 던져…변동성 강화 대비",
+     "link": "https://www.hankyung.com/article/202612098069i"
+    },
+    {
+     "date": "2026-12-09",
      "source": "한국경제",
      "title": "- SK하이닉스(000660): 아마존 반도체설계 부사장이 AWS 리인벤트에서 \"삼성전자·SK하이닉스와 협력해 HBM 속도·용량 개선 중\"이라 언급, 2027년 ",
      "link": "https://www.hankyung.com/article/202612037664i"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "kbench.com",
+     "title": "- SK하이닉스(000660): 아마존 '트레이니엄4'(2027년 하반기)용 HBM4/HBM4E를 삼성과 함께 협상 중, HBM4E 베이스다이에 TSMC 3나노 ",
+     "link": "https://kbench.com/?q=node%2F283943"
     },
     {
      "date": "2026-12-08",
@@ -709,18 +721,6 @@
      "source": "한국경제·경제",
      "title": "\"美에 투자하려면 중국 필요한데…\" SK하이닉스의 '딜레마'",
      "link": "https://www.hankyung.com/article/202611044584g"
-    },
-    {
-     "date": "2026-11-04",
-     "source": "파이낸셜·증권",
-     "title": "\"SK하이닉스 230만원 간다...HBM만으로 시총 설명 가능해\"",
-     "link": "https://www.fnnews.com/news/202611040831426999"
-    },
-    {
-     "date": "2026-11-04",
-     "source": "연합뉴스·경제",
-     "title": "[특징주] 삼성전자, 장 초반 3%대 급등…SK하이닉스도 4.8%↑",
-     "link": "https://www.yna.co.kr/view/AKR20261104038800008"
     }
    ]
   },
@@ -731,6 +731,72 @@
      "source": "한국경제·증권",
      "title": "삼성전자는 주주환원, 하이닉스는 가격 매력",
      "link": "https://www.hankyung.com/article/2026120859081"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "삼성전자, 美 모덱서스 19조에 인수…프리마켓서 하락 출발",
+     "link": "https://www.hankyung.com/article/2026120980516"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "삼성전자, 19조 쏟아붓는 'AI 냉각'…어떤 종목이 뜰까",
+     "link": "https://www.hankyung.com/article/202612098267i"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "삼성전자 창사 이래 최대…美 모덱서스 19조원 '빅딜' 수혜주는?",
+     "link": "https://www.hankyung.com/article/202612098162i"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·경제",
+     "title": "하만 인수 때보다 통 크게 질렀다…삼성전자 '현금 19조 빅딜'",
+     "link": "https://www.hankyung.com/article/202612098345i"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·경제",
+     "title": "삼성전자, 19조 쏟아부었다…사상 최대 M&A 승부수",
+     "link": "https://www.hankyung.com/article/202612098114g"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·경제",
+     "title": "[속보] 삼성전자, 美 냉각업체 모덱서스 19조원에 인수",
+     "link": "https://www.hankyung.com/article/2026120979927"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "하이닉스보다 삼성전자 주목한 증권가…연말 수급 개선 기대하는 이유",
+     "link": "https://www.fnnews.com/news/202612090908014172"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합인포맥스",
+     "title": "美 개인의 주식 매도와 삼성전자 19조원 인수까지 이시각 주요뉴스",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448743"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합인포맥스",
+     "title": "'두분기 연속 적자' 삼성전자 DX, 19조 들여 모덱서스 인수한 이유는",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448774"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합인포맥스",
+     "title": "&quot;연준 금리 얼마야?&quot;…삼성전자 AI 안경에 물어보니",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448771"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]",
+     "link": "https://view.asiae.co.kr/article/2026120815351425702"
     },
     {
      "date": "2026-12-09",
@@ -1379,77 +1445,23 @@
      "source": "newspim.com",
      "title": "- 삼성전자(005930): 한화증권이 \"메모리 반도체 빅사이클\" 근거로 목표가를 31% 상향. 10월 반도체 수출은 564억달러(+259.4%YoY)로 역대 2",
      "link": "https://www.newspim.com/news/view/20261031000112"
-    },
-    {
-     "date": "2026-11-13",
-     "source": "한국경제·증권",
-     "title": "코스피, 개인 매수세 속 5400선 공방…삼성전자 2%대 강세",
-     "link": "https://www.hankyung.com/article/2026111223646"
-    },
-    {
-     "date": "2026-11-13",
-     "source": "파이낸셜·증권",
-     "title": "\"삼성전자, 재평가 필요하지만...\" 목표가는 낮춘 이유",
-     "link": "https://www.fnnews.com/news/202611120901422865"
-    },
-    {
-     "date": "2026-11-13",
-     "source": "news.nate.com",
-     "title": "- 삼성전자(005930): 11/12 엔비디아 리스크 속에서도 HBM 분기 수출이 처음 50조원을 돌파(+166%YoY)하며 메모리 수요 자체는 견조함을 유지.",
-     "link": "https://news.nate.com/view/20261028n00453"
-    },
-    {
-     "date": "2026-11-12",
-     "source": "한국경제·경제",
-     "title": "삼성전자, 15년 연속 동반성장 평가 '최우수'",
-     "link": "https://www.hankyung.com/article/2026111110271"
-    },
-    {
-     "date": "2026-11-11",
-     "source": "한국경제·경제",
-     "title": "AI·로봇·건강검진·치료까지…삼성전자 육성 스타트업 1000곳",
-     "link": "https://www.hankyung.com/article/2026111084161"
-    },
-    {
-     "date": "2026-11-11",
-     "source": "파이낸셜·증권",
-     "title": "\"회식때 삼전닉스 얘기 금지\" 직장인 불문율...삼성전자 소액주주만 800만시대",
-     "link": "https://www.fnnews.com/news/202611101334591247"
-    },
-    {
-     "date": "2026-11-11",
-     "source": "연합인포맥스",
-     "title": "삼성전자가 키우면 다르다…투자자가 주목하는 'C랩 스타트업'",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4444121"
-    },
-    {
-     "date": "2026-11-11",
-     "source": "연합뉴스·경제",
-     "title": "키움운용 \"'삼성전자&SK하이닉스채권혼합50' 주당 160원 월분배금\"",
-     "link": "https://www.yna.co.kr/view/AKR20261111056000008"
-    },
-    {
-     "date": "2026-11-11",
-     "source": "연합뉴스·경제",
-     "title": "KODEX 200타겟위클리커버드콜 분배금에 '삼성전자 특별배당' 반영",
-     "link": "https://www.yna.co.kr/view/AKR20261111058300008"
-    },
-    {
-     "date": "2026-11-11",
-     "source": "아시아경제",
-     "title": "'KIWOOM 삼성전자&SK하이닉스채권혼합50' ETF, 11월 분배율 1.60%",
-     "link": "https://view.asiae.co.kr/article/2026111108555337546"
-    },
-    {
-     "date": "2026-11-10",
-     "source": "한국경제·증권",
-     "title": "코스피 5% 급등에 매수 사이드카…삼성전자 5%·SK하이닉스 7%↑",
-     "link": "https://www.hankyung.com/article/2026111066566"
     }
    ]
   },
   "현대차(005380)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·경제",
+     "title": "충전 딱 한 번에 1469㎞ 달렸다…현대차 '세계 신기록'",
+     "link": "https://www.hankyung.com/article/202612098439g"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "[단독]한투, 현대차 퇴직연금 따냈다…증권사, 500조 시장 영역확대",
+     "link": "https://www.fnnews.com/news/202612091019319900"
+    },
     {
      "date": "2026-12-07",
      "source": "한국경제·증권",
@@ -2157,18 +2169,6 @@
      "source": "연합인포맥스",
      "title": "'인도 진출 30주년' 현대차, 현지 신공장 준공…7년간 20조 투자 단행",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4439248"
-    },
-    {
-     "date": "2026-10-15",
-     "source": "연합뉴스·경제",
-     "title": "인도서 '제2의 도약' 나선 현대차, 연 150만대 생산한다(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261014005751003"
-    },
-    {
-     "date": "2026-10-15",
-     "source": "연합뉴스·경제",
-     "title": "울산 노동계·진보당 \"현대차 공장 재건축, 고용안정 보장해야\"",
-     "link": "https://www.yna.co.kr/view/AKR20261015159700057"
     }
    ]
   },
@@ -2310,6 +2310,12 @@
   },
   "아마존(AMZN)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·경제",
+     "title": "아마존 당일배송에 창고 합친 도매상…장보기의 숨은 수혜주 [오기자의 미주ㅊㅊ+]",
+     "link": "https://www.hankyung.com/article/202612098866i"
+    },
     {
      "date": "2026-12-09",
      "source": "한국경제·경제",
@@ -6320,6 +6326,18 @@
     },
     {
      "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "[개장시황] 엔비디아 닷새째 하락에 반도체 약세…코스피 1%대 하락",
+     "link": "https://www.hankyung.com/article/202612098343i"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "'운명의 18시간' 온다…엔비디아·Fed·CPI에 쏠린 눈 [빈난새의 빈틈없이 마켓]",
+     "link": "https://www.hankyung.com/article/202612098081i"
+    },
+    {
+     "date": "2026-12-09",
      "source": "한국경제·경제",
      "title": "\"Fed의 금리 인상은 실수\"…엔비디아 자사주 매입 발목? [박신영의 개장전 요것만]",
      "link": "https://www.hankyung.com/article/202612097783i"
@@ -7019,18 +7037,6 @@
      "source": "연합인포맥스",
      "title": "젠슨 황 11일만에 엔비디아 CEO 복귀…주가 29% 폭등(종합)",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446101"
-    },
-    {
-     "date": "2026-11-24",
-     "source": "연합인포맥스",
-     "title": "엔비디아, 젠슨 황 CEO로 재임명…주가 27% 폭등(상보)",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446100"
-    },
-    {
-     "date": "2026-11-24",
-     "source": "연합인포맥스",
-     "title": "뉴욕증시, 젠슨 황 엔비디아 CEO 재임명에 상승 출발",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446104"
     }
    ]
   },
@@ -11125,6 +11131,12 @@
   "한미반도체(042700)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "job-post.co.kr",
+     "title": "- 한미반도체(042700): 오늘 신규 수주 공시는 확인되지 않음(특이사항 없음), 주가는 172,300원으로 소폭(+0.76%) 상승.",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244122"
+    },
+    {
      "date": "2026-12-03",
      "source": "아시아경제",
      "title": "곽동신 한미반도체 회장, 자사주 100억 추가 매수",
@@ -13089,6 +13101,12 @@
   "대한항공(003490)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "\"내년 1분기는 LCC, 2분기는 대한항공\"...잘나가는 항공주 전망은?",
+     "link": "https://www.hankyung.com/article/202612099139i"
+    },
+    {
      "date": "2026-12-08",
      "source": "연합뉴스·경제",
      "title": "대한항공, HD현대중공업과 수출 함정용 무인기 개발 맞손",
@@ -13929,6 +13947,12 @@
   "삼성물산(028260)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "뉴시스·경제",
+     "title": "반포에 또 '래미안' 깃발…미도1차 현설 삼성물산만 참석",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901860"
+    },
+    {
      "date": "2026-11-26",
      "source": "한국경제·경제",
      "title": "삼성물산 \"토큰으로 해외 자금 이체\"",
@@ -14648,6 +14672,12 @@
   },
   "KT&G(033780)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "KT&G, 인천공항 2터미널에 면세 '프리미엄 스토어' 개점",
+     "link": "https://www.yna.co.kr/view/AKR20261209040600030"
+    },
     {
      "date": "2026-12-07",
      "source": "한국경제·증권",
@@ -15552,6 +15582,18 @@
   },
   "NHN(181710)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "NHN, 자회사 페이코 개인정보 유출 소식에 급락",
+     "link": "https://www.hankyung.com/article/2026120982826"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "[특징주] NHN, 570만명 개인정보 유출 사고에 장 초반 10%대 급락",
+     "link": "https://www.yna.co.kr/view/AKR20261209048800008"
+    },
     {
      "date": "2026-12-08",
      "source": "한국경제·증권",
@@ -17733,6 +17775,18 @@
      "link": "https://www.hankyung.com/article/2026120859091"
     },
     {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "\"KT, 해저케이블 투자비 회수에 10년 이상…투자 부담 완화가 관건\"",
+     "link": "https://www.fnnews.com/news/202612090831276306"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "KT&G, 인천공항 2터미널에 면세 '프리미엄 스토어' 개점",
+     "link": "https://www.yna.co.kr/view/AKR20261209040600030"
+    },
+    {
      "date": "2026-12-08",
      "source": "한국경제·경제",
      "title": "KT, AI로 위험 선제 예방…협력사까지 함께 보호",
@@ -18433,18 +18487,6 @@
      "source": "연합뉴스·경제",
      "title": "KT&G, '보헴 쿠바나 맥스' 출시…한 갑당 4천700원",
      "link": "https://www.yna.co.kr/view/AKR20260708141400030"
-    },
-    {
-     "date": "2026-07-08",
-     "source": "한국경제·증권",
-     "title": "\"KT&G, 2분기 실적 기대 웃돌 것…목표가↑\"-KB",
-     "link": "https://www.hankyung.com/article/2026070815596"
-    },
-    {
-     "date": "2026-07-08",
-     "source": "연합뉴스·경제",
-     "title": "대신증권, 고객 대상 kt wiz 테이블석 관람권 이벤트",
-     "link": "https://www.yna.co.kr/view/AKR20260708058900008"
     }
    ]
   },
@@ -18741,6 +18783,12 @@
      "source": "한국경제·경제",
      "title": "LG엔솔 공장 15곳 중 13곳 재가동",
      "link": "https://www.hankyung.com/article/2026120874391"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "LG엔솔, 공장 15곳 중 14곳 재가동…오후 중 전체 생산 재개",
+     "link": "https://www.yna.co.kr/view/AKR20261209061500003"
     },
     {
      "date": "2026-12-08",
@@ -19178,6 +19226,12 @@
   },
   "LG전자(066570)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "연합인포맥스",
+     "title": "오픈AI, 신임 한국 대표에 정기현 전 LG전자 부사장 선임",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448775"
+    },
     {
      "date": "2026-12-07",
      "source": "연합인포맥스",
@@ -19891,12 +19945,6 @@
      "source": "연합뉴스·경제",
      "title": "네이버·LG전자에 최대 20배 베팅…바이낸스 선물 출시",
      "link": "https://www.yna.co.kr/view/AKR20260814084400002"
-    },
-    {
-     "date": "2026-08-15",
-     "source": "뉴시스·경제",
-     "title": "반도건설, LG전자·현대HT·HT비욘드와 가전연동형 스마트홈 기술 개발",
-     "link": "https://www.newsis.com/view/NISX20260814_0003749098"
     }
    ]
   },
@@ -20615,6 +20663,12 @@
   "현대건설(000720)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "현대건설, 터너·호흐티프와 북미·유럽 원전시장 공동 진출",
+     "link": "https://www.yna.co.kr/view/AKR20261209066100003"
+    },
+    {
      "date": "2026-12-08",
      "source": "뉴시스·경제",
      "title": "중수청, '밀레니엄힐튼 부지 개발사업' 관련 현대건설 등 압수수색",
@@ -21327,12 +21381,6 @@
      "source": "연합뉴스·경제",
      "title": "현대건설, 미국서 차세대 소형모듈원자로 협력 기본협약",
      "link": "https://www.yna.co.kr/view/AKR20260714068000003"
-    },
-    {
-     "date": "2026-07-13",
-     "source": "연합뉴스·경제",
-     "title": "현대건설, 철도기술연구원과 맞손…교통·물류 인프라 기술 강화",
-     "link": "https://www.yna.co.kr/view/AKR20260713073300003"
     }
    ]
   },
@@ -21838,6 +21886,24 @@
   },
   "한화오션(042660)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·경제",
+     "title": "한화오션, LNG 운반선 10척 수주 '3.2조'…상선 단일 최대 규모",
+     "link": "https://www.hankyung.com/article/2026120984407"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합인포맥스",
+     "title": "한화오션, LNG선 10척 3.2조 수주…창사 이래 최대",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448779"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "[특징주] 한화오션, 3.2조원 대형 수주 발표에 장 초반 강세",
+     "link": "https://www.yna.co.kr/view/AKR20261209057600008"
+    },
     {
      "date": "2026-11-26",
      "source": "한국경제·증권",
@@ -23759,6 +23825,12 @@
   "현대모비스(012330)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "[오전시황] 코스피 낙폭 줄여 5290선…현대모비스 10% 급등·코스닥 상승 전환",
+     "link": "https://www.hankyung.com/article/202612098949i"
+    },
+    {
      "date": "2026-12-08",
      "source": "한국경제·증권",
      "title": "초고수들, 오전 현대모비스·삼성전자 담아…SK하이닉스 '팔자'",
@@ -25487,6 +25559,12 @@
      "link": "https://www.fnnews.com/news/202612081808170269"
     },
     {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "테슬라·스페이스X 합병 무산…\"사업 실력 보여줘야\"[클릭e종목]",
+     "link": "https://view.asiae.co.kr/article/2026120819525041827"
+    },
+    {
      "date": "2026-12-08",
      "source": "한국경제·증권",
      "title": "테슬라·스페이스X, 합병 논의 종료…\"기업가치 평가 합의 안돼\"",
@@ -26187,12 +26265,6 @@
      "source": "한국경제·경제",
      "title": "최영석 분과위원장 \"테슬라의 자율주행 과장, 그냥 넘길 수 없었죠\"",
      "link": "https://www.hankyung.com/article/2026092340471"
-    },
-    {
-     "date": "2026-09-23",
-     "source": "연합인포맥스",
-     "title": "피치, 대규모 투자 앞둔 테슬라에 'BBB' 투자등급 부여",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4436328"
     }
    ]
   },
@@ -26370,6 +26442,12 @@
   },
   "두나무": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "두나무 증권플러스, 올해 신규 가입자 94% 증가…월평균 이용자 55만명",
+     "link": "https://www.fnnews.com/news/202612091022530734"
+    },
     {
      "date": "2026-12-07",
      "source": "연합인포맥스",
@@ -30023,6 +30101,18 @@
      "link": "https://www.hankyung.com/article/2026120859191"
     },
     {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "삼성증권, 퇴직연금 우수사업자 선정…적립금 증가율도 1위",
+     "link": "https://www.fnnews.com/news/202612090926442410"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "삼성증권, 퇴직연금 사업자평가서 우수사업자 선정",
+     "link": "https://view.asiae.co.kr/article/2026120909192740648"
+    },
+    {
      "date": "2026-12-04",
      "source": "한국경제·증권",
      "title": "삼성증권, 정보유출 고객에 인당 3만원 지급",
@@ -30717,18 +30807,6 @@
      "source": "한국경제·증권",
      "title": "삼성증권, 싱가포르 최대은행 DBS와 '글로벌 WM' 전략적 제휴",
      "link": "https://www.hankyung.com/article/202607021388i"
-    },
-    {
-     "date": "2026-07-02",
-     "source": "한국경제·증권",
-     "title": "삼성증권, 싱가포르 DBS와 WM업무협약",
-     "link": "https://www.hankyung.com/article/2026070227301"
-    },
-    {
-     "date": "2026-07-02",
-     "source": "이데일리·경제",
-     "title": "[마켓인]삼성증권, 회사채 수요예측 흥행…1.8조 몰렸다",
-     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=05362806645510584"
     }
    ]
   },
@@ -30774,6 +30852,12 @@
   },
   "삼성바이오로직스(207940)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "삼성바이오로직스, 항체 넘어 펩타이드로…내년 외형 확장 본격화",
+     "link": "https://www.fnnews.com/news/202612090822264694"
+    },
     {
      "date": "2026-11-24",
      "source": "연합인포맥스",
@@ -33393,6 +33477,12 @@
   "미래산업(025560)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "미래산업, '5000만불 수출의 탑' 수상…반도체 후공정 장비 수출 확대",
+     "link": "https://view.asiae.co.kr/article/2026120911403309848"
+    },
+    {
      "date": "2026-12-08",
      "source": "연합뉴스·경제",
      "title": "박찬대 인천시장, 주한 인도대사 접견…미래산업 협력 강화",
@@ -33596,6 +33686,18 @@
   },
   "HD현대(267250)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "[오늘의 증권가 콜] HD현대·LG CNS, 자회사 가치 상승과 AI 인프라에 목표주가 '미소'",
+     "link": "https://www.hankyung.com/article/202612097939i"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "올해 영업익 2배 뛴다는데 주가는 저평가…HD현대 목표가 상향",
+     "link": "https://www.fnnews.com/news/202612090826280187"
+    },
     {
      "date": "2026-12-08",
      "source": "파이낸셜·증권",
@@ -36327,6 +36429,12 @@
   "코나아이(052400)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "\"코나아이, 지역화폐 예산 확대에 내년 결제대금 24조원 전망\"",
+     "link": "https://www.hankyung.com/article/2026120979146"
+    },
+    {
      "date": "2026-12-04",
      "source": "한국경제·증권",
      "title": "지역화폐 예산 확충 소식에…코나아이 연이틀 급등",
@@ -36442,6 +36550,24 @@
   },
   "대웅제약(069620)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "대웅제약, 내년 실적보다 신약 가치에 주목…목표가는 28%↓",
+     "link": "https://www.fnnews.com/news/202612090846535640"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합인포맥스",
+     "title": "대웅제약, 美 바이오기업과 항암 신약 공동개발",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448785"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "대웅제약 \"요르단·레바논에 '미용 시술' 나보타 신규진출\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209069800017"
+    },
     {
      "date": "2026-12-08",
      "source": "연합인포맥스",
@@ -39494,6 +39620,12 @@
    "articles": [
     {
      "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "\"제주항공, 일본·중국·지방공항 수요 확대 수혜 기대\"-한화",
+     "link": "https://www.hankyung.com/article/2026120980016"
+    },
+    {
+     "date": "2026-12-09",
      "source": "한국경제·경제",
      "title": "스웨덴 방산 강자 '사브', 한화에 러브콜…\"유럽 시장 공동 공략하자\"",
      "link": "https://www.hankyung.com/article/202612087377i"
@@ -40205,17 +40337,23 @@
      "source": "한국경제·경제",
      "title": "한화 필리조선소, 美 골든돔 지원함 수주",
      "link": "https://www.hankyung.com/article/2026071928221"
-    },
-    {
-     "date": "2026-07-18",
-     "source": "한국경제·경제",
-     "title": "한화 필리조선소, 美 미사일 계측함 2척 수주…사업비 3조원",
-     "link": "https://www.hankyung.com/article/2026071819807"
     }
    ]
   },
   "제주항공(089590)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "\"제주항공, 일본·중국·지방공항 수요 확대 수혜 기대\"-한화",
+     "link": "https://www.hankyung.com/article/2026120980016"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "\"지방 공항서 일본·중국 노선 수요 확대…제주항공 수혜 기대\"",
+     "link": "https://www.fnnews.com/news/202612090839008894"
+    },
     {
      "date": "2026-12-08",
      "source": "연합뉴스·경제",
@@ -40825,6 +40963,18 @@
   "CJ대한통운(000120)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "[게시판] CJ대한통운 건설부문, 안전보건경영시스템 인증 취득",
+     "link": "https://www.yna.co.kr/view/AKR20261209057200003"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "뉴시스·경제",
+     "title": "CJ대한통운 건설부문, 안전보건경영시스템 인증 획득",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901444"
+    },
+    {
      "date": "2026-12-07",
      "source": "뉴시스·경제",
      "title": "CJ대한통운 건설부문, 'BS 복합방수공법' 국토부 건설신기술 첫 인증",
@@ -40971,6 +41121,12 @@
      "source": "한국경제·증권",
      "title": "NH투자증권, 투자 습관까지 AI가 읽고 맞춤 주식 전략 제시",
      "link": "https://www.hankyung.com/article/2026120859221"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "NH투자증권, 임직원 성금으로 쪽방촌 겨울 생필품 지원",
+     "link": "https://www.hankyung.com/article/2026120994886"
     },
     {
      "date": "2026-12-08",
@@ -41720,6 +41876,12 @@
   },
   "오브젠(417860)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "[클릭 e종목]\"오브젠, 3분기 흑자전환…AI 보안 솔루션으로 사업 확장\"",
+     "link": "https://view.asiae.co.kr/article/2026120908164211173"
+    },
     {
      "date": "2026-12-07",
      "source": "아시아경제",
@@ -43613,6 +43775,12 @@
   "한화시스템(272210)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "한화시스템, 伊레오나르도와 레이저 무기 '천광' 수출 협력",
+     "link": "https://www.yna.co.kr/view/AKR20261209106400003"
+    },
+    {
      "date": "2026-12-04",
      "source": "한국경제·증권",
      "title": "한화시스템, 3350억 규모 SAR 군집위성 개발 본계약",
@@ -43809,6 +43977,12 @@
   "동부건설(005960)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "[게시판] 동부건설, 2026년 가족친화인증기업 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261209044000003"
+    },
+    {
      "date": "2026-12-02",
      "source": "뉴시스·경제",
      "title": "동부건설, 수원화성 성곽길 걸으며 임직원 소통",
@@ -43920,6 +44094,12 @@
   },
   "현대오토에버(307950)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "현대오토에버, AI 인프라·로봇 성장 기대에 6% 상승 [종목 NOW]",
+     "link": "https://www.fnnews.com/news/202612091022330046"
+    },
     {
      "date": "2026-11-27",
      "source": "한국경제·증권",
@@ -45599,6 +45779,48 @@
   "대상(001680)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "파이낸셜뉴스",
+     "title": "마약·지재권 침해 물품 우선 검사 대상 지정…불법 환적화물 대응 강화",
+     "link": "https://www.fnnews.com/news/202612090824540401"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "ETF 교육에 예능 접목…삼성운용 '강남역8번출구' 광고 대상 우수상",
+     "link": "https://www.fnnews.com/news/202612091147076239"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "[게시판] 닥사, 고령층 대상 가상자산 투자사기 예방교육",
+     "link": "https://www.yna.co.kr/view/AKR20261209043600002"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "[게시판] SK증권, 한국의경영대상 ESG경영 부문 대상 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261209077900008"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "피엔케이피부임상연구센타, 기관투자자 대상 IR서 성장방향 제시",
+     "link": "https://view.asiae.co.kr/article/2026120908191748062"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "애드쿠아, '2026 대한민국 디지털 광고 대상' 수상",
+     "link": "https://view.asiae.co.kr/article/2026120908164108436"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "삼성운용 '강남역8번출구', 2026 대한민국 디지털 광고 대상 우수상 수상",
+     "link": "https://view.asiae.co.kr/article/2026120913241418203"
+    },
+    {
      "date": "2026-12-08",
      "source": "파이낸셜뉴스",
      "title": "남부발전, 건설 추락사고 예방 공모전 대상…뮤지컬 애니메이션으로 안전수칙 전달",
@@ -46275,48 +46497,6 @@
      "source": "연합뉴스·경제",
      "title": "[게시판] 대우건설 임직원·고객 대상 '대우 컬처데이' 개최",
      "link": "https://www.yna.co.kr/view/AKR20261106031800003"
-    },
-    {
-     "date": "2026-11-06",
-     "source": "아시아경제",
-     "title": "마스턴운용, 한국FM대상 건축물안전관리 부문 대상",
-     "link": "https://view.asiae.co.kr/article/2026110609260538716"
-    },
-    {
-     "date": "2026-11-06",
-     "source": "뉴시스·경제",
-     "title": "산단공, 제10회 G밸리 창업경진대회…대상에 모빌위더스·라젠카에이아이",
-     "link": "https://www.newsis.com/view/NISX20261105_0003856419"
-    },
-    {
-     "date": "2026-11-06",
-     "source": "뉴시스·경제",
-     "title": "국산 라이신, 브라질로 첫 선적…대상, 내년 1200t 수출 계획",
-     "link": "https://www.newsis.com/view/NISX20261106_0003857219"
-    },
-    {
-     "date": "2026-11-05",
-     "source": "뉴시스·경제",
-     "title": "남부발전, 본사 전 직원 대상 화재·응급상황 대응 실습교육 시행",
-     "link": "https://www.newsis.com/view/NISX20261104_0003854291"
-    },
-    {
-     "date": "2026-11-04",
-     "source": "아시아경제",
-     "title": "비엘팜텍, 'BIO Europe 2026' 참가…글로벌 빅파마 대상 핵심 파이프라인 협의",
-     "link": "https://view.asiae.co.kr/article/2026110407501957602"
-    },
-    {
-     "date": "2026-11-02",
-     "source": "한국경제·경제",
-     "title": "2027 대한민국 퍼스트브랜드 대상 소비자조사",
-     "link": "https://www.hankyung.com/article/2026110184571"
-    },
-    {
-     "date": "2026-11-02",
-     "source": "뉴시스·경제",
-     "title": "인천공항공사, 이주배경 청소년 대상 AI캠프 개최",
-     "link": "https://www.newsis.com/view/NISX20261101_0003849632"
     }
    ]
   },
@@ -49562,6 +49742,18 @@
   },
   "웨이버스(336060)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "웨이버스 \"육군 중형표준차량 XR 시뮬레이터 수주\"",
+     "link": "https://www.hankyung.com/article/2026120982306"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "웨이버스, 육군 XR 기반 차량 시뮬레이터 수주…국방·피지컬 AI 사업 확대",
+     "link": "https://view.asiae.co.kr/article/2026120908465541934"
+    },
     {
      "date": "2026-11-05",
      "source": "아시아경제",
@@ -53631,6 +53823,12 @@
   "오뚜기(007310)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "연합인포맥스",
+     "title": "오뚜기 사위 김재우, 주식 12억 매수…자금 원천 '증여' 기재",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448767"
+    },
+    {
      "date": "2026-11-17",
      "source": "연합뉴스·경제",
      "title": "오뚜기, 3분기 영업이익 363억원…작년 동기 대비 34.5% 감소",
@@ -55973,6 +56171,18 @@
   "SpaceX": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "MarketWatch",
+     "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+     "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "MarketWatch",
+     "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+     "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories"
+    },
+    {
      "date": "2026-12-08",
      "source": "MarketWatch",
      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
@@ -57007,6 +57217,18 @@
   "코오롱티슈진(950160)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "연합인포맥스",
+     "title": "코오롱, 코오롱티슈진 1천억원 유증 참여",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448756"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "코오롱 \"계열사 코오롱티슈진 주식 1천억원에 추가취득\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209078000008"
+    },
+    {
      "date": "2026-12-08",
      "source": "한국경제·증권",
      "title": "코오롱티슈진, TG-C 미국 임상 3상 또 실패…하한가 직행",
@@ -57094,6 +57316,12 @@
   },
   "SK이노베이션(096770)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "SK이노베이션, 원자재 큰손 비톨과 인천석화 공동경영 추진",
+     "link": "https://www.yna.co.kr/view/AKR20261209120500003"
+    },
     {
      "date": "2026-11-24",
      "source": "한국경제·증권",
@@ -62659,6 +62887,18 @@
   "에스트래픽(234300)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "에스트래픽, 뉴욕 지하철 10개 역사 AI 개집표기 수주",
+     "link": "https://www.fnnews.com/news/202612091152179058"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "에스트래픽, 美 뉴욕 지하철 부정승차 방지 AI 게이트 수주",
+     "link": "https://view.asiae.co.kr/article/2026120908101766139"
+    },
+    {
      "date": "2026-10-07",
      "source": "아시아경제",
      "title": "에스트래픽 아메리카, '美 APTA 트랜스폼&엑스포' 참가",
@@ -63469,8 +63709,20 @@
     {
      "date": "2026-12-09",
      "source": "한국경제·증권",
+     "title": "[오늘의 증권가 콜] HD현대·LG CNS, 자회사 가치 상승과 AI 인프라에 목표주가 '미소'",
+     "link": "https://www.hankyung.com/article/202612097939i"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
      "title": "AI 데이터센터에 보안까지…삼성SDS·LG CNS 눈길",
      "link": "https://www.hankyung.com/article/202612086916i"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "LG CNS, 서비스형 GPU·데이터센터에 주목…목표주가 11만원으로 상향",
+     "link": "https://www.fnnews.com/news/202612090840043961"
     },
     {
      "date": "2026-12-09",
@@ -66185,6 +66437,12 @@
   "SK증권(001510)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "[게시판] SK증권, 한국의경영대상 ESG경영 부문 대상 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261209077900008"
+    },
+    {
      "date": "2026-12-08",
      "source": "한국경제·경제",
      "title": "SK증권, 경영진 성과관리에 탄소 감축 반영해 책임 강화",
@@ -68255,6 +68513,12 @@
   "Micron(MU)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "MarketWatch",
+     "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+     "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories"
+    },
+    {
      "date": "2026-12-08",
      "source": "MarketWatch",
      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
@@ -69588,6 +69852,12 @@
   },
   "삼정KPMG": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "미래 먹거리 '저탄소 산업' 대응 전략은…삼정KPMG 세미나 개최",
+     "link": "https://view.asiae.co.kr/article/2026120909344129954"
+    },
     {
      "date": "2026-12-08",
      "source": "파이낸셜·증권",
@@ -71607,6 +71877,12 @@
   "국민연금": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "연합인포맥스",
+     "title": "국민연금 거래증권사 리서치 평가 깐깐해진다…특화 세미나 신설",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448768"
+    },
+    {
      "date": "2026-12-08",
      "source": "연합뉴스·경제",
      "title": "전북혁신도시에 유리자산운용 '둥지'…국민연금과 협력 강화",
@@ -72319,12 +72595,6 @@
      "source": "한국경제·경제",
      "title": "\"국민연금 왜 이것밖에 안 들어왔지?\"…모르면 수백만원 손해",
      "link": "https://www.hankyung.com/article/2026091204347"
-    },
-    {
-     "date": "2026-09-12",
-     "source": "연합인포맥스",
-     "title": "LG AI연구원, 국민연금과 '기금운용 특화 AI' 개발",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4434509"
     }
    ]
   },
@@ -72440,6 +72710,12 @@
   },
   "씨엔티테크(374050)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·경제",
+     "title": "씨엔티테크 벤처스튜디오 1호 뮤지컬 '닥터 두리틀', 한류 수출에 도전",
+     "link": "https://www.hankyung.com/article/202612098649i"
+    },
     {
      "date": "2026-10-13",
      "source": "아시아경제",
@@ -72584,6 +72860,18 @@
   },
   "롯데건설": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "롯데건설, 성평등가족부 가족친화인증 기업 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261209056700003"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "뉴시스·경제",
+     "title": "롯데건설, 가족친화기업 재인증…육아휴직·조기퇴근 확대",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901416"
+    },
     {
      "date": "2026-12-08",
      "source": "뉴시스·경제",
@@ -73984,6 +74272,30 @@
   },
   "무신사": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·경제",
+     "title": "올리브영, 무신사 '입점 방해' 주장에 \"자의적 해석…여론몰이 유감\"",
+     "link": "https://www.hankyung.com/article/202612099136g"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·경제",
+     "title": "무신사 \"올리브영이 뷰티 브랜드 입점 방해\" 주장…내용증명 발송",
+     "link": "https://www.hankyung.com/article/202612098723g"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합인포맥스",
+     "title": "무신사·올영, 뷰티입점 갈등 재점화…내용증명에 &quot;일방적 주장&quot; 맞불(종합)",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448769"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합인포맥스",
+     "title": "무신사 &quot;입점 방해&quot;·올리브영 &quot;여론 몰이&quot;…뷰티 입점 공방전",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448782"
+    },
     {
      "date": "2026-12-04",
      "source": "아시아경제",
@@ -77333,6 +77645,12 @@
   "삼성에스디에스(018260)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "\"삼성에스디에스, 내년 AI 보안 최대 수혜주될 것\"[클릭 e종목]",
+     "link": "https://view.asiae.co.kr/article/2026120814360210491"
+    },
+    {
      "date": "2026-11-10",
      "source": "한국경제·증권",
      "title": "[오늘의 증권가 콜] 삼성에스디에스, LIG디펜스, 한국콜마, 파마리서치, 롯데케미칼, 티엘비, 카카오게임즈 등",
@@ -78135,6 +78453,12 @@
      "link": "https://www.hankyung.com/article/2026120873671"
     },
     {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "스타벅스 광화문점, 24년 만에 영업 종료…'고별 행사' 진행",
+     "link": "https://www.yna.co.kr/view/AKR20261209040400030"
+    },
+    {
      "date": "2026-12-08",
      "source": "한국경제·경제",
      "title": "\"커피보다 '이거\" 받으러 왔어요\"…스타벅스에 벌어진 일 [강윤지의 유통 체크인]",
@@ -78394,6 +78718,12 @@
   },
   "현대약품(004310)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "[특징주] 현대약품, 식약처 임신중지약 '미프지미소' 허가에 급등세",
+     "link": "https://www.yna.co.kr/view/AKR20261209083300008"
+    },
     {
      "date": "2026-10-28",
      "source": "연합뉴스·경제",
@@ -80109,6 +80439,12 @@
   "이나인페이": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "이나인페이, 증권신고서 정정 제출…IPO 일정 내년 1월로 순연",
+     "link": "https://view.asiae.co.kr/article/2026120911284559595"
+    },
+    {
      "date": "2026-12-07",
      "source": "연합인포맥스",
      "title": "보안주 엔키화이트햇 이번주 코스닥 입성…이나인페이는 해킹에 공모 차질",
@@ -80171,6 +80507,18 @@
   "제일기획(030000)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "제일기획, 광고비 축소에 실적 둔화…자사주 소각으로 주가 방어",
+     "link": "https://www.fnnews.com/news/202612090753412394"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "[클릭 e종목]\"제일기획 목표가 하향…장기적 관점선 '고배당' 매력\"",
+     "link": "https://view.asiae.co.kr/article/2026120908041244814"
+    },
+    {
      "date": "2026-12-01",
      "source": "파이낸셜·증권",
      "title": "제일기획, 총주주환원율 60% 이상으로…목표가 2만5000원",
@@ -80231,8 +80579,20 @@
     {
      "date": "2026-12-09",
      "source": "한국경제·증권",
+     "title": "[오늘의 증권가 콜] HD현대·LG CNS, 자회사 가치 상승과 AI 인프라에 목표주가 '미소'",
+     "link": "https://www.hankyung.com/article/202612097939i"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
      "title": "AI 데이터센터에 보안까지…삼성SDS·LG CNS 눈길",
      "link": "https://www.hankyung.com/article/202612086916i"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "LG CNS, 서비스형 GPU·데이터센터에 주목…목표주가 11만원으로 상향",
+     "link": "https://www.fnnews.com/news/202612090840043961"
     },
     {
      "date": "2026-12-09",
@@ -80419,6 +80779,12 @@
   "Tesla(TSLA)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "MarketWatch",
+     "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+     "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories"
+    },
+    {
      "date": "2026-12-08",
      "source": "MarketWatch",
      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
@@ -80535,6 +80901,12 @@
   "다올증권(030210)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "다올증권 지분 100% 다 사라고?…논란 커지자 자대위 입 열었다",
+     "link": "https://www.hankyung.com/article/2026120984466"
+    },
+    {
      "date": "2026-12-07",
      "source": "한국경제·증권",
      "title": "\"일반주주 차별\"…자본시장 대전환위, 유진그룹 다올증권 인수 직격",
@@ -80602,6 +80974,12 @@
   },
   "Nvidia(NVDA)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "MarketWatch",
+     "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+     "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories"
+    },
     {
      "date": "2026-12-09",
      "source": "MarketWatch",
@@ -81412,6 +81790,12 @@
   },
   "에스티큐브(052020)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "에스티큐브, 전이성 대장암 병용 임상서 1년 생존율 62%",
+     "link": "https://www.fnnews.com/news/202612091041195980"
+    },
     {
      "date": "2026-10-14",
      "source": "파이낸셜·증권",
@@ -82651,6 +83035,18 @@
   "한미글로벌(053690)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "한미글로벌 임원인사…이양우·전영운 부사장 승진",
+     "link": "https://www.yna.co.kr/view/AKR20261209100500003"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "뉴시스·경제",
+     "title": "한미글로벌, 부사장 2명·전무 5명 승진…SMR 전담팀 신설",
+     "link": "https://www.newsis.com/view/NISX20261209_0003902039"
+    },
+    {
      "date": "2026-12-02",
      "source": "뉴시스·경제",
      "title": "한미글로벌, '자율주행 시대 건설산업의 새로운 기회' 포럼 개최",
@@ -82918,6 +83314,12 @@
   },
   "루멘텀(LITE)": {
    "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "연합인포맥스",
+     "title": "마블 CEO, &quot;루멘텀과 합병 시 2031년 EPS 35달러 이상 기대&quot;",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448772"
+    },
     {
      "date": "2026-11-20",
      "source": "연합인포맥스",
@@ -84027,6 +84429,18 @@
   "코오롱(002020)": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "연합인포맥스",
+     "title": "코오롱, 코오롱티슈진 1천억원 유증 참여",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448756"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "코오롱 \"계열사 코오롱티슈진 주식 1천억원에 추가취득\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209078000008"
+    },
+    {
      "date": "2026-11-22",
      "source": "한국경제·경제",
      "title": "㈜코오롱 대표에 현대차 출신 한용빈",
@@ -84263,6 +84677,12 @@
   "한국씨티은행": {
    "articles": [
     {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "[게시판] 한국씨티은행, '2026 한국사회적기업상' 시상식",
+     "link": "https://www.yna.co.kr/view/AKR20261209115800002"
+    },
+    {
      "date": "2026-11-27",
      "source": "연합뉴스·경제",
      "title": "[게시판] 한국씨티은행·한국YWCA, '제24회 한국여성지도자상' 시상식",
@@ -84287,6 +84707,18 @@
      "source": "한국경제·증권",
      "title": "한국투자증권, 연말에 ISA 만들면 내년에 4000만원까지 투자",
      "link": "https://www.hankyung.com/article/2026120859171"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "한국투자증권, MMW형 CMA 출시 2주 만에 잔고 1000억 돌파",
+     "link": "https://www.hankyung.com/article/2026120986006"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "파이낸셜·증권",
+     "title": "한국투자증권 MMW형 CMA, 출시 2주 만에 잔고 1000억원 돌파",
+     "link": "https://www.fnnews.com/news/202612090926460079"
     },
     {
      "date": "2026-12-08",
@@ -84657,7 +85089,37 @@
      "link": "https://www.hankyung.com/article/202612087760i"
     }
    ]
+  },
+  "상상인(038540)": {
+   "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "한국경제·증권",
+     "title": "\"여행 성수기 진입…항공주 내년 실적 턴어라운드 전망\"-상상인",
+     "link": "https://www.hankyung.com/article/2026120979706"
+    }
+   ]
+  },
+  "마스터카드(MA)": {
+   "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "연합뉴스·경제",
+     "title": "마스터카드 \"내년 아태 경제 AI가 견인…체감 경기 격차\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209069100002"
+    }
+   ]
+  },
+  "세아제강(306200)": {
+   "articles": [
+    {
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "title": "\"유정관·송유관 수요 증가…세아제강, 업사이클 진입\" [클릭 e종목]",
+     "link": "https://view.asiae.co.kr/article/2026120817542443975"
+    }
+   ]
   }
  },
- "updatedAt": "2026-12-09T06:52:36+09:00"
+ "updatedAt": "2026-12-09T15:33:00+09:00"
 }
