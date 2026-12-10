@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-10T09:46:17+09:00",
+ "updatedAt": "2026-12-10T19:16:23+09:00",
  "note": "원본 헤드라인의 반복 언급을 탐지한 조사 후보이며 투자권유가 아니다. 동일 기사 재실행은 한 번만 집계하고, 순수 악재 반복과 모호한 회사명은 제외한다.",
  "window": 30,
- "corpusToday": 667,
- "trackedCompanies": 620,
+ "corpusToday": 1099,
+ "trackedCompanies": 623,
  "companies": [
   {
    "code": "011210",
@@ -58,6 +58,62 @@
     {
      "date": "2026-12-09",
      "title": "대웅제약, 美 바이오기업과 항암 신약 공동개발"
+    }
+   ]
+  },
+  {
+   "code": "001750",
+   "name": "한양증권",
+   "market": "KOSPI",
+   "cap": 2833,
+   "total": 15,
+   "recent": 3,
+   "activeDays": 11,
+   "firstSeen": "2026-11-11",
+   "lastSeen": "2026-12-10",
+   "score": 29.3,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-10",
+     "title": "한양증권, 안산프리미어센터 이전···리테일 고객 서비스 강화"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "한양증권, 고객 서비스 강화...안산프리미어센터 이전"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "한양증권 DCM 주포들 대거 이직…이준규 상무 등 IBK증권行"
+    }
+   ]
+  },
+  {
+   "code": "307180",
+   "name": "아이엘",
+   "market": "KOSDAQ",
+   "cap": 1576,
+   "total": 11,
+   "recent": 3,
+   "activeDays": 10,
+   "firstSeen": "2026-11-11",
+   "lastSeen": "2026-12-10",
+   "score": 29.2,
+   "riskMentions": 0,
+   "catalystMentions": 1,
+   "samples": [
+    {
+     "date": "2026-12-10",
+     "title": "아이엘, 글로벌 자동차 부품 기업에 휴머노이드 로봇 공급"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "아이엘, 캐나다 테트라젠과 맞손…글로벌 조선업 피지컬AI 시장 공략"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "아이엘, 캐나다 테트라젠과 맞손…글로벌 조선업 피지컬AI 시장 공략"
     }
    ]
   },
@@ -286,34 +342,6 @@
    ]
   },
   {
-   "code": "001750",
-   "name": "한양증권",
-   "market": "KOSPI",
-   "cap": 2833,
-   "total": 14,
-   "recent": 2,
-   "activeDays": 11,
-   "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-10",
-   "score": 24.9,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-10",
-     "title": "한양증권, 안산프리미어센터 이전···리테일 고객 서비스 강화"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "한양증권 DCM 주포들 대거 이직…이준규 상무 등 IBK증권行"
-    },
-    {
-     "date": "2026-12-07",
-     "title": "한양증권, 매도증권 담보융자 이자율 연 9%→4.9%"
-    }
-   ]
-  },
-  {
    "code": "900290",
    "name": "GRT",
    "market": "KOSDAQ",
@@ -426,34 +454,6 @@
    ]
   },
   {
-   "code": "307180",
-   "name": "아이엘",
-   "market": "KOSDAQ",
-   "cap": 1576,
-   "total": 10,
-   "recent": 2,
-   "activeDays": 9,
-   "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-09",
-   "score": 22.9,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-09",
-     "title": "아이엘, 캐나다 테트라젠과 맞손…글로벌 조선업 피지컬AI 시장 공략"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "아이엘, 캐나다 테트라젠과 맞손…글로벌 조선업 피지컬AI 시장 공략"
-    },
-    {
-     "date": "2026-12-07",
-     "title": "아이엘, 캐나다 테트라젠과 맞손…글로벌 조선업 피지컬AI 시장 공략"
-    }
-   ]
-  },
-  {
    "code": "038500",
    "name": "삼표시멘트",
    "market": "KOSDAQ",
@@ -534,6 +534,34 @@
     {
      "date": "2026-12-07",
      "title": "벡트로보틱스, 美 '슈퍼매틱스 AI 플랫폼' 핵심 인사 이사 선임 추진"
+    }
+   ]
+  },
+  {
+   "code": "002990",
+   "name": "금호건설",
+   "market": "KOSPI",
+   "cap": 3782,
+   "total": 18,
+   "recent": 2,
+   "activeDays": 10,
+   "firstSeen": "2026-11-11",
+   "lastSeen": "2026-12-10",
+   "score": 21.0,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-10",
+     "title": "금호건설, 바닥충격음 차단성능 최고등급 획득"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "금호건설, 바닥충격음 차단 성능 최고등급 인정 획득"
+    },
+    {
+     "date": "2026-11-24",
+     "title": "[오늘의 증권가 콜] 목표주가 2배 뛴 금호건설 vs. 25% 깎인 현대차"
     }
    ]
   },
@@ -814,34 +842,6 @@
     {
      "date": "2026-12-09",
      "title": "웨이버스 \"육군 중형표준차량 XR 시뮬레이터 수주\""
-    }
-   ]
-  },
-  {
-   "code": "150900",
-   "name": "파수AI",
-   "market": "KOSDAQ",
-   "cap": 1193,
-   "total": 4,
-   "recent": 2,
-   "activeDays": 4,
-   "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-10",
-   "score": 15.8,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-10",
-     "title": "파수AI, 문서 보안에 양자내성암호 적용"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "파수AI, 문서 보안에 양자내성암호 적용"
-    },
-    {
-     "date": "2026-11-12",
-     "title": "파수AI, ‘랩소디 에코’에 美 인증받은 암호 모듈 적용"
     }
    ]
   }
