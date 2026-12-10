@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T16:08:01+09:00",
+ "updatedAt": "2026-12-10T10:17:29+09:00",
  "cases": [
   {
    "name": "벡트로보틱스(457600)",
@@ -73493,6 +73493,48 @@
     "구체촉발재"
    ],
    "convStampedAt": "2026-12-09"
+  },
+  {
+   "name": "현대위아(011210)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-10",
+   "signals": [
+    "로봇전환",
+    "방산매각",
+    "목표가상향",
+    "구체촉발재"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": [],
+   "convScore": 4,
+   "convTier": "mid",
+   "convSignals": [
+    "승세테마",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-10"
+  },
+  {
+   "name": "에스트래픽(234300)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-10",
+   "signals": [
+    "해외첫대형레퍼런스",
+    "구체촉발재",
+    "신규출몰"
+   ],
+   "theme": "AI보안/인프라",
+   "status": "pending",
+   "checks": [],
+   "convScore": 2,
+   "convTier": "low",
+   "convSignals": [
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-10"
   }
  ],
  "stats": {
@@ -73502,8 +73544,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 480,
-  "total": 867,
+  "pending": 482,
+  "total": 869,
   "byType": {
    "leading": {
     "verified": 163,
