@@ -1,23 +1,22 @@
 {
-  "updatedAt": "2026-12-10T19:30:00+09:00",
+  "updatedAt": "2026-12-11T20:40:00+09:00",
   "session": "PM",
-  "note": "12/10(목) PM — 코스피 5,351.09(+1.71%)·코스닥 733.78(+1.26%) 상승 마감. 美 Fed 매파적 인상(4.00~4.25%)에도 워시 의장의 시장 달래기 발언 여진 속 반도체 강세(삼성전자 +2.4%·SK하이닉스 +3.1%·LG이노텍 +8.1%)가 지수를 견인. 장중 5,424선까지 올랐다가 일부 되돌림. 美 11월 CPI는 한국시간 오늘 밤 22:30 발표 예정(컨센서스 전년비 +3.7%)이라 아직 미반영. 투자권유 아님.",
+  "note": "12/11(금) PM — 코스피 5,064.32(-5.36%) '검은 금요일' 마감, 美 AI 자금조달 우려·긴축 불안. 美 11월 CPI 전년비 3.7%(월간 하락). 공포탐욕·VIX·DXY·금·美 증시 지수는 이번 회차 재확인하지 못해 직전 값 유지(12/10 기준). 투자권유 아님.",
   "stock_fng": { "value": 29, "label": "Fear", "source": "https://byul.ai/tools/market-indices/fear-greed" },
   "indices": [
-    { "name": "코스피", "value": "5,351.09", "change": "+1.71%(12/10 마감)", "source": "https://view.asiae.co.kr/article/2026121015432060657" },
-    { "name": "코스닥", "value": "733.78", "change": "+1.26%(12/10 마감)", "source": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449017" },
-    { "name": "다우존스", "value": "50,735.17", "change": "-0.01%(12/9 마감, 美장 아직 미마감)", "source": "https://krmg.com/2026/12/09/how-major-us-stock-indexes-fared-wednesday-12-9-2026/" },
-    { "name": "S&P 500", "value": "7,258.07", "change": "+0.01%(12/9 마감)", "source": "https://krmg.com/2026/12/09/how-major-us-stock-indexes-fared-wednesday-12-9-2026/" },
-    { "name": "나스닥", "value": "24,063.38", "change": "+0.16%(12/9 마감)", "source": "https://krmg.com/2026/12/09/how-major-us-stock-indexes-fared-wednesday-12-9-2026/" },
-    { "name": "VIX", "value": "20.73", "change": "-5.04%(전일 21.83)", "source": "https://www.hankyung.com/article/2026121005247" },
-    { "name": "美 10년물", "value": "4.97%", "change": "-0.04%p, 5% 하회", "source": "https://www.hankyung.com/article/2026121005247" },
-    { "name": "국고채 3년물", "value": "3.628%", "change": "상승(FOMC 결과·코스피 상승 소화)", "source": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449001" },
-    { "name": "달러인덱스(DXY)", "value": "105.20", "change": "+0.27%, FOMC 매파 시그널에 상승", "source": "https://finscans.com/news/2026/12/08/us-dollar-index-steadies-at-10470-ahead-of-two-day-fomc" },
-    { "name": "원/달러", "value": "1,321.2", "change": "+1.3원(15:30 종가)", "source": "https://www.yna.co.kr/view/AKR20261210153500002" },
-    { "name": "美 기준금리", "value": "4.00~4.25%", "change": "+0.25%p(12/10 새벽 KST, 만장일치 인상·내년 2회 추가 인상 시사)", "source": "https://www.newsis.com/view/NISX20261210_0003902801" },
-    { "name": "한국 기준금리", "value": "3.25%", "change": "0(11/26 인상 후 유지, 한은 내년 1~2회 추가 인상 무게)", "source": "https://www.fnnews.com/news/202612101600405532" },
-    { "name": "美 CPI", "value": "2.7%", "change": "11월 CPI는 오늘 밤 22:30(KST) 발표 예정(컨센서스 전년비 +3.7%)", "source": "https://economybloc.com/news/130387/" },
+    { "name": "코스피", "value": "5,064.32", "change": "-5.36%(12/11 마감)", "source": "https://www.yna.co.kr/view/AKR20261211124400008" },
+    { "name": "다우존스", "value": "50,735.17", "change": "-0.01%(12/9 마감, 직전값)", "source": "https://krmg.com/2026/12/09/how-major-us-stock-indexes-fared-wednesday-12-9-2026/" },
+    { "name": "S&P 500", "value": "7,258.07", "change": "+0.01%(12/9 마감, 직전값)", "source": "https://krmg.com/2026/12/09/how-major-us-stock-indexes-fared-wednesday-12-9-2026/" },
+    { "name": "나스닥", "value": "24,063.38", "change": "+0.16%(12/9 마감, 직전값)", "source": "https://krmg.com/2026/12/09/how-major-us-stock-indexes-fared-wednesday-12-9-2026/" },
+    { "name": "VIX", "value": "20.73", "change": "-5.04%(12/10 직전값)", "source": "https://www.hankyung.com/article/2026121005247" },
+    { "name": "美 10년물", "value": "4.97%", "change": "-0.04%p(12/10 직전값)", "source": "https://www.hankyung.com/article/2026121005247" },
+    { "name": "국고채 3년물", "value": "3.555%", "change": "하락(위험회피, 12/11)", "source": "https://www.yna.co.kr/view/AKR20261211142400008" },
+    { "name": "달러인덱스(DXY)", "value": "105.20", "change": "+0.27%(12/10 직전값, 강달러 보도)", "source": "https://www.yna.co.kr/view/AKR20261211132100002" },
+    { "name": "원/달러", "value": "1,327.7", "change": "+6.5원(12/11 15:30 기준가)", "source": "https://www.yna.co.kr/view/AKR20261211123600002" },
+    { "name": "美 기준금리", "value": "4.00~4.25%", "change": "0(12/10 인상 후)", "source": "https://www.newsis.com/view/NISX20261210_0003902801" },
+    { "name": "한국 기준금리", "value": "3.25%", "change": "0", "source": "https://www.fnnews.com/news/202612101600405532" },
+    { "name": "美 CPI", "value": "3.7%", "change": "11월 전년비(월간은 하락)", "source": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html" },
     { "name": "韓 CPI", "value": "2.7%", "change": "변동 없음(11월)", "source": "https://www.newspim.com/news/view/20261202000035" },
-    { "name": "금(Gold)", "value": "3,713", "change": "-2.1%, Fed 매파 결정에 하락", "source": "https://industrywired.com/business/gold-price-today-dec-10-gold-slips-after-us-fed-rate-hike-silver-falls-34-12882724" }
+    { "name": "금(Gold)", "value": "3,713", "change": "-2.1%(12/10 직전값)", "source": "https://industrywired.com/business/gold-price-today-dec-10-gold-slips-after-us-fed-rate-hike-silver-falls-34-12882724" }
   ]
 }

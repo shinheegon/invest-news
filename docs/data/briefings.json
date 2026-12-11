@@ -1,5 +1,5 @@
 {
-  "count": 278,
+  "count": 279,
   "briefings": [
     {
       "date": "2026-06-14",
@@ -1390,6 +1390,11 @@
       "date": "2026-12-10",
       "session": "PM",
       "file": "briefings/2026-12-10-PM.md"
+    },
+    {
+      "date": "2026-12-11",
+      "session": "PM",
+      "file": "briefings/2026-12-11-PM.md"
     }
   ]
 }
