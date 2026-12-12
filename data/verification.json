@@ -1,6 +1,18 @@
 {
- "updatedAt": "2026-12-11T20:36:22+09:00",
+ "updatedAt": "2026-12-12T20:52:09+09:00",
  "cases": [
+  {
+   "name": "엔키화이트햇",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-12",
+   "signals": [
+    "상장첫날급등(+228%)"
+   ],
+   "theme": "공격형보안",
+   "status": "pending",
+   "checks": []
+  },
   {
    "name": "벡트로보틱스(457600)",
    "type": "leading",
@@ -73624,8 +73636,8 @@
   "miss": 164,
   "hitRate": 24.3,
   "avgD3ChangePct": 0.32,
-  "pending": 486,
-  "total": 873,
+  "pending": 487,
+  "total": 874,
   "byType": {
    "leading": {
     "verified": 163,

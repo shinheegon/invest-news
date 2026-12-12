@@ -1,24 +1,28 @@
 {
- "updatedAt": "2026-12-11T20:30:22+09:00",
+ "updatedAt": "2026-12-12T20:47:13+09:00",
  "note": "원본 헤드라인의 반복 언급을 탐지한 조사 후보이며 투자권유가 아니다. 동일 기사 재실행은 한 번만 집계하고, 순수 악재 반복과 모호한 회사명은 제외한다.",
  "window": 30,
- "corpusToday": 543,
- "trackedCompanies": 635,
+ "corpusToday": 607,
+ "trackedCompanies": 610,
  "companies": [
   {
    "code": "001750",
    "name": "한양증권",
    "market": "KOSPI",
    "cap": 2916,
-   "total": 14,
-   "recent": 3,
-   "activeDays": 11,
+   "total": 15,
+   "recent": 4,
+   "activeDays": 12,
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-11",
-   "score": 29.8,
+   "lastSeen": "2026-12-12",
+   "score": 36.1,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "한양증권, 안산프리미어센터 이전···리테일 고객 서비스 강화"
+    },
     {
      "date": "2026-12-11",
      "title": "한양증권, 안산프리미어센터 이전···리테일 고객 서비스 강화"
@@ -26,10 +30,90 @@
     {
      "date": "2026-12-10",
      "title": "한양증권, 안산프리미어센터 이전···리테일 고객 서비스 강화"
+    }
+   ]
+  },
+  {
+   "code": "086450",
+   "name": "동국제약",
+   "market": "KOSDAQ",
+   "cap": 11873,
+   "total": 7,
+   "recent": 5,
+   "activeDays": 5,
+   "firstSeen": "2026-11-20",
+   "lastSeen": "2026-12-12",
+   "score": 30.9,
+   "riskMentions": 0,
+   "catalystMentions": 1,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "[클릭 e종목]\"동국제약, K뷰티 수출 힘입어 기업가치 재평가...목표가 상향\""
+    },
+    {
+     "date": "2026-12-11",
+     "title": "[클릭 e종목]\"동국제약, K뷰티 수출 힘입어 기업가치 재평가...목표가 상향\""
     },
     {
      "date": "2026-12-10",
-     "title": "한양증권, 고객 서비스 강화...안산프리미어센터 이전"
+     "title": "[클릭 e종목]\"동국제약, K뷰티 수출 힘입어 기업가치 재평가...목표가 상향\""
+    }
+   ]
+  },
+  {
+   "code": "317240",
+   "name": "TS트릴리온",
+   "market": "KOSDAQ",
+   "cap": 263,
+   "total": 6,
+   "recent": 6,
+   "activeDays": 2,
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
+   "score": 30.2,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "폴라리스우노 \"TS트릴리온 주식 305억원어치 취득…지분율 51%\""
+    },
+    {
+     "date": "2026-12-12",
+     "title": "우노머티리얼즈, TS트릴리온 경영권 인수…305억에 지분 51% 확보"
+    },
+    {
+     "date": "2026-12-12",
+     "title": "TS트릴리온, 150억원 유상증자…우노머티리얼즈에 제3자배정"
+    }
+   ]
+  },
+  {
+   "code": "076080",
+   "name": "웰크론한텍",
+   "market": "KOSDAQ",
+   "cap": 223,
+   "total": 8,
+   "recent": 4,
+   "activeDays": 7,
+   "firstSeen": "2026-11-18",
+   "lastSeen": "2026-12-12",
+   "score": 29.5,
+   "riskMentions": 0,
+   "catalystMentions": 4,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "\"웰크론한텍, 150억 유동성 확보에 中 법인 수주 확대…수익성 회복 전망\""
+    },
+    {
+     "date": "2026-12-11",
+     "title": "\"웰크론한텍, 150억 유동성 확보에 中 법인 수주 확대…수익성 회복 전망\""
+    },
+    {
+     "date": "2026-12-10",
+     "title": "웰크론한텍, 물류센터 매각 땐 150억 유입…상하이 수주 7.5배"
     }
    ]
   },
@@ -41,12 +125,16 @@
    "total": 11,
    "recent": 3,
    "activeDays": 10,
-   "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-11",
+   "firstSeen": "2026-11-13",
+   "lastSeen": "2026-12-12",
    "score": 29.2,
    "riskMentions": 0,
-   "catalystMentions": 2,
+   "catalystMentions": 3,
    "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "아이엘, 글로벌 자동차 부품 기업에 휴머노이드 로봇 공급"
+    },
     {
      "date": "2026-12-11",
      "title": "아이엘, 글로벌 자동차 부품 기업에 휴머노이드 로봇 공급"
@@ -54,38 +142,6 @@
     {
      "date": "2026-12-10",
      "title": "아이엘, 글로벌 자동차 부품 기업에 휴머노이드 로봇 공급"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "아이엘, 캐나다 테트라젠과 맞손…글로벌 조선업 피지컬AI 시장 공략"
-    }
-   ]
-  },
-  {
-   "code": "076080",
-   "name": "웰크론한텍",
-   "market": "KOSDAQ",
-   "cap": 223,
-   "total": 7,
-   "recent": 4,
-   "activeDays": 6,
-   "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-11",
-   "score": 28.0,
-   "riskMentions": 0,
-   "catalystMentions": 4,
-   "samples": [
-    {
-     "date": "2026-12-11",
-     "title": "\"웰크론한텍, 150억 유동성 확보에 中 법인 수주 확대…수익성 회복 전망\""
-    },
-    {
-     "date": "2026-12-10",
-     "title": "웰크론한텍, 물류센터 매각 땐 150억 유입…상하이 수주 7.5배"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "\"웰크론한텍, 150억 유동성 확보에 中 법인 수주 확대…수익성 회복 전망\""
     }
    ]
   },
@@ -94,15 +150,19 @@
    "name": "넥사다이내믹스",
    "market": "KOSDAQ",
    "cap": 1742,
-   "total": 6,
+   "total": 7,
    "recent": 4,
-   "activeDays": 5,
+   "activeDays": 6,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
-   "score": 26.5,
+   "lastSeen": "2026-12-12",
+   "score": 28.0,
    "riskMentions": 0,
    "catalystMentions": 4,
    "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "美, 동남아 4개국 AI칩 수출 규제…넥사다이내믹스, 한·일 공급망 재편 수혜 기대"
+    },
     {
      "date": "2026-12-11",
      "title": "美, 동남아 4개국 AI칩 수출 규제…넥사다이내믹스, 한·일 공급망 재편 수혜 기대"
@@ -110,122 +170,118 @@
     {
      "date": "2026-12-10",
      "title": "美, 동남아 4개국 AI칩 수출 규제…넥사다이내믹스, 한·일 공급망 재편 수혜 기대"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "[클릭 e종목]\"넥사다이내믹스, AI 서버 사업 전환…1082억 공급계약·데이터센터 수요 확보\""
     }
    ]
   },
   {
-   "code": "417860",
-   "name": "오브젠",
+   "code": "419530",
+   "name": "SAMG엔터",
    "market": "KOSDAQ",
-   "cap": 352,
-   "total": 6,
-   "recent": 4,
-   "activeDays": 5,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
-   "score": 26.5,
-   "riskMentions": 0,
-   "catalystMentions": 4,
-   "samples": [
-    {
-     "date": "2026-12-11",
-     "title": "오브젠, AI 보안 게이트웨이 'ZAET' 출시…기업 데이터 보안 시장 공략"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "[클릭 e종목]\"오브젠, 3분기 흑자전환…AI 보안 솔루션으로 사업 확장\""
-    },
-    {
-     "date": "2026-12-09",
-     "title": "오브젠, 마이크로소프트 매니지드 파트너 선정…데이터·AI 사업 확대"
-    }
-   ]
-  },
-  {
-   "code": "259630",
-   "name": "엠플러스",
-   "market": "KOSDAQ",
-   "cap": 1087,
-   "total": 9,
+   "cap": 1613,
+   "total": 8,
    "recent": 3,
    "activeDays": 8,
-   "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-10",
-   "score": 26.2,
+   "firstSeen": "2026-11-18",
+   "lastSeen": "2026-12-12",
+   "score": 26.7,
    "riskMentions": 0,
    "catalystMentions": 3,
    "samples": [
     {
+     "date": "2026-12-12",
+     "title": "SAMG엔터, '메탈카드봇' 첫 공식 팝업스토어 개최…신제품 2종 선공개"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "SAMG엔터, '메탈카드봇' 첫 공식 팝업스토어 개최…신제품 2종 선공개"
+    },
+    {
      "date": "2026-12-10",
-     "title": "엠플러스, 글로벌 방산·항공우주 배터리 기업서 100억원 규모 추가 수주"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "엠플러스, 글로벌 방산·항공우주 배터리 기업서 100억원 규모 추가 수주"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "\"전기차 밖서 찾은 수주 돌파구…\" 엠플러스, 방산 배터리 100억 추가 확보"
+     "title": "SAMG엔터, '메탈카드봇' 첫 공식 팝업스토어 개최…신제품 2종 선공개"
     }
    ]
   },
   {
-   "code": "086450",
-   "name": "동국제약",
+   "code": "0091L0",
+   "name": "엔키화이트햇",
    "market": "KOSDAQ",
-   "cap": 11873,
-   "total": 6,
-   "recent": 4,
-   "activeDays": 4,
-   "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-11",
-   "score": 24.5,
+   "cap": 5840,
+   "total": 9,
+   "recent": 3,
+   "activeDays": 8,
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-12-12",
+   "score": 26.2,
    "riskMentions": 0,
    "catalystMentions": 1,
    "samples": [
     {
+     "date": "2026-12-12",
+     "title": "엔키화이트햇, 코스닥 신규 상장"
+    },
+    {
      "date": "2026-12-11",
-     "title": "[클릭 e종목]\"동국제약, K뷰티 수출 힘입어 기업가치 재평가...목표가 상향\""
+     "title": "엔키화이트햇, 코스닥 신규 상장"
     },
     {
-     "date": "2026-12-10",
-     "title": "[클릭 e종목]\"동국제약, K뷰티 수출 힘입어 기업가치 재평가...목표가 상향\""
-    },
-    {
-     "date": "2026-12-10",
-     "title": "[오늘의 증권가 콜]AI 보안·로봇·K-뷰티 '맑음'…LG CNS, 레인보우로보틱스, 동국제약 목표주가 줄상향"
+     "date": "2026-12-11",
+     "title": "엔키화이트햇, 상장 첫날 228% 급등…공격형 보안 성장성 주목 [종목 NOW]"
     }
    ]
   },
   {
-   "code": "069620",
-   "name": "대웅제약",
+   "code": "034830",
+   "name": "한국토지신탁",
    "market": "KOSPI",
-   "cap": 11030,
-   "total": 8,
-   "recent": 4,
-   "activeDays": 4,
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-09",
-   "score": 23.5,
+   "cap": 2545,
+   "total": 10,
+   "recent": 2,
+   "activeDays": 10,
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-12-12",
+   "score": 24.9,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
     {
-     "date": "2026-12-09",
-     "title": "대웅제약, 내년 실적보다 신약 가치에 주목…목표가는 28%↓"
+     "date": "2026-12-12",
+     "title": "수원 우만나구역 1651가구 재개발…한국토지신탁 사업시행자 지정"
     },
     {
-     "date": "2026-12-09",
-     "title": "대웅제약, 남아공·튀니지에 당뇨병 치료제 '엔블로' 수출"
+     "date": "2026-12-11",
+     "title": "수원 우만나구역 1651가구 재개발…한국토지신탁 사업시행자 지정"
     },
     {
-     "date": "2026-12-09",
-     "title": "대웅제약, 美 바이오기업과 항암 신약 공동개발"
+     "date": "2026-12-08",
+     "title": "한국토지신탁, 내방역 역세권 재개발 통합심의 통과…주거복합 조성"
+    }
+   ]
+  },
+  {
+   "code": "187870",
+   "name": "디바이스",
+   "market": "KOSDAQ",
+   "cap": 1300,
+   "total": 4,
+   "recent": 4,
+   "activeDays": 3,
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-12",
+   "score": 23.5,
+   "riskMentions": 0,
+   "catalystMentions": 3,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "홈뷰티 디바이스 검색량 반토막…그래도 뛰어든다"
+    },
+    {
+     "date": "2026-12-12",
+     "title": "브이원텍, 딥엑스와 'AI NPU 기반 엣지 디바이스' 양산협력 개발 추진"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "브이원텍, 딥엑스와 'AI NPU 기반 엣지 디바이스' 양산협력 개발 추진"
     }
    ]
   },
@@ -237,12 +293,16 @@
    "total": 9,
    "recent": 2,
    "activeDays": 9,
-   "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-11",
+   "firstSeen": "2026-11-13",
+   "lastSeen": "2026-12-12",
    "score": 23.3,
    "riskMentions": 0,
-   "catalystMentions": 1,
+   "catalystMentions": 0,
    "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "에이치케이, 美 데이터센터 특화 레이저 코핑기 개발 착수…\"현지 요청, 연 120대 시장\""
+    },
     {
      "date": "2026-12-11",
      "title": "에이치케이, 美 데이터센터 특화 레이저 코핑기 개발 착수…\"현지 요청, 연 120대 시장\""
@@ -250,178 +310,62 @@
     {
      "date": "2026-12-09",
      "title": "에이치케이, 올해 미국서 초대형 레이저 절단기 누적 15대 수주…전력·반도체 투자 수혜"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "에이치케이, 올해 미국서 초대형 레이저 절단기 누적 15대 수주…전력·반도체 투자 수혜"
     }
    ]
   },
   {
-   "code": "053690",
-   "name": "한미글로벌",
-   "market": "KOSPI",
-   "cap": 1861,
+   "code": "417860",
+   "name": "오브젠",
+   "market": "KOSDAQ",
+   "cap": 352,
    "total": 7,
    "recent": 3,
    "activeDays": 6,
-   "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-10",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-12",
    "score": 23.2,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-10",
-     "title": "한미글로벌, 부사장 2명·전무 5명 승진…SMR 전담팀 신설"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "한미글로벌, 부사장 2명·전무 5명 승진…SMR 전담팀 신설"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "한미글로벌 임원인사…이양우·전영운 부사장 승진"
-    }
-   ]
-  },
-  {
-   "code": "119830",
-   "name": "아이텍",
-   "market": "KOSDAQ",
-   "cap": 1570,
-   "total": 5,
-   "recent": 4,
-   "activeDays": 3,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-10",
-   "score": 23.0,
    "riskMentions": 0,
    "catalystMentions": 3,
    "samples": [
     {
-     "date": "2026-12-10",
-     "title": "아이텍, '세계 1위 FCCL' 넥스플렉스 인수 계약금 690억 완납…인수 본궤도"
+     "date": "2026-12-12",
+     "title": "오브젠, AI 보안 게이트웨이 'ZAET' 출시…기업 데이터 보안 시장 공략"
     },
-    {
-     "date": "2026-12-09",
-     "title": "아이텍, 넥스플렉스 인수 계약금 690억원 단독 납입…첨단소재 사업 확대"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "아이텍, AI·차량용 칩 검사 늘어 분기 최대 매출…북미·유럽 공략"
-    }
-   ]
-  },
-  {
-   "code": "011210",
-   "name": "현대위아",
-   "market": "KOSPI",
-   "cap": 13869,
-   "total": 7,
-   "recent": 4,
-   "activeDays": 3,
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-10",
-   "score": 22.0,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-10",
-     "title": "[클릭 e종목]\"현대위아, 내년 로보틱스 등 신사업 부각…목표가↑\""
-    },
-    {
-     "date": "2026-12-09",
-     "title": "현대위아, 내년 열관리 시스템·로보틱스 부각"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "방산사업 팔고 로봇·열관리 키운다…현대위아 목표가 상향"
-    }
-   ]
-  },
-  {
-   "code": "234300",
-   "name": "에스트래픽",
-   "market": "KOSDAQ",
-   "cap": 835,
-   "total": 4,
-   "recent": 4,
-   "activeDays": 2,
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-10",
-   "score": 21.5,
-   "riskMentions": 0,
-   "catalystMentions": 4,
-   "samples": [
-    {
-     "date": "2026-12-10",
-     "title": "에스트래픽, 뉴욕 지하철 10개 역사 AI 개집표기 수주"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "에스트래픽, 美 뉴욕 지하철 부정승차 방지 AI 게이트 수주"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "에스트래픽, 뉴욕 지하철 10개 역사 AI 개집표기 수주"
-    }
-   ]
-  },
-  {
-   "code": "032800",
-   "name": "판타지오",
-   "market": "KOSDAQ",
-   "cap": 217,
-   "total": 7,
-   "recent": 2,
-   "activeDays": 7,
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-10",
-   "score": 20.3,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-10",
-     "title": "판타지오 남궁견 회장, 잇단 피소에 맞대응…'주주가치 보호' 나서"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "판타지오, 콘텐츠 제작·아티스트 매니지먼트 잇단 수상…사업 확장 속도"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "판타지오, 콘텐츠 제작·아티스트 매니지먼트 잇단 수상…사업 확장 속도"
-    }
-   ]
-  },
-  {
-   "code": "419530",
-   "name": "SAMG엔터",
-   "market": "KOSDAQ",
-   "cap": 1613,
-   "total": 7,
-   "recent": 2,
-   "activeDays": 7,
-   "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-11",
-   "score": 20.3,
-   "riskMentions": 0,
-   "catalystMentions": 2,
-   "samples": [
     {
      "date": "2026-12-11",
-     "title": "SAMG엔터, '메탈카드봇' 첫 공식 팝업스토어 개최…신제품 2종 선공개"
+     "title": "오브젠, AI 보안 게이트웨이 'ZAET' 출시…기업 데이터 보안 시장 공략"
     },
     {
      "date": "2026-12-10",
-     "title": "SAMG엔터, '메탈카드봇' 첫 공식 팝업스토어 개최…신제품 2종 선공개"
+     "title": "[클릭 e종목]\"오브젠, 3분기 흑자전환…AI 보안 솔루션으로 사업 확장\""
+    }
+   ]
+  },
+  {
+   "code": "017810",
+   "name": "풀무원",
+   "market": "KOSPI",
+   "cap": 3012,
+   "total": 6,
+   "recent": 3,
+   "activeDays": 5,
+   "firstSeen": "2026-11-20",
+   "lastSeen": "2026-12-12",
+   "score": 21.6,
+   "riskMentions": 0,
+   "catalystMentions": 1,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "풀무원, 고객 57만명 정보유출…공동현관 비번까지 털렸다"
     },
     {
-     "date": "2026-12-06",
-     "title": "SAMG엔터 '메탈카드봇', 반다이와 일본 시장 진출…내년 4월 완구 출시"
+     "date": "2026-12-12",
+     "title": "\"집 현관 비번까지 털렸다\"…풀무원 고객 57만명 정보 유출"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "풀무원, 간편식 브랜드 '본격' 출시…떡볶이·생우동 등 선봬"
     }
    ]
   },
@@ -454,30 +398,282 @@
    ]
   },
   {
-   "code": "0091L0",
-   "name": "엔키화이트햇",
-   "market": "KOSDAQ",
-   "cap": 5840,
+   "code": "007310",
+   "name": "오뚜기",
+   "market": "KOSPI",
+   "cap": 12324,
    "total": 8,
    "recent": 2,
    "activeDays": 7,
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "firstSeen": "2026-11-14",
+   "lastSeen": "2026-12-12",
    "score": 19.8,
    "riskMentions": 0,
-   "catalystMentions": 1,
+   "catalystMentions": 0,
    "samples": [
     {
-     "date": "2026-12-11",
-     "title": "엔키화이트햇, 코스닥 신규 상장"
+     "date": "2026-12-12",
+     "title": "[신상잇슈] 오뚜기 '당을 줄인 쌀 컵케이크'·던킨 '모찌 크림 먼치킨'"
     },
     {
      "date": "2026-12-11",
-     "title": "엔키화이트햇, 상장 첫날 228% 급등…공격형 보안 성장성 주목 [종목 NOW]"
+     "title": "오뚜기 \"'동대문식 닭한마리 칼국수' 5개월 만에 400만개 판매\""
+    },
+    {
+     "date": "2026-12-09",
+     "title": "오뚜기 사위 김재우, 주식 12억 매수…자금 원천 '증여' 기재"
+    }
+   ]
+  },
+  {
+   "code": "024850",
+   "name": "HLB이노베이션",
+   "market": "KOSDAQ",
+   "cap": 6901,
+   "total": 9,
+   "recent": 2,
+   "activeDays": 7,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-12",
+   "score": 19.3,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "HLB이노베이션, '미국혈액학회 주목 연구 톱10' 선정"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "HLB이노베이션, '미국혈액학회 주목 연구 톱10' 선정"
     },
     {
      "date": "2026-12-07",
-     "title": "보안주 엔키화이트햇 이번주 코스닥 입성…이나인페이는 해킹에 공모 차질"
+     "title": "HLB이노베이션, '주당 신주 0.05주 배정' 무상증자 결정"
+    }
+   ]
+  },
+  {
+   "code": "187420",
+   "name": "HLB제넥스",
+   "market": "KOSDAQ",
+   "cap": 523,
+   "total": 3,
+   "recent": 3,
+   "activeDays": 3,
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-12",
+   "score": 19.1,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "HLB제넥스, '700만불 수출의 탑' 수상"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "HLB제넥스, '700만불 수출의 탑' 수상"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "HLB제넥스, '700만불 수출의 탑' 수상"
+    }
+   ]
+  },
+  {
+   "code": "078140",
+   "name": "대봉엘에스",
+   "market": "KOSDAQ",
+   "cap": 779,
+   "total": 3,
+   "recent": 3,
+   "activeDays": 3,
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-12",
+   "score": 19.1,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "대봉엘에스, 국내 기관 IR서 화장품 소재·개량신약 경영전략 공개"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "대봉엘에스, 국내 기관 IR서 화장품 소재·개량신약 경영전략 공개"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "대봉엘에스, 국내 기관 IR서 화장품 소재·개량신약 경영전략 공개"
+    }
+   ]
+  },
+  {
+   "code": "251630",
+   "name": "브이원텍",
+   "market": "KOSDAQ",
+   "cap": 565,
+   "total": 3,
+   "recent": 3,
+   "activeDays": 3,
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-12",
+   "score": 19.1,
+   "riskMentions": 0,
+   "catalystMentions": 3,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "브이원텍, 딥엑스와 'AI NPU 기반 엣지 디바이스' 양산협력 개발 추진"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "브이원텍, 딥엑스와 'AI NPU 기반 엣지 디바이스' 양산협력 개발 추진"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "브이원텍, 딥엑스와 'AI NPU 기반 엣지 디바이스' 양산협력 개발 추진"
+    }
+   ]
+  },
+  {
+   "code": "089850",
+   "name": "유비벨록스",
+   "market": "KOSDAQ",
+   "cap": 687,
+   "total": 3,
+   "recent": 3,
+   "activeDays": 3,
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-12",
+   "score": 19.1,
+   "riskMentions": 0,
+   "catalystMentions": 3,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "유비벨록스, AI사이버 위협 대응 양자내성암호(PQC) 적용 보안 IC 제품 출시 예정"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "유비벨록스, AI사이버 위협 대응 양자내성암호(PQC) 적용 보안 IC 제품 출시 예정"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "유비벨록스, AI사이버 위협 대응 양자내성암호(PQC) 적용 보안 IC 제품 출시 예정"
+    }
+   ]
+  },
+  {
+   "code": "027970",
+   "name": "한국제지",
+   "market": "KOSPI",
+   "cap": 690,
+   "total": 3,
+   "recent": 3,
+   "activeDays": 3,
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-12",
+   "score": 19.1,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "한국제지, '아르떼' 국립현대미술관 주요 전시 도록 협찬"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "한국제지, '아르떼' 국립현대미술관 주요 전시 도록 협찬"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "한국제지, '아르떼' 국립현대미술관 주요 전시 도록 협찬"
+    }
+   ]
+  },
+  {
+   "code": "117670",
+   "name": "알파칩스",
+   "market": "KOSDAQ",
+   "cap": 543,
+   "total": 6,
+   "recent": 2,
+   "activeDays": 6,
+   "firstSeen": "2026-11-13",
+   "lastSeen": "2026-12-12",
+   "score": 18.8,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "알파칩스, 180억 규모 CB 납입 완료…ASIC 설계 경쟁력 강화"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "알파칩스, 180억 규모 CB 납입 완료…ASIC 설계 경쟁력 강화"
+    },
+    {
+     "date": "2026-11-16",
+     "title": "알파칩스, 3분기 매출 '역대 최대'…연 매출 1000억 도전"
+    }
+   ]
+  },
+  {
+   "code": "018000",
+   "name": "유니슨",
+   "market": "KOSDAQ",
+   "cap": 2525,
+   "total": 6,
+   "recent": 2,
+   "activeDays": 6,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-12",
+   "score": 18.8,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "유니슨, 국산 육상풍력터빈 앞세워 공공주도형 시장 공략…6MW급 개발 추진"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "유니슨, 국산 육상풍력터빈 앞세워 공공주도형 시장 공략…6MW급 개발 추진"
+    },
+    {
+     "date": "2026-12-07",
+     "title": "유니슨, 경영 안정성 강화·글로벌 사업 확대 위한 임시 이사회 개최"
+    }
+   ]
+  },
+  {
+   "code": "452260",
+   "name": "한화갤러리아",
+   "market": "KOSPI",
+   "cap": 4032,
+   "total": 4,
+   "recent": 3,
+   "activeDays": 3,
+   "firstSeen": "2026-11-27",
+   "lastSeen": "2026-12-12",
+   "score": 18.6,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-12",
+     "title": "한화갤러리아, '파이브가이즈' 운영사 매각에 장중 12% 급등"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "한화갤러리아, 파이브가이즈 운영사 350억에 매각…지분 9% 유지"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "한화갤러리아, 파이브가이즈 사모펀드에 350억원에 판다(종합)"
     }
    ]
   },
@@ -486,12 +682,12 @@
    "name": "금호건설",
    "market": "KOSPI",
    "cap": 3748,
-   "total": 17,
+   "total": 15,
    "recent": 2,
-   "activeDays": 9,
-   "firstSeen": "2026-11-12",
+   "activeDays": 8,
+   "firstSeen": "2026-11-13",
    "lastSeen": "2026-12-10",
-   "score": 19.5,
+   "score": 18.4,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
@@ -506,118 +702,6 @@
     {
      "date": "2026-11-24",
      "title": "[오늘의 증권가 콜] 목표주가 2배 뛴 금호건설 vs. 25% 깎인 현대차"
-    }
-   ]
-  },
-  {
-   "code": "089590",
-   "name": "제주항공",
-   "market": "KOSPI",
-   "cap": 7830,
-   "total": 10,
-   "recent": 2,
-   "activeDays": 7,
-   "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-09",
-   "score": 18.9,
-   "riskMentions": 0,
-   "catalystMentions": 2,
-   "samples": [
-    {
-     "date": "2026-12-09",
-     "title": "\"지방 공항서 일본·중국 노선 수요 확대…제주항공 수혜 기대\""
-    },
-    {
-     "date": "2026-12-09",
-     "title": "\"제주항공, 일본·중국·지방공항 수요 확대 수혜 기대\"-한화"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "신세계면세점, 제주항공과 골프멤버십 무료·할인 제휴"
-    }
-   ]
-  },
-  {
-   "code": "078350",
-   "name": "한양디지텍",
-   "market": "KOSDAQ",
-   "cap": 2962,
-   "total": 4,
-   "recent": 3,
-   "activeDays": 3,
-   "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-10",
-   "score": 18.6,
-   "riskMentions": 0,
-   "catalystMentions": 1,
-   "samples": [
-    {
-     "date": "2026-12-10",
-     "title": "[클릭 e종목]\"한양디지텍, 메모리 반도체 외주화 수혜에 SOCAMM2까지…실적 도약\""
-    },
-    {
-     "date": "2026-12-09",
-     "title": "한양디지텍, 베트남 증설로 생산 병목 푼다…\"내년 이익 성장 기대\""
-    },
-    {
-     "date": "2026-12-09",
-     "title": "[클릭 e종목]\"한양디지텍, 메모리 반도체 외주화 수혜에 SOCAMM2까지…실적 도약\""
-    }
-   ]
-  },
-  {
-   "code": "007310",
-   "name": "오뚜기",
-   "market": "KOSPI",
-   "cap": 12324,
-   "total": 7,
-   "recent": 2,
-   "activeDays": 6,
-   "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-11",
-   "score": 18.3,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-11",
-     "title": "오뚜기 \"'동대문식 닭한마리 칼국수' 5개월 만에 400만개 판매\""
-    },
-    {
-     "date": "2026-12-09",
-     "title": "오뚜기 사위 김재우, 주식 12억 매수…자금 원천 '증여' 기재"
-    },
-    {
-     "date": "2026-11-17",
-     "title": "오뚜기, 3분기 영업이익 363억원…작년 동기 대비 34.5% 감소"
-    }
-   ]
-  },
-  {
-   "code": "179530",
-   "name": "애드바이오텍",
-   "market": "KOSDAQ",
-   "cap": 252,
-   "total": 8,
-   "recent": 2,
-   "activeDays": 6,
-   "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-10",
-   "score": 17.8,
-   "riskMentions": 0,
-   "catalystMentions": 1,
-   "samples": [
-    {
-     "date": "2026-12-10",
-     "title": "애드바이오텍, 148억 투자 재원 확보…\"바이오 넘어 K뷰티로\""
-    },
-    {
-     "date": "2026-12-09",
-     "title": "애드바이오텍 자회사 케이뷰티엑스, 라비오뜨와 맞손…중앙아시아 K뷰티 공략"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "애드바이오텍, '4500만 인플루언서' 네트워크 활용…\"중앙亞 K뷰티 공략\""
     }
    ]
   },
@@ -650,142 +734,58 @@
    ]
   },
   {
-   "code": "004310",
-   "name": "현대약품",
-   "market": "KOSPI",
-   "cap": 2621,
-   "total": 3,
-   "recent": 3,
-   "activeDays": 2,
-   "firstSeen": "2026-12-09",
+   "code": "950160",
+   "name": "코오롱티슈진",
+   "market": "KOSDAQ",
+   "cap": 9780,
+   "total": 11,
+   "recent": 2,
+   "activeDays": 5,
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-10",
-   "score": 17.1,
+   "score": 14.4,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
     {
      "date": "2026-12-10",
-     "title": "[특징주] 현대약품, 먹는 임신중지약 '미프지미소' 허가에 상한가(종합)"
+     "title": "코오롱티슈진, 하한가 이후 이틀째 반등…장중 25%↑ [종목NOW]"
     },
     {
      "date": "2026-12-10",
-     "title": "'먹는 임신중지약' 국내 첫 허가…현대약품 상한가 마감 [종목NOW]"
+     "title": "코오롱티슈진, 이틀 연속 반등…\"'TG-C' 임상 재도전\""
     },
     {
      "date": "2026-12-09",
-     "title": "[특징주] 현대약품, 식약처 임신중지약 '미프지미소' 허가에 급등세"
+     "title": "코오롱, 코오롱티슈진 1천억원 유증 참여"
     }
    ]
   },
   {
-   "code": "336060",
-   "name": "웨이버스",
+   "code": "372800",
+   "name": "아이티아이즈",
    "market": "KOSDAQ",
-   "cap": 300,
-   "total": 3,
-   "recent": 3,
-   "activeDays": 2,
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-10",
-   "score": 17.1,
-   "riskMentions": 0,
-   "catalystMentions": 3,
-   "samples": [
-    {
-     "date": "2026-12-10",
-     "title": "웨이버스, 육군 XR 기반 차량 시뮬레이터 수주…국방·피지컬 AI 사업 확대"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "웨이버스, 육군 XR 기반 차량 시뮬레이터 수주…국방·피지컬 AI 사업 확대"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "웨이버스 \"육군 중형표준차량 XR 시뮬레이터 수주\""
-    }
-   ]
-  },
-  {
-   "code": "900290",
-   "name": "GRT",
-   "market": "KOSDAQ",
-   "cap": 2611,
-   "total": 6,
-   "recent": 2,
-   "activeDays": 4,
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-09",
-   "score": 14.8,
-   "riskMentions": 0,
-   "catalystMentions": 1,
-   "samples": [
-    {
-     "date": "2026-12-09",
-     "title": "GRT, 中 톈진에 반도체 소재 법인…북부 고객사 확보 나선다"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "GRT, 中 톈진에 반도체 소재 법인 설립…북부시장 공략 본격화"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "GRT, 中 톈진에 반도체 소재 법인…북부 고객사 확보 나선다"
-    }
-   ]
-  },
-  {
-   "code": "039980",
-   "name": "폴라리스AI",
-   "market": "KOSDAQ",
-   "cap": 654,
-   "total": 7,
-   "recent": 2,
-   "activeDays": 4,
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-09",
-   "score": 14.3,
-   "riskMentions": 0,
-   "catalystMentions": 2,
-   "samples": [
-    {
-     "date": "2026-12-09",
-     "title": "폴라리스AI, 65억원 유상증자…산업 특화 AI 사업 확대"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "폴라리스AI, 65억 유상증자…그룹 사업 재편·버티컬 AI 확대"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "폴라리스AI, 65억원 유상증자…산업 특화 AI 사업 확대"
-    }
-   ]
-  },
-  {
-   "code": "150900",
-   "name": "파수AI",
-   "market": "KOSDAQ",
-   "cap": 1163,
+   "cap": 177,
    "total": 3,
    "recent": 2,
    "activeDays": 3,
-   "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-10",
+   "firstSeen": "2026-11-18",
+   "lastSeen": "2026-12-12",
    "score": 14.2,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
     {
-     "date": "2026-12-10",
-     "title": "파수AI, 문서 보안에 양자내성암호 적용"
+     "date": "2026-12-12",
+     "title": "아이티아이즈, 30억원 규모 유상증자 결정"
     },
     {
-     "date": "2026-12-09",
-     "title": "파수AI, 문서 보안에 양자내성암호 적용"
+     "date": "2026-12-11",
+     "title": "아이티아이즈, 30억원 규모 유상증자 결정"
     },
     {
-     "date": "2026-11-12",
-     "title": "파수AI, ‘랩소디 에코’에 美 인증받은 암호 모듈 적용"
+     "date": "2026-11-18",
+     "title": "아이티아이즈, 웨이브릿지·노드인프라와 금융권 디지털자산 시장 공략"
     }
    ]
   },
@@ -818,30 +818,30 @@
    ]
   },
   {
-   "code": "366030",
-   "name": "나인앤컴퍼니",
+   "code": "253450",
+   "name": "스튜디오드래곤",
    "market": "KOSDAQ",
-   "cap": 846,
-   "total": 3,
+   "cap": 8567,
+   "total": 8,
    "recent": 2,
-   "activeDays": 3,
-   "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-10",
-   "score": 14.2,
+   "activeDays": 4,
+   "firstSeen": "2026-11-20",
+   "lastSeen": "2026-12-11",
+   "score": 13.8,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
     {
-     "date": "2026-12-10",
-     "title": "나인앤컴퍼니, 제주에 메디컬 뷰티센터…내년 상반기 개원 목표"
+     "date": "2026-12-11",
+     "title": "달바글로벌, 4분기 영업익 시장 기대치 웃돌 전망…스튜디오드래곤, 제작비 줄이고 판가 높인다 [株토피아]"
     },
     {
-     "date": "2026-12-09",
-     "title": "나인앤컴퍼니, 제주에 메디컬 뷰티센터…내년 상반기 개원 목표"
+     "date": "2026-12-11",
+     "title": "\"스튜디오드래곤, '100일의 거짓말' 흥행, 中 수출 재개 수혜\"... 목표가↑"
     },
     {
-     "date": "2026-12-01",
-     "title": "롯데관광개발, 나인앤컴퍼니 인수 PEF에 400억 출자...VIP 가족 겨냥"
+     "date": "2026-11-27",
+     "title": "\"스튜디오드래곤, 中 시장 재개방 준비된 기업…목표가↑\"-대신"
     }
    ]
   }

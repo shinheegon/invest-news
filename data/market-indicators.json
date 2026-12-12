@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-11T20:40:00+09:00",
+  "updatedAt": "2026-12-12T21:00:00+09:00",
   "session": "PM",
   "note": "12/11(금) PM — 코스피 5,064.32(-5.36%) '검은 금요일' 마감, 美 AI 자금조달 우려·긴축 불안. 美 11월 CPI 전년비 3.7%(월간 하락). 공포탐욕·VIX·DXY·금·美 증시 지수는 이번 회차 재확인하지 못해 직전 값 유지(12/10 기준). 투자권유 아님.",
   "stock_fng": { "value": 29, "label": "Fear", "source": "https://byul.ai/tools/market-indices/fear-greed" },
   "indices": [
     { "name": "코스피", "value": "5,064.32", "change": "-5.36%(12/11 마감)", "source": "https://www.yna.co.kr/view/AKR20261211124400008" },
-    { "name": "다우존스", "value": "50,735.17", "change": "-0.01%(12/9 마감, 직전값)", "source": "https://krmg.com/2026/12/09/how-major-us-stock-indexes-fared-wednesday-12-9-2026/" },
-    { "name": "S&P 500", "value": "7,258.07", "change": "+0.01%(12/9 마감, 직전값)", "source": "https://krmg.com/2026/12/09/how-major-us-stock-indexes-fared-wednesday-12-9-2026/" },
-    { "name": "나스닥", "value": "24,063.38", "change": "+0.16%(12/9 마감, 직전값)", "source": "https://krmg.com/2026/12/09/how-major-us-stock-indexes-fared-wednesday-12-9-2026/" },
+    { "name": "다우존스", "value": "49,148.59", "change": "-3.1%(12/10 마감)", "source": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/" },
+    { "name": "S&P 500", "value": "7,046.57", "change": "-2.9%(12/10 마감)", "source": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/" },
+    { "name": "나스닥", "value": "23,334.34", "change": "-3.0%(12/10 마감; 12/11 +1.1% 반등 보도)", "source": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/" },
     { "name": "VIX", "value": "20.73", "change": "-5.04%(12/10 직전값)", "source": "https://www.hankyung.com/article/2026121005247" },
     { "name": "美 10년물", "value": "4.97%", "change": "-0.04%p(12/10 직전값)", "source": "https://www.hankyung.com/article/2026121005247" },
     { "name": "국고채 3년물", "value": "3.555%", "change": "하락(위험회피, 12/11)", "source": "https://www.yna.co.kr/view/AKR20261211142400008" },
