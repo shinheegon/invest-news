@@ -727,6 +727,18 @@
   "삼성전자(005930)": {
    "articles": [
     {
+     "date": "2026-12-13",
+     "source": "연합인포맥스",
+     "title": "삼성전자, 16일부터 글로벌 전략협의회…'에이전틱 AI'로 반등 모색",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449320"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "연합뉴스·경제",
+     "title": "키친핏인데 용량 최대로 크게…삼성전자, 비스포크 신제품 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261213013000003"
+    },
+    {
      "date": "2026-12-12",
      "source": "한국경제·증권",
      "title": "삼성전자 11% 내릴 때…나홀로 20% 급등한 '이곳'",
@@ -1433,18 +1445,6 @@
      "source": "gukjenews.com",
      "title": "- 삼성전자(005930): 엔비디아 호실적에 11/18 개장 +3.99%(197,900원)로 SK하이닉스와 함께 지수 상승 주도, 단 오전 중 상승분 일부 반납",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3755383"
-    },
-    {
-     "date": "2026-11-17",
-     "source": "한국경제·증권",
-     "title": "초고수들 SK하이닉스 '사자', 삼성전자 '팔자'…엇갈린 이유는",
-     "link": "https://www.hankyung.com/article/202611168681i"
-    },
-    {
-     "date": "2026-11-17",
-     "source": "한국경제·경제",
-     "title": "김영진 삼성전자 파트장 은탑훈장",
-     "link": "https://www.hankyung.com/article/2026111601931"
     }
    ]
   },
@@ -11925,6 +11925,12 @@
   "마이크론(MU)": {
    "articles": [
     {
+     "date": "2026-12-13",
+     "source": "연합인포맥스",
+     "title": "[뉴욕증시-주간전망] 산타 랠리 불씨 살리기…소매판매·마이크론 주목",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449315"
+    },
+    {
      "date": "2026-12-12",
      "source": "한국경제·증권",
      "title": "트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기]",
@@ -12637,12 +12643,6 @@
      "source": "한국경제·증권",
      "title": "13% 폭락한 마이크론, 머스크 저격한 손정의…\"건강한 조정\"이라는 월가 [김현석의 월스트리트나우]",
      "link": "https://www.hankyung.com/article/202606243956i"
-    },
-    {
-     "date": "2026-06-24",
-     "source": "아시아경제",
-     "title": "[굿모닝증시]마이크론 실적 앞두고 美 약세…韓은 폭락분 만회할 듯",
-     "link": "https://view.asiae.co.kr/article/2026062408224213136"
     }
    ]
   },
@@ -13172,6 +13172,12 @@
   },
   "대한항공(003490)": {
    "articles": [
+    {
+     "date": "2026-12-13",
+     "source": "연합뉴스·경제",
+     "title": "[통합 대한항공 D-4] ④ 아시아나 마일리지 10년간 그대로 사용",
+     "link": "https://www.yna.co.kr/view/AKR20261211145600003"
+    },
     {
      "date": "2026-12-10",
      "source": "한국경제·경제",
@@ -17731,6 +17737,12 @@
   "LG디스플레이(034220)": {
    "articles": [
     {
+     "date": "2026-12-13",
+     "source": "연합인포맥스",
+     "title": "LG디스플레이, CES서 '로봇 얼굴' 공개…휴머노이드 시장 공략",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449321"
+    },
+    {
      "date": "2026-12-02",
      "source": "파이낸셜·증권",
      "title": "LG디스플레이, 이익 눈높이 낮아졌지만…\"IT 방어주로 주목\"",
@@ -20831,6 +20843,18 @@
   "현대건설(000720)": {
    "articles": [
     {
+     "date": "2026-12-13",
+     "source": "연합뉴스·경제",
+     "title": "현대건설, 불가리아 코즐로두이 신규원전 추가 설계계약",
+     "link": "https://www.yna.co.kr/view/AKR20261213014300003"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "뉴시스·경제",
+     "title": "현대건설, 불가리아 코즐로두이 대형원전 추가설계 계약 체결",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906602"
+    },
+    {
      "date": "2026-12-11",
      "source": "연합뉴스·경제",
      "title": "현대건설, 내년 도시정비 최대어 잠실 장미아파트 재건축 참여",
@@ -21537,18 +21561,6 @@
      "source": "뉴시스·경제",
      "title": "현대건설, 창사 첫 수주잔고 100조 돌파…상반기 영업익 4427억(종합)",
      "link": "https://www.newsis.com/view/NISX20260731_0003731606"
-    },
-    {
-     "date": "2026-07-31",
-     "source": "뉴시스·경제",
-     "title": "현대건설, DJSI 월드 16년 연속 편입…ESG 보고서 공개",
-     "link": "https://www.newsis.com/view/NISX20260731_0003731056"
-    },
-    {
-     "date": "2026-07-31",
-     "source": "뉴시스·경제",
-     "title": "현대건설, 2분기 영업익 2618억원…전년比 20.7% 증가",
-     "link": "https://www.newsis.com/view/NISX20260731_0003731584"
     }
    ]
   },
@@ -24041,6 +24053,12 @@
   "현대모비스(012330)": {
    "articles": [
     {
+     "date": "2026-12-13",
+     "source": "연합인포맥스",
+     "title": "美, NDAA로 '탈중국' 가속화…HD현대·현대모비스 기대감↑",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449314"
+    },
+    {
      "date": "2026-12-10",
      "source": "파이낸셜뉴스",
      "title": "현대모비스, 협력사 3000억원 우대보증…상생무역금융 재원 5.5조원",
@@ -25823,6 +25841,12 @@
   "테슬라(TSLA)": {
    "articles": [
     {
+     "date": "2026-12-13",
+     "source": "연합뉴스·경제",
+     "title": "[일문일답] 국토장관 \"중국산 테슬라 FSD, 자료 받아야 안전성 검토\"",
+     "link": "https://www.yna.co.kr/view/AKR20261212045000003"
+    },
+    {
      "date": "2026-12-12",
      "source": "한국경제·증권",
      "title": "엔비디아, 지금 살 때?…테슬라 로보택시 2030년 긍정 전망 [월가 업&다운]",
@@ -26535,12 +26559,6 @@
      "source": "한국경제·증권",
      "title": "테슬라에 호되게 데이더니…더 독해진 개미들 '간 큰 베팅'",
      "link": "https://www.hankyung.com/article/202609292332i"
-    },
-    {
-     "date": "2026-09-24",
-     "source": "한국경제·경제",
-     "title": "\"카니발 독주에 도전장\"…테슬라까지 뛰어든 3열 패밀리카 전쟁 [맞짱대결]",
-     "link": "https://www.hankyung.com/article/202609220758g"
     }
    ]
   },
@@ -34052,6 +34070,12 @@
   },
   "HD현대(267250)": {
    "articles": [
+    {
+     "date": "2026-12-13",
+     "source": "연합인포맥스",
+     "title": "美, NDAA로 '탈중국' 가속화…HD현대·현대모비스 기대감↑",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449314"
+    },
     {
      "date": "2026-12-10",
      "source": "한국경제·증권",
@@ -42904,6 +42928,12 @@
   },
   "GS리테일(007070)": {
    "articles": [
+    {
+     "date": "2026-12-13",
+     "source": "연합뉴스·경제",
+     "title": "GS리테일, CDP 기후변화 평가 2년 연속 'A-' 등급",
+     "link": "https://www.yna.co.kr/view/AKR20261213010400030"
+    },
     {
      "date": "2026-12-10",
      "source": "파이낸셜뉴스",
@@ -58227,6 +58257,12 @@
   "종근당(185750)": {
    "articles": [
     {
+     "date": "2026-12-13",
+     "source": "연합인포맥스",
+     "title": "종근당, 개발비 자산화 7배 증가 이면에 드리운 잠재 위험은",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449303"
+    },
+    {
      "date": "2026-11-24",
      "source": "파이낸셜·증권",
      "title": "종근당, 위고비 부진·품목 공백 '이중고'…LG, 밸류업·AX로 재평가 기대 [株토피아]",
@@ -68334,6 +68370,12 @@
   },
   "구글(GOOGL)": {
    "articles": [
+    {
+     "date": "2026-12-13",
+     "source": "연합인포맥스",
+     "title": "이재용 장녀 이원주, 美 구글 본사 입사…데이터 사이언티스트로 근무",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449317"
+    },
     {
      "date": "2026-12-12",
      "source": "한국경제·경제",
@@ -84481,6 +84523,12 @@
   "스트래티지(MSTR)": {
    "articles": [
     {
+     "date": "2026-12-13",
+     "source": "연합뉴스·경제",
+     "title": "비트코인 폭락에 저가매수?…'대량보유' 스트래티지 등에 자금유입",
+     "link": "https://www.yna.co.kr/view/AKR20261212028000008"
+    },
+    {
      "date": "2026-11-16",
      "source": "연합인포맥스",
      "title": "스트래티지 회장, 비트코인 추매 시사…&quot;하락장엔 주황색 점 더 필요&quot;",
@@ -86517,5 +86565,5 @@
    ]
   }
  },
- "updatedAt": "2026-12-12T20:46:37+09:00"
+ "updatedAt": "2026-12-13T10:56:30+09:00"
 }

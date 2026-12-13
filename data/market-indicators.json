@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T21:00:00+09:00",
-  "session": "PM",
+  "updatedAt": "2026-12-13T09:00:00+09:00",
+  "session": "AM",
   "note": "12/11(금) PM — 코스피 5,064.32(-5.36%) '검은 금요일' 마감, 美 AI 자금조달 우려·긴축 불안. 美 11월 CPI 전년비 3.7%(월간 하락). 공포탐욕·VIX·DXY·금·美 증시 지수는 이번 회차 재확인하지 못해 직전 값 유지(12/10 기준). 투자권유 아님.",
   "stock_fng": { "value": 29, "label": "Fear", "source": "https://byul.ai/tools/market-indices/fear-greed" },
   "indices": [
