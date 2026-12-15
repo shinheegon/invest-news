@@ -1,81 +1,73 @@
-# 📰 투자 브리핑 — 2026-12-14 오후
-*생성: 2026-12-14 19:30 KST · 회차: PM*
+# 📰 투자 브리핑 — 2026-12-16 오전
+*생성: 2026-12-16 07:00 KST · 회차: AM*
 
 ## 🎯 한눈에 보기
-- **코스피 5,131.24(+1.32%)·코스닥 734.17(+3.71%)** — 직전 거래일(12/11) 코스피 -5.36% 급락 뒤 반발 매수. 다만 외국인은 **7거래일째 순매도**. [마감](https://www.yna.co.kr/view/AKR20261214127900008) · [외인 7거래일](https://www.hankyung.com/article/202612148802i)
-- **국제유가 급락(네타냐후 실각 보도)** → 항공주(대한항공 +7%·제주항공 +11%)·한전(+6.79%) 급등, 정유주 약세. [한경](https://www.hankyung.com/article/202612148895i) · [연합](https://www.yna.co.kr/view/AKR20261214069800008)
-- **삼성전자 목표가 29만→27만원 하향**(메모리 가격 하락 가속 우려) — 반도체 대형주 수급 부담. 마이크론·오라클 실적(이번 주)이 첫 가늠자. [파이낸셜](https://www.fnnews.com/news/202612140808162860) · [한경](https://www.hankyung.com/article/202612148544i)
-- **긴축 기조 지속**: 美 11월 CPI 전년비 3.7%(월간은 하락), 연준 Waller "추가 인상 필요"·Goolsbee "인플레 악화" 발언, 피치 "韓·美 내년 상반기 두 차례 인상". [CNBC](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html) · [CNBC](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html) · [인포맥스](https://news.einfomax.co.kr/news/articleView.html?idxno=4449485)
-- **AI 해킹 우려에 보안주 급등(일부 상한가)**, **로봇 ETF 한 달 30% 안팎 급등**(CES 기대). [연합](https://www.yna.co.kr/view/AKR20261214063651008) · [파이낸셜](https://www.fnnews.com/news/202612141558553314)
+- **코스피 5,010.04(-2.36%)**: 외국인 2.8조 순매도로 간신히 5,000선 방어, 코스닥은 740.52(+0.86%). 외인은 8거래일 약 12조 순매도. [연합](https://www.yna.co.kr/view/AKR20261215139900008) · [한경](https://www.hankyung.com/article/202612151358i)
+- **원/달러 1,344.4원(+22.1원)**: 11거래일 만에 최고, 외국인 달러선물 대량 매수·DXY 106 돌파. [연합](https://www.yna.co.kr/view/AKR20261215138900002) · [인포맥스](https://news.einfomax.co.kr/news/articleView.html?idxno=4449739)
+- **美 증시 하락 마감(나스닥 -1.2%)**: 은행·기술주 약세. 엔비디아 시총 3조 달러 붕괴, 中 저사양 AI칩 출하 중단. [뉴시스](https://www.newsis.com/view/NISX20261215_0003908756) · [뉴시스](https://www.newsis.com/view/NISX20261215_0003909107)
+- **한은 총재: 물가 상당 기간 2% 상회, 목표 유지**. 코픽스 3.74%로 2년 11개월 최고. [연합](https://www.yna.co.kr/view/AKR20261215161400002) · [연합](https://www.yna.co.kr/view/AKR20261215144300002)
+- **SK하이닉스 20조 자사주 매입 종료 임박** → 수급 악화 우려. [연합](https://www.yna.co.kr/view/AKR20261215074651008)
 
 ## ⭐ 관심종목 동향
-- **삼성전자(005930)**: 메모리 가격 하락 가속 우려로 목표가 27만원으로 하향, 하락 마감(반도체 소부장 상승폭 축소 요인). 한편 리벨리온 투자 검토 보도로 관련주 급등. [파이낸셜](https://www.fnnews.com/news/202612140808162860) · [연합](https://www.yna.co.kr/view/AKR20261214049151008)
-- **SK하이닉스(000660)**: 외국인·기관 교차매매 속 +2.2% 마감, 자사주 매입 막바지 언급. [인포맥스](https://news.einfomax.co.kr/news/articleView.html?idxno=4449487)
-- **한미반도체(042700)**: 200억원 규모 자사주 취득 공시(주가 안정·주주가치). [아시아경제](https://view.asiae.co.kr/article/2026121113384666820)
-- **키워드 HBM**: "반도체 속 '티끌' 찾아 큰돈 번다…HBM 열풍에 웃는 기업". [한경](https://www.hankyung.com/article/202612148902i) / **AI데이터센터**: 삼성·LG 공조(냉각) 승부수. [한경](https://www.hankyung.com/article/2026121478311) / **금리인하**: 관련 뉴스 없음(오히려 인상 기조).
+- **삼성전자(005930)**: 2%대 하락 마감, 장중 시총 1,000조 아래·17만원 밑. 삼성 계열사 최대 300% 특별격려금 소식. [연합](https://www.yna.co.kr/view/AKR20261215043152008) · [파이낸셜](https://www.fnnews.com/news/202612151323257496) · [한경](https://www.hankyung.com/article/2026121519821)
+- **SK하이닉스(000660)**: 장중 6%대 하락, 자사주 매입 종료 임박. "AI시대 메모리 경쟁, 용량·가격서 고객맞춤으로" 발언. [파이낸셜](https://www.fnnews.com/news/202612151323257496) · [연합](https://www.yna.co.kr/view/AKR20261215074651008)
+- **한미반도체(042700)**: 오늘 피드에 직접 관련 기사 없음(특이사항 없음).
+- **키워드 HBM**: 직접 헤드라인 없음 / **AI데이터센터**: SGC에너지 "AI데이터센터 확장" 지분 매각 [뉴시스](https://www.newsis.com/view/NISX20261215_0003910037), 발전기 공급망 종목 [아시아경제](https://view.asiae.co.kr/article/2026121508130597061) / **금리인하**: 해당 없음(인상 기조).
 
 ## 📊 거시경제 지표·발표
 **미국**
-- 11월 CPI: 전년비 3.7%, 월간은 하락(컨센서스·이전치는 기사 본문 미확인). [CNBC](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html)
-- 연준: Waller 추가 인상 주장, Goolsbee "인플레 악화" 우려. Warsh 의장 체제에서 쿡 이사 해임 청문 관련 변수. [CNBC](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html) · [CNBC](https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html)
-- 11월 재정적자 전년비 +28%. 이번 주 마이크론·오라클 실적. [뉴시스](https://www.newsis.com/view/NISX20261213_0003906965)(G20 일정)
+- 11월 PPI: 보도가 엇갈림 — 한경 전년비 +5.7%(예상 하회), 근원 4.9%; 인포맥스 전월비 -0.1%(전망 상회); CNBC 전월비 -0.1%·근원 +0.4%. 컨센서스 확정 불가. [한경](https://www.hankyung.com/article/2026121522257) · [인포맥스](https://news.einfomax.co.kr/news/articleView.html?idxno=4449742) · [CNBC](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html)
+- 연준: Musalem "추가 인상 몇 차례", Goolsbee "인플레 악화", Waller 인상 주장. [CNBC](https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html) · [CNBC](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html)
+- 오라클: 클라우드 매출 +80%, 시간외 +6%; 수주잔고 감소 지적. [CNBC](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) · [한경](https://www.hankyung.com/article/202612150106i)
 
 **한국**
-- 원/달러 1,322.3원(-5.4원): 美 기술주 반등·연말 달러 매도. [연합](https://www.yna.co.kr/view/AKR20261214132800002)
-- 국고채 3년 3.558%(대체로 하락). [연합](https://www.yna.co.kr/view/AKR20261214144800008)
-- 한은, 국산 금 350kg 매입(13년 만의 실물 금 매입, 보유 104.75t). [파이낸셜](https://www.fnnews.com/news/202612141737535815)
-- 은행주: 기준금리 인상에도 약세 — "성장 우려 과도" vs "수익성 개선 지연". [연합](https://www.yna.co.kr/view/AKR20261214082551008)
+- 한은: 물가 상당 기간 목표 상회, 2% 목표제 유지, 금통위 소수의견 "인상 방향 유지·속도는 내수 고려". [연합](https://www.yna.co.kr/view/AKR20261215161400002) · [인포맥스](https://news.einfomax.co.kr/news/articleView.html?idxno=4449734)
+- 11월 코픽스 3.74%(3개월 연속 상승). 국고 3년 3.531%. [연합](https://www.yna.co.kr/view/AKR20261215144300002)
+- 11월 수출물량 +45%, 반도체 호황. [파이낸셜](https://www.fnnews.com/news/202612141703566150)
 
 ## 🗣️ 주요 인물 발언 (팩트)
-- **트럼프(美 대통령)**: 이란 공격 재개 시사 — "공세로 모든 것 끝낼 수도". 유가 변동성 요인. [뉴시스](https://www.newsis.com/view/NISX20261214_0003907772)
-- **다리오 아모데이(앤트로픽 CEO)**: "AI 브레이크 밟아야…위험하면 전면 중단할 수도", 젠슨 황이 AI 위험성을 제대로 이해 못 한다고 비판. [뉴시스](https://www.newsis.com/view/NISX20261214_0003907798) · [인포맥스](https://news.einfomax.co.kr/news/articleView.html?idxno=4449475)
-- **Waller(연준 이사)**: 추가 인상 필요. [CNBC](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html)
-- **트럼프·시진핑**: 마이애미 G20에서 올해 4번째 대면 예정, 젠슨 황 관련 갈등 재점화 우려. [뉴시스](https://www.newsis.com/view/NISX20261213_0003906840)
+- **신현송(한은 총재)**: "수요 인플레 아직 관찰 안 돼…내년 수요 압력 상당히 커질 것". [인포맥스](https://news.einfomax.co.kr/news/articleView.html?idxno=4449725)
+- **빌 애크먼**: "엔비디아, 투자 기준 안 맞아…低PER은 경고 신호". [뉴시스](https://www.newsis.com/view/NISX20261215_0003909681)
+- **연준 인사**: 위 거시 항목 참조.
 
 ## 🏭 산업·사업 전망
-- **AI 반도체/메모리**: 메모리 가격 조기 하락 우려 vs HBM 수혜 소부장. 반도체 담보 대출 300조원 돌파 — "수요 꺾이고 칩 폭락 땐 업계 위기". [뉴시스](https://www.newsis.com/view/NISX20261214_0003908112)
-- **AI 데이터센터 냉각**: 삼성·LG 공조시장 진출, 대성하이텍 냉각부품 제조장비 77억 추가 수주. [한경](https://www.hankyung.com/article/2026121478311) · [파이낸셜](https://www.fnnews.com/news/202612141456399619)
-- **로봇/피지컬 AI**: 로봇 ETF 급등, 수은 딥엑스(피지컬 AI 반도체) 200억 직접투자. [파이낸셜](https://www.fnnews.com/news/202612141558553314) · [연합](https://www.yna.co.kr/view/AKR20261214097800002)
-- **방산**: LIG D&A 2,524억 차세대 무전기 軍 공급. [한경](https://www.hankyung.com/article/2026121491911)
-- **바이오**: 셀트리온 충남 예산공장 투자 3천억→5천억 확대. [연합](https://www.yna.co.kr/view/AKR20261214103200063)
+- **AI 반도체/인프라**: 엔비디아 중국 출하 중단·아마존 대금 1년 유예, 데이터센터 업체 자금난. [한경](https://www.hankyung.com/article/202612152106i) · [한경](https://www.hankyung.com/article/2026121517527) · [뉴시스](https://www.newsis.com/view/NISX20261215_0003909401)
+- **반도체 기판·전력기기**: LG이노텍 3조 투자, HD현대일렉트릭 5,919억. [한경](https://www.hankyung.com/article/2026121519811) · [연합](https://www.yna.co.kr/view/AKR20261215160100003)
+- **자율주행**: EU 27개국 테슬라 주행보조 승인. [뉴시스](https://www.newsis.com/view/NISX20261215_0003910430)
+- **보안**: AI 해킹 공포에 삼성SDS 한 달 +37%. [한경](https://www.hankyung.com/article/202612150771i)
 
 ## 📈 주목 상장사 & 발굴 후보
-| 회사(티커) | 시장 | 주목 이유 | 투자 고려 포인트(팩트) | 출처 |
+| 회사(티커) | 시장 | 주목 이유 | 고려 포인트 | 출처 |
 |---|---|---|---|---|
-| 삼성전자(005930) | 韓 | 목표가 하향·리벨리온 투자 검토 | 메모리 가격 하락 우려 vs AI 투자 | [link](https://www.fnnews.com/news/202612140808162860) |
-| 대한항공(003490)·제주항공(089590) | 韓 | 유가 급락 | 장중 +7%/+11% | [link](https://www.hankyung.com/article/202612148895i) |
-| 한국전력(015760) | 韓 | 유가 급락 | +6.79% | [link](https://www.hankyung.com/article/202612148895i) |
-| LIG D&A(079550) | 韓 | 방사청 2,524억 공급계약 | 군용무전기 | [link](https://www.hankyung.com/article/2026121491911) |
-| 오텍(067170) | 韓 | AIDC 1,000억 수주 | 엔비디아 인증 기반 | [link](https://view.asiae.co.kr/article/2026121407454017451) |
-| 유수홀딩스(000700) | 韓 | 106% 프리미엄 공개매수 | 상한가(이미 반영) | [link](https://www.hankyung.com/article/2026121478106) |
+| 엔비디아(NVDA) | 美 | 시총 3조 달러 붕괴, 中 출하 중단 | AI 수요 둔화 신호 vs 오라클 호실적 | [link](https://www.newsis.com/view/NISX20261215_0003909107) |
+| 삼성에스디에스 | 韓 | AI 보안 수혜 | 이미 급등 | [link](https://www.fnnews.com/news/202612150811139303) |
+| 에이치케이(044780) | 韓 | TSMC 협력사 추가 수주 | 소형·반복 등장 | [link](https://view.asiae.co.kr/article/2026121510051211108) |
+| AP시스템 | 韓 | 삼성 협력사 1,300억 인수 | 실적 기여 미확인 | [link](https://www.hankyung.com/article/2026121519181) |
 
 ## 🧠 분석가 패널 (해석·예측 — 투자권유 아님)
-- 🟢 **낙관**: 급락 후 저가매수·원화 소폭 강세, 코스닥 +3.7%로 위험선호 회복 조짐, 유가 하락은 인플레 부담 완화.
-- 🔴 **비관**: 외인 7일 연속 매도, 메모리 가격 하락, 긴축 지속(두 차례 추가 인상 전망), AI 칩 담보 대출 300조 레버리지.
-- ⚪ **객관**: 거시 나침반은 '위험회피'(긴축·물가가속·원화약세). 반등은 하루치 — 방향 확인 전.
-- 🤝 **합의**: 한국장 **중립(변동성 확대)**. 마이크론 실적·유가 추이에 따라 갈림.
-- **국내 종목 흐름**: 보안·로봇·냉각(AIDC)·항공 등 테마 이동, 삼전닉스는 수급 부담.
-- **관전·리스크**: 마이크론/오라클 실적, 미중 G20, 이란 상황, 연준 인사 변수.
+- 🟢 **낙관**: 대규모 투자 발표·내년 낙관 전망(맥쿼리)으로 펀더멘털 건재. 🔴 **비관**: 인상 기조+달러 강세+외인 이탈+자사주 종료 중첩. ⚪ **객관**: 방향보다 변동성 확대 국면.
+- 🤝 **합의**: 오늘 한국장 **중립~약보합**, 5,000선·환율 1,340원대가 분기점.
+- **국내 종목 흐름**: 반도체 대형·금융·유통 약세 / 보안·로봇·지주 순환.
+- **리스크**: 외인 매도 지속, 원/달러 1,350원, AI 기업 자금난.
 
 ## 🌱 성장사업 핵심부품 소형주 발굴 (정보용)
-- 🌱 **조기 출몰**: **에이치케이(044780)·소** [첫등장 D-10·↗] 美 데이터센터 특화 레이저 코핑기 개발 착수(연 120대 시장) [출처](https://view.asiae.co.kr/article/2026121110344942165) / **대성하이텍(제조장비)** AI 데이터센터 냉각부품 제조장비 77억 추가 수주 [출처](https://www.fnnews.com/news/202612141456399619) / **오텍** AIDC 1,000억 수주 [출처](https://view.asiae.co.kr/article/2026121407454017451)
-- 🔥 **누적 부상(참고)**: **아이엘(307180)** 휴머노이드 공급·전장 쌍끌이 — 반복 노출이 길어 진입 시점 주의. [출처](https://view.asiae.co.kr/article/2026121408350943028)
+- 🌱 **조기 출몰**: 에이치케이(소, 첫등장 D-12·누적 11회·↗) · 반도체 팹/데이터센터 레이저 장비 · TSMC 협력사 추가 수주. [출처](https://view.asiae.co.kr/article/2026121510051211108) / 링크솔루션·스페코(방산·조선 MRO) [출처](https://view.asiae.co.kr/article/2026121513442271134)
+- 🔥 **누적 부상(참고, 진입 늦을 수 있음)**: 삼성SDS·노타·버넥트.
 
 ## 🔮 선행 신호 (후발 진입 방지)
-- 🟢 **선행 포착**: 대성하이텍 — 신규 수주 공시, 아직 대형 테마 미확산. / 에이치케이 — 해외 고객 요청 기반 개발 착수.
-- 🔴 **후발 경고**: 유수홀딩스(공개매수 상한가), 보안주 일부 상한가, 항공주 급등(유가 반락 시 되돌림).
-- 🎯 **Top3**: 대성하이텍, 에이치케이, 오텍.
+- 🟢 **선행 포착**: 에이치케이 — 대형 고객 수주+신장비 개발, 시총 소형. [출처](https://view.asiae.co.kr/article/2026121510051211108)
+- 🔴 **후발 경고**: 유수홀딩스(공개매수 상한가) [출처](https://www.hankyung.com/article/2026121502396) / 삼성SDS·노타·버넥트(이미 급등).
+- 🎯 **Top 3**: 에이치케이 > 링크솔루션 > 스페코.
 
 ## 🕵️ 중간보스 최종 검토
-- ✅ 검토: 뉴스 코퍼스에 과거 기사(2025년 9월 등)가 섞여 있어 12/14 확인 가능한 기사만 사용. 수치는 모두 개별 기사 링크 기준.
-- 🎯 최종 의견: 위험회피 국면이므로 구체 촉발재(수주) 보유 소형주 3곳만 관찰.
+- ✅ 핵심 수치 신뢰 가능하나 美 지수값·VIX·10년물은 직전값 유지, 인덱스 누적 미갱신.
+- ⚠️ PPI 보도 엇갈림 병기. 🎯 최종 Top 3: 에이치케이·링크솔루션·스페코.
 
 ## 🔑 키워드 빈도·트렌드
-- **오늘 급부상**: 유가급락, 보안주/AI해킹, 로봇ETF, 메모리가격하락, 외국인순매도
-- **최근 7일·30일 상위**: 이번 회차 인덱스 갱신분 기준 `data/keyword-index.json` 참조
+- 이번 회차 인덱스 증분 미갱신(실행환경 제약). 헤드라인 기준 급부상: 외국인 매도, 자사주 매입 종료, AI 해킹/보안, 환율 급등, 코픽스, 모두의 AI.
 
 ## 🔗 출처 링크 모음
-- [코스피 마감](https://www.yna.co.kr/view/AKR20261214127900008) · [환율](https://www.yna.co.kr/view/AKR20261214132800002) · [국고채](https://www.yna.co.kr/view/AKR20261214144800008) · [美 CPI](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html) · [Fed 발언](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html) · [삼성전자 목표가](https://www.fnnews.com/news/202612140808162860) · [한은 금 매입](https://www.fnnews.com/news/202612141737535815)
+- 본문 각 항목의 링크 참조(모두 news-feed 기사 deep-link).
 
 ---
 > ⚠️ **면책**: 본 브리핑은 공개 정보를 요약한 자료이며 투자 권유가 아닙니다.
