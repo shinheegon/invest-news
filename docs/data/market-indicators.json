@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-17T11:15:00+09:00",
-  "session": "AM",
-  "note": "12/17(목) AM — 美 지수는 12/16(현지) 마감값. 코스피·코스닥·원/달러·국고채3년은 12/16 마감값(12/17 장중은 코스피 +2~3% 출발 보도). VIX·美10년물·금·공포탐욕·DXY·기준금리·CPI는 신규 확인 불가로 직전값 유지. 투자권유 아님.",
-  "stock_fng": { "value": 29, "label": "Fear", "source": "https://byul.ai/tools/market-indices/fear-greed" },
-  "indices": [
-    { "name": "코스피", "value": "5,039.69", "change": "+0.59%(12/16 마감; 12/17 5,192.30 +3.03% 출발)", "source": "https://view.asiae.co.kr/article/2026121615350967543" },
-    { "name": "코스닥", "value": "732.52", "change": "-1.08%(12/16 마감)", "source": "https://view.asiae.co.kr/article/2026121615352570790" },
-    { "name": "다우존스", "value": "47,914.16", "change": "+0.42%(12/16 현지 마감)", "source": "https://www.newsis.com/view/NISX20261217_0003912302" },
-    { "name": "S&P 500", "value": "6,968.10", "change": "+1.08%(12/16 현지 마감)", "source": "https://www.newsis.com/view/NISX20261217_0003912302" },
-    { "name": "나스닥", "value": "23,448.50", "change": "+1.48%(12/16 현지 마감)", "source": "https://www.newsis.com/view/NISX20261217_0003912302" },
-    { "name": "VIX", "value": "20.73", "change": "-5.04%(12/10 직전값)", "source": "https://www.hankyung.com/article/2026121005247" },
-    { "name": "美 10년물", "value": "4.97%", "change": "-0.04%p(12/10 직전값)", "source": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449743" },
-    { "name": "국고채 3년물", "value": "3.475%", "change": "8개월 만의 최저(12/16)", "source": "https://www.yna.co.kr/view/AKR20261216153051008" },
-    { "name": "달러인덱스(DXY)", "value": "106", "change": "106 돌파(12/15 직전값)", "source": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449739" },
-    { "name": "원/달러", "value": "1,350.0", "change": "+5.6(12/16 15:30 기준가; 야간 NDF 1,354.6)", "source": "https://www.yna.co.kr/view/AKR20261216137700002" },
-    { "name": "美 기준금리", "value": "4.00~4.25%", "change": "0(12/10 인상 후)", "source": "https://www.newsis.com/view/NISX20261210_0003902801" },
-    { "name": "한국 기준금리", "value": "3.25%", "change": "0", "source": "https://www.fnnews.com/news/202612101600405532" },
-    { "name": "美 CPI", "value": "3.7%", "change": "11월 전년비(월간은 하락)", "source": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html" },
-    { "name": "韓 CPI", "value": "2.7%", "change": "변동 없음(11월)", "source": "https://www.newspim.com/news/view/20261202000035" },
-    { "name": "금(Gold)", "value": "3,713", "change": "12/10 직전값 유지", "source": "https://industrywired.com/business/gold-price-today-dec-10-gold-slips-after-us-fed-rate-hike-silver-falls-34-12882724" }
-  ]
+ "updatedAt": "2026-12-18T10:50:00+09:00",
+ "session": "AM",
+ "note": "12/18(금) AM — 코스피·코스닥·원/달러는 12/17 마감값. 나스닥은 12/17 현지 +4.1%(종가 수치 미확인). S&P·다우·VIX·美10년물·금·공포탐욕·DXY·기준금리·CPI는 신규 확인 불가로 직전값 유지. 투자권유 아님.",
+ "stock_fng": { "value": 29, "label": "Fear", "source": "https://byul.ai/tools/market-indices/fear-greed" },
+ "indices": [
+  { "name": "코스피", "value": "5,153.66", "change": "+2.26%(12/17 마감)", "source": "https://view.asiae.co.kr/article/2026121715333344276" },
+  { "name": "코스닥", "value": "743.46", "change": "+1.49%(12/17 마감)", "source": "https://view.asiae.co.kr/article/2026121715333344276" },
+  { "name": "나스닥", "value": "미확인", "change": "+4.1%(12/17 현지)", "source": "https://www.newsis.com/view/NISX20261218_0003914160" },
+  { "name": "S&P 500", "value": "6,968.10", "change": "+1.08%(12/16 현지 마감, 직전값)", "source": "https://www.newsis.com/view/NISX20261217_0003912302" },
+  { "name": "다우존스", "value": "47,914.16", "change": "+0.42%(12/16 현지 마감, 직전값)", "source": "https://www.newsis.com/view/NISX20261217_0003912302" },
+  { "name": "VIX", "value": "20.73", "change": "-5.04%(12/10 직전값)", "source": "https://www.hankyung.com/article/2026121005247" },
+  { "name": "美 10년물", "value": "4.97%", "change": "-0.04%p(12/10 직전값)", "source": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449743" },
+  { "name": "국고채 3년물", "value": "3.510%", "change": "상승(12/17)", "source": "https://www.yna.co.kr/view/AKR20261217139500002" },
+  { "name": "달러인덱스(DXY)", "value": "106", "change": "106 돌파(12/15 직전값)", "source": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449739" },
+  { "name": "원/달러", "value": "1,344.8", "change": "-5.2(12/17 15:30 기준가)", "source": "https://www.yna.co.kr/view/AKR20261217139500002" },
+  { "name": "美 기준금리", "value": "4.00~4.25%", "change": "0(12/10 인상 후)", "source": "https://www.newsis.com/view/NISX20261210_0003902801" },
+  { "name": "한국 기준금리", "value": "3.25%", "change": "0", "source": "https://www.fnnews.com/news/202612101600405532" },
+  { "name": "美 CPI", "value": "3.7%", "change": "11월 전년비", "source": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html" },
+  { "name": "韓 CPI", "value": "2.7%", "change": "변동 없음(11월)", "source": "https://www.newspim.com/news/view/20261202000035" },
+  { "name": "금(Gold)", "value": "3,713", "change": "12/10 직전값 유지", "source": "https://industrywired.com/business/gold-price-today-dec-10-gold-slips-after-us-fed-rate-hike-silver-falls-34-12882724" }
+ ]
 }
