@@ -29,6 +29,7 @@ AGENT_OUTPUTS = {
     "data/macro-analog.md",
     "data/macro-patterns.json",
     "data/value-scorecard.json",
+    "data/today-brief.json",
 }
 RUNTIME_PATHS = {
     "data/news-feed.json",

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>📰 나만의 투자 브리핑</title>
-  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./style.css?v=20261219" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
 </head>
 <body>
@@ -15,30 +15,78 @@
     </div>
   </header>
 
-  <nav class="tabs wrap">
-    <button class="tab active" data-tab="latest">🗞️ 최신 브리핑</button>
-    <button class="tab" data-tab="market">📉 투자지표</button>
-    <button class="tab" data-tab="analysis">🧠 분석·전망</button>
-    <button class="tab" data-tab="history">🔁 역사의 반복</button>
-    <button class="tab" data-tab="discovery">🌱 성장기업 발굴</button>
-    <button class="tab" data-tab="niche">📡 틈새 레이더</button>
-    <button class="tab" data-tab="aigroup">🤖 AI 그룹</button>
-    <button class="tab" data-tab="favorites">⭐ 내 관심</button>
-    <button class="tab" data-tab="leading">🔮 선행 신호</button>
-    <button class="tab" data-tab="verify">🎯 검증</button>
-    <button class="tab" data-tab="mock">📊 모의 포트폴리오</button>
-    <button class="tab" data-tab="portfolio">💼 매매일지</button>
-    <button class="tab" data-tab="review">🕵️ 중간보스 검토</button>
-    <button class="tab" data-tab="synth">🧭 3일 중간 종합</button>
-    <button class="tab" data-tab="keywords">🔑 키워드 빈도·증감</button>
-    <button class="tab" data-tab="companies">🏢 회사 빈도·증감</button>
-    <button class="tab" data-tab="archive">🗂️ 아카이브</button>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <nav class="tabs wrap" aria-label="주 메뉴">
+    <a class="tab" data-route="today" href="#today">오늘 브리핑</a>
+    <a class="tab" data-route="market" href="#market">시장지표</a>
+    <a class="tab" data-route="basics" href="#basics">투자 기초</a>
+    <a class="tab" data-route="records" href="#records">내 기록</a>
+    <a class="tab tab-more" data-route="more" href="#more">더 보기</a>
   </nav>
+  <nav id="recordsNav" class="subnav wrap" aria-label="내 기록" hidden>
+    <a data-sub="fav" href="#records/fav">관심 종목</a>
+    <a data-sub="mock" href="#records/mock">모의 포트폴리오</a>
+    <a data-sub="journal" href="#records/journal">매매일지</a>
+    <a data-sub="signals" href="#records/signals">신호 검증</a>
+  </nav>
+  <div id="moreBack" class="subnav wrap" hidden><a href="#more">← 더 보기 목록</a></div>
 
-  <main class="wrap">
+  <main class="wrap" id="main">
     <!-- 최신 브리핑 -->
-    <section id="tab-latest" class="panel active">
-      <article id="latestBody" class="md">불러오는 중…</article>
+    <section id="tab-today" class="panel active">
+      <div id="todayBody">불러오는 중…</div>
+      <details id="latestDetails" class="orig">
+        <summary>브리핑 원문 전체 보기</summary>
+        <article id="latestBody" class="md">불러오는 중…</article>
+      </details>
+    </section>
+
+    <!-- 투자 기초 -->
+    <section id="tab-basics" class="panel">
+      <h2>투자 기초 <span class="muted">처음부터 순서대로 읽으면 됩니다</span></h2>
+      <p class="muted">모든 개념은 <b>한 줄 뜻 → 그림 한 장 → 오늘 적용 → 흔한 오해</b> 순서입니다. 가상 숫자를 쓴 그림에는 ‘학습 예시’라고 적혀 있습니다. 투자 권유가 아닙니다.</p>
+      <label class="search"><span>용어 찾기</span>
+        <input id="termSearch" type="search" placeholder="예: 금리, PER, RSI" autocomplete="off" /></label>
+      <div id="termResults" class="results" aria-live="polite"></div>
+      <nav class="chapter-nav" aria-label="투자 기초 목차">
+        <a href="#basics/money">① 경제와 돈의 흐름</a><a href="#basics/company">② 주식과 기업</a>
+        <a href="#basics/chart">③ 차트 보조지표</a><a href="#basics/history">④ 역사로 배우기</a>
+      </nav>
+      <div id="basicsBody">불러오는 중…</div>
+    </section>
+
+    <!-- 내 기록: 신호 검증 -->
+    <section id="tab-signals" class="panel">
+      <h2>신호 검증 <span class="muted">유효한 결과만 집계</span></h2>
+      <div id="signalsBody">불러오는 중…</div>
+    </section>
+
+    <!-- 더 보기 -->
+    <section id="tab-more" class="panel">
+      <h2>더 보기</h2>
+      <p class="muted">첫 화면에서 뺀 기능을 모아 두었습니다. 기존 기록과 데이터는 그대로 있습니다.</p>
+      <div class="more-grid">
+        <a href="#more/candidates"><b>조사 후보</b><span>발굴·선행·틈새 레이더·3축 평가를 하나로 합친 목록</span></a>
+        <a href="#more/analysis"><b>분석·전망</b><span>3인 분석가 패널</span></a>
+        <a href="#more/history"><b>역사의 반복</b><span>거시 패턴 매칭·위기 플레이북</span></a>
+        <a href="#more/discovery"><b>성장기업 발굴 리포트</b><span>3축 가치평가·조기 신호</span></a>
+        <a href="#more/leading"><b>선행 신호</b><span>반복 포착 누적</span></a>
+        <a href="#more/niche"><b>틈새 레이더</b><span>소형주 반복 언급(뉴스 언급량)</span></a>
+        <a href="#more/aigroup"><b>AI 그룹</b><span>AI 밸류체인 관찰 그룹</span></a>
+        <a href="#more/verify"><b>검증 상세(예전 화면)</b><span>교차검증·테마 스코어보드·빗나감 분석</span></a>
+        <a href="#more/review"><b>중간보스 검토</b><span>최종 검토 의견</span></a>
+        <a href="#more/synth"><b>3일 종합</b><span>3일 중간 종합</span></a>
+        <a href="#more/keywords"><b>키워드 빈도</b><span>키워드 언급 증감</span></a>
+        <a href="#more/companies"><b>회사 빈도</b><span>회사 언급 증감</span></a>
+        <a href="#more/archive"><b>브리핑 아카이브</b><span>지난 브리핑 전체</span></a>
+      </div>
+    </section>
+
+    <!-- 조사 후보(통합) -->
+    <section id="tab-candidates" class="panel">
+      <h2>조사 후보 <span class="muted">매수 추천이 아니라 직접 조사해 볼 목록</span></h2>
+      <p class="muted">발굴·선행 신호·틈새 레이더·3축 평가에 겹쳐 나오던 종목을 하나로 합쳤습니다. 순서는 <b>확인된 근거</b>(구체적 촉발재, 검증에서 성적이 좋았던 테마, 두 곳 이상에서 따로 포착)의 개수입니다. <b>뉴스 언급 횟수는 참고로만 보여주며 순서·수급·매수 근거에 넣지 않습니다.</b> 실제 수급은 거래소 집계 순매수 수량입니다.</p>
+      <div id="candBody">불러오는 중…</div>
     </section>
 
     <!-- 투자지표 -->
@@ -74,6 +122,7 @@
 
       <h3 style="margin-top:24px">📊 주요 증시·매크로 지표 <span class="muted" id="idxTime"></span></h3>
       <p class="muted">브리핑마다 갱신. <b>전회 대비 변동</b>과 추세를 함께 봅니다. (추세선은 며칠 쌓이면 길어집니다.)</p>
+      <p id="staleNote" class="notice"></p>
       <div class="table-scroll"><table id="indexTable" class="freq"></table></div>
       <h4 style="margin-top:16px">📈 증시 지표 추세 <span class="muted">(시작=100 정규화 비교)</span></h4>
       <div class="chart-box"><canvas id="idxChart"></canvas></div>
@@ -174,6 +223,7 @@
     <!-- 자체 검증(백테스트) -->
     <section id="tab-verify" class="panel">
       <h2>🎯 자체 검증 — 발굴/선행 엔진 성적표</h2>
+      <p class="notice"><span class="badge stale">수정 전 기준</span> 이 화면의 적중률·테마 성적은 예전 채점 방식 그대로입니다. 결함을 걸러낸 유효 결과는 <a href="#records/signals">내 기록 → 신호 검증</a>에서 보세요.</p>
       <p class="muted">우리가 🌱발굴·🔮선행 포착한 종목이 <b>3일 뒤 실제 주가·뉴스에 어떻게 반영됐는지</b> 누적 검증합니다. 적중률이 쌓일수록 어떤 신호가 진짜 통하는지 증명됩니다.</p>
       <div id="vfStats" class="gauge-row" style="grid-template-columns:repeat(4,1fr)"></div>
 
@@ -246,6 +296,18 @@
     </section>
   </main>
 
+  <div id="returnBar" class="return-bar" hidden><button id="returnBtn" type="button">↩ 읽던 곳으로 돌아가기</button></div>
+
+  <dialog id="termDialog" class="term-dialog" aria-labelledby="termName">
+    <div class="term-head"><span class="muted">20초 설명</span><button id="termClose" type="button" aria-label="닫기">닫기 ✕</button></div>
+    <h3 id="termName"></h3>
+    <p id="termOne" class="c-one"></p>
+    <p id="termBrief"></p>
+    <p id="termToday" class="term-today"></p>
+    <p id="termMyth" class="muted"></p>
+    <button id="termFigure" type="button" class="primary">그림으로 보기 →</button>
+  </dialog>
+
   <footer class="wrap muted">
     <p>⚠️ 본 사이트는 공개 정보를 요약한 자료이며 투자 권유가 아닙니다. 모든 판단과 책임은 투자자 본인에게 있습니다.</p>
   </footer>
@@ -259,6 +321,8 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"
     integrity="sha384-jb8JQMbMoBUzgWatfe6COACi2ljcDdZQ2OxczGA3bGNeWe+6DChMTBJemed7ZnvJ"
     crossorigin="anonymous"></script>
-  <script src="./app.js"></script>
+  <script src="./basics-data.js?v=20261219"></script>
+  <script src="./learn.js?v=20261219"></script>
+  <script src="./app.js?v=20261219"></script>
 </body>
 </html>

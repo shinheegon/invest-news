@@ -179,6 +179,8 @@ python3 "$PROJECT_DIR/scripts/score-predictions.py" >> "$LOG" 2>&1 || \
   echo "[$(ts)] WARN score-predictions failed" >> "$LOG"
 python3 "$PROJECT_DIR/scripts/verify-stats.py" >> "$LOG" 2>&1 || \
   echo "[$(ts)] WARN verify-stats failed" >> "$LOG"
+python3 "$PROJECT_DIR/scripts/audit-verification.py" >> "$LOG" 2>&1 || echo "[$(ts)] WARN audit-verification failed" >> "$LOG"
+python3 "$PROJECT_DIR/scripts/collect-flows.py" >> "$LOG" 2>&1 || echo "[$(ts)] WARN collect-flows failed" >> "$LOG"
 
 # --- 발굴/선행 종목 주가 곡선 생성(최초 등장~현재) ---
 python3 "$PROJECT_DIR/scripts/price-history.py" >> "$LOG" 2>&1 || \

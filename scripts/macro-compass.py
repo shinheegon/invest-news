@@ -69,6 +69,16 @@ def main():
         print("[compass] market-history 없음 — skip"); return
     series = json.load(open(MH, encoding="utf-8")).get("series", {})
     S = {k: merged_series(series, ks) for k, ks in ALIASES.items()}
+    # 미갱신(직전값) 지표는 새 신호에 쓰지 않는다 — indicator-status.json 기준.
+    stale_names = set()
+    try:
+        status = json.load(open(os.path.join(DATA, "indicator-status.json"), encoding="utf-8"))
+        stale_names = {i["name"] for i in status.get("indicators", []) if i.get("stale")}
+    except Exception:
+        pass
+    stale_axes = sorted(k for k, names in ALIASES.items() if stale_names & set(names))
+    for k in stale_axes:
+        S[k] = S[k][-1:]      # 수준 표시는 남기되 추세(=신호)는 계산 불가로 만든다
 
     def latest(k):
         return S[k][-1][1] if S[k] else None
@@ -136,6 +146,7 @@ def main():
         "updatedAt": datetime.now(KST).isoformat(timespec="seconds"),
         "note": "금리·인플레이션·달러환율 3대 축의 수준·추세와 통합 신호. 위기 플레이북(완화=금리인하 트리거)과 연결. 투자권유 아님.",
         "rates": rates, "inflation": inflation, "fx": fx, "gold": gold,
+        "staleAxes": stale_axes,
         "signal": {"regime": regime, "tilt": tilt, "guidance": guide},
     }
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
