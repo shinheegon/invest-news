@@ -9,6 +9,8 @@ mkdir -p logs
 
 # --- 한국시간 기준 날짜/회차 판정 ---
 DATE=$(TZ=Asia/Seoul date +%Y-%m-%d)
+# 워크플로가 날짜를 정해 넘겼으면 그 값을 쓴다(예약 실행이 자정을 넘겨 지연된 경우 대비).
+if [[ "${BRIEFING_DATE:-}" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then DATE="$BRIEFING_DATE"; fi
 HOUR=$(TZ=Asia/Seoul date +%H)
 if [ "${1:-}" = "AM" ] || [ "${1:-}" = "PM" ]; then
   SESSION="$1"
@@ -47,7 +49,18 @@ if ! python3 "$GUARD_COPY" snapshot \
 fi
 
 # --- 브리핑 생성 (Claude Code 헤드리스, CLAUDE_CODE_OAUTH_TOKEN 사용) ---
-claude -p "$(cat "$PROJECT_DIR/prompt/briefing-prompt.md")" \
+# 에이전트는 셸을 쓸 수 없어 환경변수를 읽지 못한다. 값을 지시문에 직접 적어 준다.
+RUN_CONTEXT="
+
+---
+## 이번 실행의 확정 값 (환경변수를 조회하지 말고 이 값을 그대로 쓴다)
+- BRIEFING_DATE = $DATE
+- BRIEFING_SESSION = $SESSION
+- COUNT_MODE = $COUNT_MODE
+- 브리핑 파일 경로는 반드시 briefings/$DATE-$SESSION.md 이다. 다른 날짜·회차 파일을 만들거나 고치지 않는다.
+- 임시 파일(.new, .tmp, .bak 등)을 만들지 않는다. 허용된 출력 파일만 직접 쓴다.
+- 이 실행은 자동 실행이다. CLAUDE.md의 memory.md 기록(write-back)은 건너뛴다. 질문하거나 승인을 기다리지 말고 끝까지 작성한다."
+claude -p "$(cat "$PROJECT_DIR/prompt/briefing-prompt.md")$RUN_CONTEXT" \
   --permission-mode acceptEdits \
   --allowedTools "WebSearch,WebFetch,Read,Write,Edit" \
   2>&1 | tee -a "$LOG"
