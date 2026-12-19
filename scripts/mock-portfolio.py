@@ -29,16 +29,18 @@ def cur_price(code):
 
 
 def kospi_close_on(date):
-    """코스피 지수 종가(해당일 이하 최근). 벤치마크용."""
+    """코스피 종가 (시작일 이하 최근, 최신). 벤치마크용 — naver_prices(JSON API) 사용."""
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import naver_prices as nv
+    from datetime import date as _d, timedelta as _td
     try:
-        out = {}
-        for p in range(1, 6):
-            h = get(f"https://finance.naver.com/sise/sise_index_day.naver?code=KOSPI&page={p}")
-            for d, c in re.findall(r'<td class="date">([\d.]+)</td>\s*<td class="number_1">([\d,]+\.\d+)</td>', h):
-                out[d.replace(".", "-")] = float(c.replace(",", ""))
+        start = (_d.fromisoformat(date) - _td(days=15)).isoformat()
+        out = nv.daily_series("index", "KOSPI", start, datetime.now(KST).strftime("%Y-%m-%d"))
         cand = [d for d in out if d <= date]
-        latest = [d for d in out]
-        return (out[max(cand)] if cand else None, out[max(latest)] if latest else None)
+        if not cand or not out:
+            return (None, None)
+        return (out[max(cand)]["close"], out[max(out)]["close"])
     except Exception:
         return (None, None)
 

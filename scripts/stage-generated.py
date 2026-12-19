@@ -37,6 +37,11 @@ GENERATED_DATA = (
     "verification.json",
     "verification.md",
     "watch-priority.json",
+    "today-brief.json",
+    "market-flows.json",
+    "indicator-status.json",
+    "verification-audit.json",
+    "macro-compass.json",
 )
 
 

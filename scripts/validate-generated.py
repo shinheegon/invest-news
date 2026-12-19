@@ -167,6 +167,40 @@ def validate_niche_radar(project: Path, errors: list[str]) -> None:
         errors.append(f"틈새 코퍼스 읽기 실패: {error}")
 
 
+TODAY_KEYS = ("regime", "flows", "earnings", "next")
+
+
+def validate_today_brief(project: Path, date: str, session: str, errors: list[str]) -> None:
+    """한 장 브리핑은 있으면 구조를 검사한다. 없거나 지난 회차 것이면 사이트가 원문으로 대체한다."""
+    path = project / "data" / "today-brief.json"
+    if not path.exists():
+        print("[validate] today-brief.json 없음 — 사이트는 브리핑 원문을 표시")
+        return
+    try:
+        brief = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        errors.append(f"한 장 브리핑 읽기 실패: {error}")
+        return
+    if (brief.get("date"), brief.get("session")) != (date, session):
+        print("[validate] today-brief.json 이 이번 회차 것이 아님 — 사이트는 브리핑 원문을 표시")
+        return
+    sections = brief.get("sections") or []
+    if tuple(s.get("key") for s in sections) != TODAY_KEYS:
+        errors.append("한 장 브리핑 순서 오류: 경제 국면→실제 수급→실적과 기대→다음 조건이어야 함")
+        return
+    for section in sections:
+        label = section.get("title") or section.get("key")
+        if not section.get("facts"):
+            errors.append(f"한 장 브리핑 '{label}': 사실이 비어 있음")
+        if not (section.get("interpretation") or "").strip():
+            errors.append(f"한 장 브리핑 '{label}': 해석이 비어 있음")
+        if not section.get("wrongIf"):
+            errors.append(f"한 장 브리핑 '{label}': 해석이 틀릴 조건이 비어 있음")
+        for fact in section.get("facts") or []:
+            if not fact.get("observedAt") or not str(fact.get("source", "")).startswith("http"):
+                errors.append(f"한 장 브리핑 '{label}': 관측일·출처 없는 사실 → {str(fact.get('text'))[:30]}")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--project", default=".")
@@ -181,6 +215,7 @@ def main() -> int:
     validate_article_archive(project, errors)
     validate_dashboard_security(project, errors)
     validate_niche_radar(project, errors)
+    validate_today_brief(project, args.date, args.session, errors)
 
     if errors:
         print(f"[validate] 배포 차단 · 오류 {len(errors)}건")

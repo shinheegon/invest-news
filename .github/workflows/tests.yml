@@ -25,6 +25,8 @@ jobs:
       - name: JavaScript·셸 문법 검사
         run: |
           node --check docs/app.js
+          node --check docs/learn.js
+          node --check docs/basics-data.js
           bash -n scripts/ci-run.sh scripts/run-briefing.sh scripts/build-site.sh
 
       - name: 현재 데이터·대시보드 검증

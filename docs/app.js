@@ -15,12 +15,13 @@ async function getText(path) {
 function setHTML(el, value) {
   if (!el) return;
   el.innerHTML = DOMPurify.sanitize(String(value ?? ''), {
-    USE_PROFILES: { html: true },
+    USE_PROFILES: { html: true, svg: true },
     ADD_ATTR: ['target'],
   });
 }
 function renderMD(el, text, fallback) {
   setHTML(el, text ? marked.parse(text) : `<p class="muted">${fallback}</p>`);
+  if (text && typeof linkifyTerms === 'function') linkifyTerms(el);   // 용어 → 20초 설명 버튼
 }
 function sortedDates(daily) { return Object.keys(daily || {}).sort(); }
 function sumLast(daily, days) {
@@ -128,21 +129,24 @@ function favFlow(name) {
   const w = (WATCH.all || []).find(x => x.name === name);
   if (w) {
     const cls = w.score >= 5 ? 'hot' : w.score >= 3 ? 'up' : w.score <= -3 ? 'down' : '';
-    const label = w.score >= 5 ? '🔥강력' : w.score >= 3 ? '유망' : w.score <= -3 ? '⚠️회피' : '중립';
-    chips.push(`<span class="flow-chip ${cls}" title="${w.why}">⭐유망도 ${label} (${w.score >= 0 ? '+' : ''}${w.score})</span>`);
+    const label = w.score >= 5 ? '근거 많음' : w.score >= 3 ? '근거 있음' : w.score <= -3 ? '⚠️주의' : '보통';
+    chips.push(`<span class="flow-chip ${cls}" title="${w.why}">조사 근거 ${label} (${w.score >= 0 ? '+' : ''}${w.score})</span>`);
   }
-  // 3) 검증 판정 — 검증 완료됐으면
-  const vc = (VERIF.cases || []).find(x => x.name === name);
-  if (vc) {
-    const d3 = (vc.checks || []).find(x => x.horizon === 'D+3');
-    if (vc.finalVerdict || d3) {
-      const exc = d3 && d3.excessPct != null ? d3.excessPct : (d3 ? d3.changePct : null);
-      const vtxt = vc.finalVerdict || (d3 ? d3.verdict : '');
-      const cls = vtxt === '적중' ? 'up' : vtxt === '빗나감' ? 'down' : '';
-      chips.push(`<span class="flow-chip ${cls}">🎯검증 ${vtxt}${exc != null ? ` (지수대비 ${exc >= 0 ? '+' : ''}${exc}%)` : ''}</span>`);
-    } else if (vc.status === 'pending') {
-      chips.push(`<span class="flow-chip muted">🎯검증 대기(D+3 도래 전)</span>`);
+  // 3) 검증 판정 — 새 규칙으로 다시 채점한 유효 결과만. 예전 채점이 무효면 따로 표시.
+  const key = n => String(n || '').replace(/\s*\(.*?\)\s*/g, '').trim();
+  const ac = ((typeof LEARN !== 'undefined' && LEARN.audit && LEARN.audit.cases) || []).filter(x => key(x.name) === key(name)).pop();
+  if (ac) {
+    const d3 = ac.v2 && ac.v2.checks && ac.v2.checks['D+3'];
+    if (d3) {
+      const cls = d3.verdict === '적중' ? 'up' : d3.verdict === '빗나감' ? 'down' : '';
+      chips.push(`<span class="flow-chip ${cls}">검증 D+3 ${d3.verdict} (지수대비 ${d3.excessPct >= 0 ? '+' : ''}${d3.excessPct}%p)</span>`);
+    } else if (ac.v2 && ac.v2.pending && ac.v2.pending.length) {
+      chips.push(`<span class="flow-chip muted">검증 대기(D+3 도래 전)</span>`);
+    } else {
+      chips.push(`<span class="flow-chip muted">채점 불가</span>`);
     }
+    if (Object.keys(ac.legacy.checks).length && !ac.legacy.valid)
+      chips.push(`<span class="flow-chip muted" title="예전 채점 방식의 결함으로 집계에서 제외">예전 판정 무효</span>`);
   }
   return chips.length ? `<div class="flow-row">${chips.join(' ')}</div>` : '';
 }
@@ -151,7 +155,7 @@ function renderFavTab() {
   if (!wrap) return;
   const names = [...FAVS];
   if (!names.length) {
-    setHTML(wrap, '<p class="muted">아직 관심 종목이 없습니다. 🎯 검증 탭의 <b>⭐유망 대기 선별</b>, 또는 🌱 발굴·🏢 회사 표에서 종목 옆 ☆를 눌러 추가하세요. 추가하면 여기서 주가 흐름·검증까지 계속 추적됩니다.</p>');
+    setHTML(wrap, '<p class="muted">아직 관심 종목이 없습니다. <a href="#more/candidates">더 보기 → 조사 후보</a>에서 종목 옆 ☆를 눌러 추가하세요. 추가하면 여기서 주가 흐름과 검증 결과를 계속 추적합니다.</p>');
     return;
   }
   // 유망도 높은 순으로 정렬(강력 → 유망 → 나머지)
@@ -463,7 +467,7 @@ async function loadMarketIndicators() {
   const rows = data.indices || [];
   const idxTime = document.getElementById('idxTime');
   if (idxTime && when) idxTime.textContent = `· 기준 ${when}`;
-  if (table) {
+  if (table && !renderIndicatorStatus()) {
     setHTML(table, rows.length
       ? '<thead><tr><th>지표</th><th>값</th><th>변동</th><th>출처</th></tr></thead><tbody>' +
         rows.map(x => `<tr><td>${x.name || ''}</td><td>${x.value || '—'}</td>` +
@@ -502,8 +506,11 @@ async function loadMacroCompass() {
   const rg = c.signal?.regime || '중립';
   const cls = rg === '위험선호' ? 'up' : rg === '위험회피' ? 'down' : 'flat';
   const icon = rg === '위험선호' ? '🟢' : rg === '위험회피' ? '🔴' : '🟡';
+  const staleAx = { ust10y: '美 10년물', kr3y: '국고채 3년', kr_base: '한국 기준금리', us_base: '美 기준금리', usdkrw: '원/달러', dxy: '달러인덱스', us_cpi: '美 CPI', kr_cpi: '韓 CPI', gold: '금' };
+  const staleTxt = (c.staleAxes || []).map(k => staleAx[k] || k).join(' · ');
   if (sg) setHTML(sg, `<div class="macro-head ${cls}">${icon} 통합 신호: <b>${rg}</b> <span class="muted" style="font-weight:400">(tilt ${c.signal?.tilt >= 0 ? '+' : ''}${c.signal?.tilt ?? 0})</span></div>` +
-    `<div class="macro-guide">🎯 ${c.signal?.guidance || ''}</div>`);
+    `<div class="macro-guide">🎯 ${c.signal?.guidance || ''}</div>` +
+    (staleTxt ? `<div class="macro-guide"><span class="badge stale">미갱신</span> ${staleTxt} — 새 값이 없어 이번 신호 계산에서 뺐습니다.</div>` : ''));
   const arrow = t => t === '상승' ? '▲' : t === '하락' ? '▼' : t === '둔화' ? '▼' : t === '가속' ? '▲' : '—';
   const card = (title, main, sub) => `<div class="gauge-card"><div class="gauge-title">${title}</div>` +
     `<div class="gauge-num" style="font-size:1.1rem">${main}</div><div class="gauge-label muted">${sub}</div></div>`;
@@ -936,22 +943,16 @@ function drawPriceChart(which) {
   }
 }
 
-// ---------- 탭 ----------
-function setupTabs() {
-  document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
-    document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
-    document.querySelectorAll('.panel').forEach(x => x.classList.remove('active'));
-    t.classList.add('active');
-    document.getElementById('tab-' + t.dataset.tab).classList.add('active');
-  });
-}
-
 // ---------- 부트스트랩 ----------
 (async function init() {
-  setupTabs();
+  initLearn();                 // 주소(해시) 이동 · 용어 설명창
+  await loadLearnData();       // 지표 상태 · 실제 수급 · 한 장 브리핑 · 검증 감사
+  renderBasics();
+  applyRoute();                // 투자 기초 카드 주소(#basics/…)로 바로 들어온 경우
 
   renderMD(document.getElementById('latestBody'),
     await getText(`${DATA}/latest.md`), '아직 브리핑이 생성되지 않았습니다.');
+  renderToday();
   renderMD(document.getElementById('analysisBody'),
     await getText(`${DATA}/analysis.md`), '분석·전망(3인 패널)은 다음 브리핑부터 생성됩니다.');
   await loadHistoryTab();
@@ -998,8 +999,11 @@ function setupTabs() {
   await loadVerification();
   await loadNicheRadar();
   await loadAiGroup();
+  renderSignals();
+  await renderCandidates();
 
   // 투자지표: 최초 로드 + 코인 실시간 90초 자동 새로고침
   await loadMarketTab();
   setInterval(() => { loadCryptoFearGreed(); loadCoinPrices(); }, 90000);
+  if (parseRoute().group === 'basics' && parseRoute().sub && window.scrollY < 50) applyRoute();
 })();

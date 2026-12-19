@@ -35,6 +35,7 @@ python3 "$PROJECT_DIR/scripts/niche-radar.py" 2>&1 | tee -a "$LOG" || true
 python3 "$PROJECT_DIR/scripts/macro-context.py" 2>&1 | tee -a "$LOG" || true
 python3 "$PROJECT_DIR/scripts/macro-history.py" 2>&1 | tee -a "$LOG" || true
 python3 "$PROJECT_DIR/scripts/macro-compass.py" 2>&1 | tee -a "$LOG" || true
+python3 "$PROJECT_DIR/scripts/collect-flows.py" 2>&1 | tee -a "$LOG" || true   # 실제 수급(순매수 집계)
 
 # --- 생성 에이전트가 코드·설정을 건드리지 못하도록 실행 전 기준점 저장 ---
 cp "$PROJECT_DIR/scripts/agent-guard.py" "$GUARD_COPY"
@@ -71,6 +72,7 @@ BRIEFING_DATE="$DATE" python3 "$PROJECT_DIR/scripts/track-indicators.py" 2>&1 | 
 python3 "$PROJECT_DIR/scripts/macro-compass.py" 2>&1 | tee -a "$LOG" || true
 python3 "$PROJECT_DIR/scripts/score-predictions.py" 2>&1 | tee -a "$LOG" || true
 python3 "$PROJECT_DIR/scripts/verify-stats.py" 2>&1 | tee -a "$LOG" || true
+BRIEFING_DATE="$DATE" python3 "$PROJECT_DIR/scripts/audit-verification.py" 2>&1 | tee -a "$LOG" || true
 python3 "$PROJECT_DIR/scripts/price-history.py" 2>&1 | tee -a "$LOG" || true
 python3 "$PROJECT_DIR/scripts/theme-scoreboard.py" 2>&1 | tee -a "$LOG" || true
 python3 "$PROJECT_DIR/scripts/watch-priority.py" 2>&1 | tee -a "$LOG" || true
