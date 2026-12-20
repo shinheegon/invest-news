@@ -1,72 +1,44 @@
 {
- "date": "2026-12-18",
- "session": "AM",
- "generatedAt": "2026-12-18T10:40:00+09:00",
- "headline": "금리는 올리는 국면인데 반도체 실적 기대가 지수를 받치고 있다. 외국인은 계속 팔고 기관이 받는 중이다.",
+ "date": "2026-12-20", "session": "AM", "generatedAt": "2026-12-20T10:30:00+09:00",
+ "headline": "세계 중앙은행이 금리를 올리는 가운데, 외국인은 11거래일째 팔고 기관이 받치는 장이다.",
  "sections": [
-  {
-   "key": "regime",
-   "title": "경제 국면",
+  { "key": "regime", "title": "경제 국면",
    "facts": [
-    {"text": "유럽중앙은행(ECB)이 올해 세 번째로 금리를 올려 예금금리가 2.75%가 됐다. 영국은 4.0%로 동결했다.", "observedAt": "2026-12-17", "source": "https://www.newsis.com/view/NISX20261217_0003914100", "sourceName": "뉴시스"},
-    {"text": "미국 기준금리는 12/10 인상 뒤 4.00~4.25%다. 뉴욕·클리블랜드 연은 총재가 내년 추가 인상 가능성을 말했다.", "observedAt": "2026-12-17", "source": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html", "sourceName": "CNBC"},
-    {"text": "미국 11월 PPI는 전월보다 0.1% 내렸지만, 식품·에너지를 뺀 근원 PPI는 0.4% 올랐다.", "observedAt": "2026-12-15", "period": "11월", "source": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html", "sourceName": "CNBC"},
-    {"text": "미국 11월 CPI는 전년 대비 3.7%, 한국 11월 CPI는 2.7%다.", "observedAt": "2026-12-10", "period": "11월", "source": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html", "sourceName": "CNBC"},
-    {"text": "원/달러 환율은 1,344.8원으로 전날보다 5.2원 내렸다.", "observedAt": "2026-12-17", "source": "https://www.yna.co.kr/view/AKR20261217139500002", "sourceName": "연합뉴스"}
+    {"text": "일본은행이 기준금리를 1.5%로 올렸다. 연합뉴스는 37년 만에 연 3회 인상이라고 전했다.", "observedAt": "2026-12-18", "source": "https://www.yna.co.kr/view/AKR20261218084753073", "sourceName": "연합뉴스"},
+    {"text": "ECB가 연준에 이어 금리를 올렸다. 유로존·일본도 재긴축 흐름이다.", "observedAt": "2026-12-18", "source": "https://www.yna.co.kr/view/AKR20261218120400009", "sourceName": "연합뉴스"},
+    {"text": "뉴욕연은 윌리엄스 총재는 AI발 인플레이션이 더 높은 금리를 요구할 수 있다고 말했다.", "observedAt": "2026-12-18", "source": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html", "sourceName": "CNBC"},
+    {"text": "美 11월 CPI는 전년 대비 3.7%다(이번 회차 신규 발표 없음).", "observedAt": "2026-12-10", "period": "11월", "source": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html", "sourceName": "CNBC"},
+    {"text": "원/달러 환율은 1,338.1원으로 6.7원 내렸다.", "observedAt": "2026-12-18", "source": "https://www.yna.co.kr/view/AKR20261218132100002", "sourceName": "연합뉴스"}
    ],
-   "interpretation": "물가가 목표보다 높아 주요 중앙은행이 금리를 올리는 긴축 국면이다. 금리가 오르면 먼 미래 이익에 기대는 성장주의 값이 깎이기 쉬워서, 지금은 실적이 실제로 숫자로 확인되는 기업 쪽이 덜 불리하다.",
-   "wrongIf": [
-    "다음 CPI가 뚜렷하게 내려가고 연준 인사들의 발언이 '추가 인상'에서 '동결'로 바뀐다.",
-    "근원 PPI 상승이 한 달짜리로 끝나고 다음 달에 다시 내려간다."
-   ],
-   "terms": ["기준금리", "CPI", "PPI", "환율"]
-  },
-  {
-   "key": "flows",
-   "title": "실제 수급",
+   "interpretation": "물가를 누르려는 금리 인상이 여러 나라로 번졌다. 금리가 오르면 아직 이익이 나지 않은 성장주의 값이 깎이기 쉽고, 달러가 강해지면 외국인이 신흥국 주식을 줄일 수 있다. VIX·美 10년물·금은 이번 회차 새 값을 못 확인해 판단에서 뺐다(미갱신).",
+   "wrongIf": ["12/23 美 PCE가 시장 예상보다 뚜렷하게 낮게 나와 추가 인상 우려가 줄어든다.", "연준 인사들의 발언이 '추가 인상'에서 '동결'로 바뀐다."],
+   "terms": ["기준금리", "CPI", "환율", "시장금리"] },
+  { "key": "flows", "title": "실제 수급",
    "facts": [
-    {"text": "12/17 코스피는 5,153.66(+2.26%), 코스닥은 743.46(+1.49%)으로 이틀 연속 올랐다.", "observedAt": "2026-12-17", "source": "https://view.asiae.co.kr/article/2026121715333344276", "sourceName": "아시아경제"},
-    {"text": "외국인은 11월 한 달 동안 국내 주식을 20조원 가까이 순매도했다. 3개월 연속이다.", "observedAt": "2026-12-17", "period": "11월", "source": "https://www.yna.co.kr/view/AKR20261217176200002", "sourceName": "연합뉴스"},
-    {"text": "SK하이닉스가 20조원 규모 2차 자사주 매입을 마쳤다.", "observedAt": "2026-12-17", "source": "https://www.yna.co.kr/view/AKR20261217158400003", "sourceName": "연합뉴스"}
+    {"text": "코스피에서 외국인은 12/18에 2,675억원을 순매도했고, 11거래일 연속 순매도(누적 약 -12.2조원)다.", "observedAt": "2026-12-18", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권(한국거래소 집계)"},
+    {"text": "기관은 12/18에 4,440억원을 순매수했고 5일 연속 순매수(누적 약 +2.2조원)다.", "observedAt": "2026-12-18", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권(한국거래소 집계)"},
+    {"text": "코스피는 5,150.48(-0.06%)로 사흘 만에 내렸고, 코스닥은 746.92(+0.47%)였다.", "observedAt": "2026-12-18", "source": "https://view.asiae.co.kr/article/2026121815375410062", "sourceName": "아시아경제"},
+    {"text": "외국인은 11월에도 국내 주식을 20조원 가까이 순매도했다. 3개월 연속이다.", "observedAt": "2026-12-18", "period": "11월", "source": "https://view.asiae.co.kr/article/2026121716165144247", "sourceName": "아시아경제"}
    ],
-   "interpretation": "지수는 올랐지만 사는 주체가 외국인이 아니라 기관과 자사주 매입이다. 외국인이 계속 파는 동안의 반등은 받쳐 주는 힘이 얇아서, 반등 폭만 보고 흐름이 바뀌었다고 판단하기는 이르다.",
-   "wrongIf": [
-    "외국인이 코스피에서 3거래일 이상 연속으로 순매수한다(아래 표에서 확인).",
-    "원/달러 환율이 더 내려가며 원화 강세가 이어진다."
-   ],
-   "terms": ["외국인·기관 수급", "환율"]
-  },
-  {
-   "key": "earnings",
-   "title": "기업 실적과 기대",
+   "interpretation": "지수가 5,150선을 지킨 건 외국인이 아니라 기관이 사고 있기 때문이다. 외국인이 계속 파는 동안의 반등은 받치는 힘이 얇을 수 있다. 다만 이 수치는 매수 근거가 아니라 현재 돈의 방향일 뿐이다.",
+   "wrongIf": ["외국인이 코스피에서 3거래일 이상 연속 순매수로 돌아선다.", "기관 순매수가 끊기고 지수만 오르는 날이 이어진다."],
+   "terms": ["외국인", "기관 수급", "시가총액"] },
+  { "key": "earnings", "title": "기업 실적과 기대",
    "facts": [
-    {"text": "마이크론은 분기 매출이 4배 넘게 늘고 HBM이 완판됐다고 밝혔지만, 다음 분기 가이던스 일부가 기대에 못 미쳐 시간외에서 7% 내렸다.", "observedAt": "2026-12-17", "source": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html", "sourceName": "CNBC"},
-    {"text": "엔비디아는 상무장관의 청문회 발언 뒤 12% 올랐고 나스닥은 4.1% 상승했다.", "observedAt": "2026-12-17", "source": "https://www.newsis.com/view/NISX20261218_0003914160", "sourceName": "뉴시스"},
-    {"text": "삼성전기는 4분기 사상 최대 실적이 전망된다는 증권사 보고서가 나왔다.", "observedAt": "2026-12-18", "source": "https://www.fnnews.com/news/202612180908479588", "sourceName": "파이낸셜뉴스"},
-    {"text": "국내 기업 순이익은 229조원으로 역대 최대였다. 반도체 호황의 영향이 컸다.", "observedAt": "2026-12-17", "source": "https://www.newsis.com/view/NISX20261217_0003912839", "sourceName": "뉴시스"}
+    {"text": "마이크론은 분기 매출이 4배 이상 늘며 예상을 웃돌았지만 주가는 내렸다.", "observedAt": "2026-12-17", "source": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html", "sourceName": "CNBC"},
+    {"text": "마이크론 호실적에도 삼성전자는 소폭 하락, SK하이닉스는 강보합이었다.", "observedAt": "2026-12-18", "source": "https://www.yna.co.kr/view/AKR20261218044051008", "sourceName": "연합뉴스"},
+    {"text": "삼성전자가 연간 D램 매출 1위를 탈환했다는 보도가 나왔다.", "observedAt": "2026-12-18", "source": "https://www.hankyung.com/article/2026121895311", "sourceName": "한국경제"}
    ],
-   "interpretation": "마이크론은 '실적이 좋은데 주가가 내린' 사례다. 매출은 크게 늘었지만 시장이 미리 기대한 다음 분기 숫자보다 가이던스가 낮았기 때문이다. 반도체는 이미 높은 기대가 주가에 들어가 있어, 좋은 실적보다 '기대보다 더 좋은가'가 주가를 움직인다.",
-   "wrongIf": [
-    "마이크론 약세가 하루로 끝나고 국내 반도체주가 실적 발표에서 기대를 넘는 가이던스를 낸다.",
-    "AI 투자 축소 발표가 이어져 반도체 이익 전망(컨센서스) 자체가 내려간다."
-   ],
-   "terms": ["가이던스", "컨센서스", "선반영", "영업이익"]
-  },
-  {
-   "key": "next",
-   "title": "다음에 확인할 조건",
+   "interpretation": "실적이 좋아도 시장이 이미 그만큼 기대하고 있었다면 주가는 오르지 않을 수 있다(선반영). 반도체는 '얼마나 좋은가'보다 '기대보다 좋은가'를 본다.",
+   "wrongIf": ["다음 실적 발표에서 반도체 기업이 가이던스를 올렸는데도 주가가 오른다.", "삼성전자·SK하이닉스 실적 전망치(컨센서스)가 다시 크게 하향된다."],
+   "terms": ["컨센서스", "가이던스", "선반영", "영업이익"] },
+  { "key": "next", "title": "다음에 확인할 조건",
    "facts": [
-    {"text": "일본은행(BOJ) 금리 결정이 예정돼 있다. 일본 근원물가는 1년 내 최고 수준이다.", "observedAt": "2026-12-18", "source": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html", "sourceName": "CNBC"},
-    {"text": "국제유가는 이란 유조선 공격이 심해지며 3.7% 올랐다.", "observedAt": "2026-12-17", "source": "https://www.newsis.com/view/NISX20261218_0003914146", "sourceName": "뉴시스"},
-    {"text": "미국 10년물 금리·VIX·주식 공포탐욕 지수는 이번 회차에 새 값을 확인하지 못했다(미갱신).", "observedAt": "2026-12-10", "source": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449743", "sourceName": "연합인포맥스"}
+    {"text": "12/23(수) 밤 美 물가(PCE)가 연말 랠리를 가를 변수로 꼽혔다.", "observedAt": "2026-12-19", "source": "https://www.hankyung.com/article/202612190129i", "sourceName": "한국경제"},
+    {"text": "다음 주 정부 내년 경제 전망과 한은 금융안정 점검이 예정돼 있다.", "observedAt": "2026-12-19", "source": "https://www.yna.co.kr/view/AKR20261218177800002", "sourceName": "연합뉴스"}
    ],
-   "interpretation": "지금 반등이 이어질지는 세 가지에 달려 있다. 외국인이 사기 시작하는지, 유가가 다시 물가를 밀어 올리는지, 일본 금리 결정이 엔화와 글로벌 자금 흐름을 흔드는지다.",
-   "wrongIf": [
-    "외국인 순매도가 이어진 채 지수만 오른다면 '반등 지속' 해석은 접는다.",
-    "유가 상승이 며칠 더 이어지면 '물가 안정' 기대는 버린다.",
-    "미갱신 지표(미 10년물·VIX)는 새 값이 확인될 때까지 판단 근거로 쓰지 않는다."
-   ],
-   "terms": ["시장금리", "채권", "외국인·기관 수급"]
-  }
+   "interpretation": "월요일 한국장은 방향이 갈리기 쉬운 중립 구간이다. PCE와 외국인 수급 전환 여부가 위·아래를 정한다.",
+   "wrongIf": ["PCE가 예상보다 크게 낮고 외국인이 순매수로 돌아서면 '중립' 판단은 틀린 것이다.", "PCE가 예상을 크게 웃돌며 지수가 5,000선을 이탈하면 '버티는 장' 판단은 틀린 것이다."],
+   "terms": ["PPI", "CPI", "ETF"] }
  ]
 }

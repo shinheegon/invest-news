@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-18T10:26:45+09:00",
+ "updatedAt": "2026-12-20T09:46:39+09:00",
  "note": "빗나감 자동 원인분류 + 자기발전 필터. 투자권유 아님.",
  "summary": {
-  "resolved": 263,
-  "miss": 136,
-  "missRate": 51.7,
-  "preventable": 67,
-  "preventableShare": 49.3
+  "resolved": 372,
+  "miss": 209,
+  "missRate": 56.2,
+  "preventable": 98,
+  "preventableShare": 46.9
  },
  "byCause": [
   {
    "cause": "weak_signal",
    "label": "신호 약함(구체 촉발재 없음)",
-   "n": 62,
-   "share": 45.6,
-   "avgExcess": -5.83,
+   "n": 92,
+   "share": 44.0,
+   "avgExcess": -5.71,
    "preventable": true,
    "examples": [
     {
@@ -51,9 +51,9 @@
   {
    "cause": "idiosyncratic",
    "label": "개별 악재(불가피)",
-   "n": 54,
-   "share": 39.7,
-   "avgExcess": -5.12,
+   "n": 90,
+   "share": 43.1,
+   "avgExcess": -5.38,
    "preventable": false,
    "examples": [
     {
@@ -64,17 +64,17 @@
      "tags": []
     },
     {
+     "name": "세미파이브(490470)",
+     "flagDate": "2026-11-17",
+     "excessPct": -19.53,
+     "theme": "AI반도체설계(팹리스/IP)",
+     "tags": []
+    },
+    {
      "name": "PS일렉트로닉스(332570)",
      "flagDate": "2026-08-25",
      "excessPct": -17.44,
      "theme": "AI전력/데이터센터",
-     "tags": []
-    },
-    {
-     "name": "파두(440110)",
-     "flagDate": "2026-09-09",
-     "excessPct": -15.98,
-     "theme": "AI반도체설계(팹리스/IP)",
      "tags": []
     }
    ]
@@ -82,11 +82,29 @@
   {
    "cause": "macro_riskoff",
    "label": "거시 위험회피(시장 동반 급락)",
-   "n": 15,
-   "share": 11.0,
-   "avgExcess": -3.74,
+   "n": 21,
+   "share": 10.0,
+   "avgExcess": -4.52,
    "preventable": false,
    "examples": [
+    {
+     "name": "비나텍(126340)",
+     "flagDate": "2026-11-11",
+     "excessPct": -10.82,
+     "theme": "AI전력/데이터센터",
+     "tags": [
+      "macro_riskoff"
+     ]
+    },
+    {
+     "name": "M83(476080)",
+     "flagDate": "2026-11-18",
+     "excessPct": -9.77,
+     "theme": "AI전력/데이터센터",
+     "tags": [
+      "macro_riskoff"
+     ]
+    },
     {
      "name": "나노팀(417010)",
      "flagDate": "2026-06-22",
@@ -95,23 +113,42 @@
      "tags": [
       "macro_riskoff"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "cause": "late_entry",
+   "label": "후발 진입(이미 급등)",
+   "n": 3,
+   "share": 1.4,
+   "avgExcess": -3.75,
+   "preventable": true,
+   "examples": [
     {
-     "name": "가온칩스(399720)",
-     "flagDate": "2026-07-19",
-     "excessPct": -8.22,
-     "theme": "AI반도체설계(팹리스/IP)",
+     "name": "휴림로봇(090710)",
+     "flagDate": "2026-11-26",
+     "excessPct": -5.27,
+     "theme": "로봇/휴머노이드",
      "tags": [
-      "macro_riskoff"
+      "late_entry"
      ]
     },
     {
-     "name": "유진로봇(056080)",
-     "flagDate": "2026-07-23",
-     "excessPct": -6.42,
-     "theme": "로봇/휴머노이드",
+     "name": "지엔씨에너지(119850)",
+     "flagDate": "2026-09-11",
+     "excessPct": -3.37,
+     "theme": "AI전력/데이터센터",
      "tags": [
-      "macro_riskoff"
+      "late_entry"
+     ]
+    },
+    {
+     "name": "지엔씨에너지(119850)",
+     "flagDate": "2026-09-12",
+     "excessPct": -2.62,
+     "theme": "AI전력/데이터센터",
+     "tags": [
+      "late_entry"
      ]
     }
    ]
@@ -120,7 +157,7 @@
    "cause": "theme_headwind",
    "label": "열세 테마(자금 이탈)",
    "n": 3,
-   "share": 2.2,
+   "share": 1.4,
    "avgExcess": -38.53,
    "preventable": true,
    "examples": [
@@ -152,81 +189,40 @@
      ]
     }
    ]
-  },
-  {
-   "cause": "late_entry",
-   "label": "후발 진입(이미 급등)",
-   "n": 2,
-   "share": 1.5,
-   "avgExcess": -3.0,
-   "preventable": true,
-   "examples": [
-    {
-     "name": "지엔씨에너지(119850)",
-     "flagDate": "2026-09-11",
-     "excessPct": -3.37,
-     "theme": "AI전력/데이터센터",
-     "tags": [
-      "late_entry"
-     ]
-    },
-    {
-     "name": "지엔씨에너지(119850)",
-     "flagDate": "2026-09-12",
-     "excessPct": -2.62,
-     "theme": "AI전력/데이터센터",
-     "tags": [
-      "late_entry"
-     ]
-    }
-   ]
   }
  ],
  "learnedFilter": {
   "themeMissRate": {
-   "AI전력/데이터센터": 54.1,
-   "로봇/휴머노이드": 51.1,
-   "반도체소재/장비": 61.1,
-   "기타": 42.6,
-   "AI반도체설계(팹리스/IP)": 51.6,
-   "바이오/의료": 66.7,
+   "기타": 49.4,
+   "우주/방산": 57.9,
+   "반도체소재/장비": 71.9,
+   "로봇/휴머노이드": 54.3,
+   "AI전력/데이터센터": 57.9,
+   "AI반도체설계(팹리스/IP)": 56.4,
+   "바이오/의료": 71.4,
    "신재생에너지": 71.4,
-   "이차전지": 40.0,
-   "우주/방산": 63.6
+   "이차전지": 40.0
   },
   "signalMissRate": {
-   "concrete": 54.0,
-   "weak": 49.2
+   "weak": 54.1,
+   "concrete": 57.9
   },
   "rules": [
-   "'신재생에너지' 테마는 빗나감률 71.4% — 강한 회피(구체촉발재+승세 아니면 제외).",
-   "'바이오/의료' 테마는 빗나감률 66.7% — 강한 회피(구체촉발재+승세 아니면 제외).",
-   "'우주/방산' 테마는 빗나감률 63.6% — 강한 회피(구체촉발재+승세 아니면 제외).",
-   "'반도체소재/장비' 테마는 빗나감률 61.1% — 강한 회피(구체촉발재+승세 아니면 제외)."
+   "'반도체소재/장비' 테마는 빗나감률 71.9% — 강한 회피(구체촉발재+승세 아니면 제외).",
+   "'바이오/의료' 테마는 빗나감률 71.4% — 강한 회피(구체촉발재+승세 아니면 제외).",
+   "'신재생에너지' 테마는 빗나감률 71.4% — 강한 회피(구체촉발재+승세 아니면 제외)."
   ]
  },
  "macro": {
   "regime": "위험회피",
-  "kospi5d": 1.76,
-  "kosdaq5d": 2.6,
+  "kospi5d": 1.7,
+  "kosdaq5d": 3.08,
   "fearGreed": 29.0,
   "vix": 20.73,
   "guidance": "소형주 언더퍼폼 국면 — 포착 수를 줄이고 승세테마×구체촉발재만 최고확신으로. 열세테마·약신호 전면 배제.",
-  "asOf": "2026-12-18"
+  "asOf": "2026-12-20"
  },
  "history": [
-  {
-   "date": "2026-10-18",
-   "resolved": 263,
-   "missRate": 51.7,
-   "causeShares": {
-    "weak_signal": 45.6,
-    "idiosyncratic": 39.7,
-    "macro_riskoff": 11.0,
-    "theme_headwind": 2.2,
-    "late_entry": 1.5
-   }
-  },
   {
    "date": "2026-10-19",
    "resolved": 263,
@@ -934,7 +930,19 @@
     "theme_headwind": 2.2,
     "late_entry": 1.5
    }
+  },
+  {
+   "date": "2026-12-20",
+   "resolved": 372,
+   "missRate": 56.2,
+   "causeShares": {
+    "weak_signal": 44.0,
+    "idiosyncratic": 43.1,
+    "macro_riskoff": 10.0,
+    "late_entry": 1.4,
+    "theme_headwind": 1.4
+   }
   }
  ],
- "develop": "직전(2026-12-17) 대비 빗나감률 51.7%→51.7% (+0.0p). 최다 원인=‘신호 약함(구체 촉발재 없음)’. 필터에 반영됨."
+ "develop": "직전(2026-12-18) 대비 빗나감률 51.7%→56.2% (+4.5p). 최다 원인=‘신호 약함(구체 촉발재 없음)’. 필터에 반영됨."
 }

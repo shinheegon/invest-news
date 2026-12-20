@@ -1,41 +1,46 @@
 {
- "updatedAt": "2026-07-26T17:29:04+09:00",
+ "updatedAt": "2026-12-20T09:45:17+09:00",
  "note": "금리·인플레이션·달러환율 3대 축의 수준·추세와 통합 신호. 위기 플레이북(완화=금리인하 트리거)과 연결. 투자권유 아님.",
  "rates": {
-  "ust10y": 4.69,
-  "ust10yTrend": "상승",
-  "kr3y": 3.913,
-  "kr3yTrend": "상승",
-  "krBase": 2.75,
-  "usBase": null,
-  "phase": "인상(긴축)"
+  "ust10y": 4.97,
+  "ust10yTrend": null,
+  "kr3y": 3.543,
+  "kr3yTrend": "하락",
+  "krBase": 3.25,
+  "usBase": 4.0,
+  "phase": "동결·횡보"
  },
  "inflation": {
-  "usCpi": null,
-  "usCpiTrend": null,
-  "krCpi": null,
-  "krCpiTrend": null,
-  "phase": "미기록",
-  "tracked": false
+  "usCpi": 3.7,
+  "usCpiTrend": "횡보",
+  "krCpi": 2.7,
+  "krCpiTrend": "횡보",
+  "phase": "정체",
+  "tracked": true
  },
  "fx": {
-  "usdkrw": 1466.6,
-  "usdkrwTrend": "하락",
-  "dxy": 101.3,
-  "dxyTrend": "상승",
+  "usdkrw": 1338.1,
+  "usdkrwTrend": "상승",
+  "dxy": 106.0,
+  "dxyTrend": null,
   "level": "안정권",
-  "phase": "원화강세(위험선호)"
+  "phase": "원화약세(위험회피)"
  },
  "gold": {
-  "value": null,
+  "value": 3713.0,
   "trend": null,
   "changePct": null,
-  "tracked": false,
-  "read": "미기록"
+  "tracked": true,
+  "read": "안정/중립"
  },
+ "staleAxes": [
+  "dxy",
+  "gold",
+  "ust10y"
+ ],
  "signal": {
-  "regime": "중립",
-  "tilt": 0,
-  "guidance": "혼조 — 신호 엇갈림. 승세테마×구체촉발재 선별 유지, 큰 베팅 자제."
+  "regime": "위험회피",
+  "tilt": -1,
+  "guidance": "긴축·물가가속·원화약세 → 방어(우량주·배당·현금) 우위. 성장주 비중 축소."
  }
 }

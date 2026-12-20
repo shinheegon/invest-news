@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-19T21:07:43+09:00",
- "asOf": "2026-12-19",
+ "updatedAt": "2026-12-20T09:46:39+09:00",
+ "asOf": "2026-12-20",
  "rule": {
   "base": "포착 이후 첫 거래 종가(오전 포착=포착일 종가, 오후·회차 미상·휴장일 포착=다음 거래일 종가)",
   "alignment": "종목과 비교 지수의 기준일·평가일을 동일하게 맞춤. 그날 거래가 없으면 채점하지 않음",
@@ -21,33 +21,33 @@
   "no_trade_on_D+7": "D+7 평가일에 거래 없음"
  },
  "summary": {
-  "total": 874,
+  "total": 878,
   "before": {
-   "n": 387,
-   "hit": 94,
-   "neutral": 129,
-   "miss": 164,
-   "hitRate": 24.3,
-   "avgExcessPct": 0.32
+   "n": 573,
+   "hit": 131,
+   "neutral": 191,
+   "miss": 251,
+   "hitRate": 22.9,
+   "avgExcessPct": -0.12
   },
   "beforeValidOnly": {
-   "n": 97,
-   "hit": 25,
-   "neutral": 34,
-   "miss": 38,
-   "hitRate": 25.8,
-   "avgExcessPct": 1.44
+   "n": 107,
+   "hit": 26,
+   "neutral": 35,
+   "miss": 46,
+   "hitRate": 24.3,
+   "avgExcessPct": 1.1
   },
-  "legacyScored": 387,
+  "legacyScored": 397,
   "legacyInvalid": 290,
   "issueCounts": {
-   "no_ticker": 28,
+   "no_ticker": 29,
    "no_price_data": 30,
    "no_trade_on_base": 13,
    "not_domestic": 7,
    "pre_capture_after_close": 177,
-   "base_unmatched": 65,
    "date_mismatch": 12,
+   "base_unmatched": 65,
    "pre_capture_prev_day": 47,
    "no_trade_on_D+7": 4,
    "no_trade_on_D+3": 3
@@ -127,13 +127,13 @@
    }
   },
   "scored": 794,
-  "pending": 0,
-  "unscorable": 80,
+  "pending": 3,
+  "unscorable": 81,
   "d3VerdictFlips": {
-   "same": 249,
+   "same": 259,
    "changed": 125,
    "legacyOnly": 13,
-   "newlyScored": 419
+   "newlyScored": 409
   }
  },
  "flips": [
@@ -1224,6 +1224,109 @@
   }
  ],
  "cases": [
+  {
+   "id": "2026-12-20|leading|에이치케이(044780)",
+   "name": "에이치케이(044780)",
+   "type": "leading",
+   "theme": "반도체후공정/레이저가공",
+   "flagDate": "2026-12-20",
+   "session": "AM",
+   "legacy": {
+    "flagPrice": null,
+    "checks": {},
+    "issues": [],
+    "valid": false
+   },
+   "v2": {
+    "baseDate": null,
+    "basePrice": null,
+    "indexBase": null,
+    "issues": [],
+    "checks": {},
+    "pending": [
+     "D+3",
+     "D+7"
+    ],
+    "index": "KOSDAQ"
+   },
+   "issues": [],
+   "final": false
+  },
+  {
+   "id": "2026-12-20|discovery|삼기(122350)",
+   "name": "삼기(122350)",
+   "type": "discovery",
+   "theme": "로봇/휴머노이드",
+   "flagDate": "2026-12-20",
+   "session": "AM",
+   "legacy": {
+    "flagPrice": null,
+    "checks": {},
+    "issues": [],
+    "valid": false
+   },
+   "v2": {
+    "baseDate": null,
+    "basePrice": null,
+    "indexBase": null,
+    "issues": [],
+    "checks": {},
+    "pending": [
+     "D+3",
+     "D+7"
+    ],
+    "index": "KOSDAQ"
+   },
+   "issues": [],
+   "final": false
+  },
+  {
+   "id": "2026-12-20|discovery|한국주강(025890)",
+   "name": "한국주강(025890)",
+   "type": "discovery",
+   "theme": "조선·원전부품",
+   "flagDate": "2026-12-20",
+   "session": "AM",
+   "legacy": {
+    "flagPrice": null,
+    "checks": {},
+    "issues": [],
+    "valid": false
+   },
+   "v2": {
+    "baseDate": null,
+    "basePrice": null,
+    "indexBase": null,
+    "issues": [],
+    "checks": {},
+    "pending": [
+     "D+3",
+     "D+7"
+    ],
+    "index": "KOSPI"
+   },
+   "issues": [],
+   "final": false
+  },
+  {
+   "id": "2026-12-20|warning|노타",
+   "name": "노타",
+   "type": "warning",
+   "theme": "AI(온디바이스)",
+   "flagDate": "2026-12-20",
+   "session": "AM",
+   "legacy": {
+    "flagPrice": null,
+    "checks": {},
+    "issues": [],
+    "valid": false
+   },
+   "v2": null,
+   "issues": [
+    "no_ticker"
+   ],
+   "final": false
+  },
   {
    "id": "2026-12-12|warning|엔키화이트햇",
    "name": "엔키화이트햇",
@@ -42485,10 +42588,19 @@
    "flagDate": "2026-12-09",
    "session": "PM",
    "legacy": {
-    "flagPrice": null,
-    "checks": {},
+    "flagPrice": 2810.0,
+    "checks": {
+     "D+3": {
+      "date": "2026-12-15",
+      "price": 2770.0,
+      "changePct": -1.42,
+      "indexPct": 0.92,
+      "excessPct": -2.34,
+      "verdict": "빗나감"
+     }
+    },
     "issues": [],
-    "valid": false
+    "valid": true
    },
    "v2": {
     "baseDate": "2026-12-10",
@@ -42773,10 +42885,19 @@
    "flagDate": "2026-12-09",
    "session": "PM",
    "legacy": {
-    "flagPrice": null,
-    "checks": {},
+    "flagPrice": 5870.0,
+    "checks": {
+     "D+3": {
+      "date": "2026-12-15",
+      "price": 5840.0,
+      "changePct": -0.51,
+      "indexPct": 0.92,
+      "excessPct": -1.43,
+      "verdict": "빗나감"
+     }
+    },
     "issues": [],
-    "valid": false
+    "valid": true
    },
    "v2": {
     "baseDate": "2026-12-10",
@@ -42809,10 +42930,19 @@
    "flagDate": "2026-12-09",
    "session": null,
    "legacy": {
-    "flagPrice": null,
-    "checks": {},
+    "flagPrice": 264000.0,
+    "checks": {
+     "D+3": {
+      "date": "2026-12-15",
+      "price": 233000.0,
+      "changePct": -11.74,
+      "indexPct": -6.37,
+      "excessPct": -5.37,
+      "verdict": "빗나감"
+     }
+    },
     "issues": [],
-    "valid": false
+    "valid": true
    },
    "v2": {
     "baseDate": "2026-12-10",
@@ -42845,10 +42975,19 @@
    "flagDate": "2026-12-09",
    "session": null,
    "legacy": {
-    "flagPrice": null,
-    "checks": {},
+    "flagPrice": 285000.0,
+    "checks": {
+     "D+3": {
+      "date": "2026-12-15",
+      "price": 289000.0,
+      "changePct": 1.4,
+      "indexPct": 0.92,
+      "excessPct": 0.48,
+      "verdict": "중립"
+     }
+    },
     "issues": [],
-    "valid": false
+    "valid": true
    },
    "v2": {
     "baseDate": "2026-12-10",
@@ -42881,10 +43020,19 @@
    "flagDate": "2026-12-10",
    "session": "AM",
    "legacy": {
-    "flagPrice": null,
-    "checks": {},
+    "flagPrice": 51900.0,
+    "checks": {
+     "D+3": {
+      "date": "2026-12-15",
+      "price": 51400.0,
+      "changePct": -0.96,
+      "indexPct": -6.37,
+      "excessPct": 5.41,
+      "verdict": "적중"
+     }
+    },
     "issues": [],
-    "valid": false
+    "valid": true
    },
    "v2": {
     "baseDate": "2026-12-10",
@@ -42917,10 +43065,19 @@
    "flagDate": "2026-12-10",
    "session": "AM",
    "legacy": {
-    "flagPrice": null,
-    "checks": {},
+    "flagPrice": 3085.0,
+    "checks": {
+     "D+3": {
+      "date": "2026-12-15",
+      "price": 2950.0,
+      "changePct": -4.38,
+      "indexPct": 0.92,
+      "excessPct": -5.29,
+      "verdict": "빗나감"
+     }
+    },
     "issues": [],
-    "valid": false
+    "valid": true
    },
    "v2": {
     "baseDate": "2026-12-10",
@@ -42953,10 +43110,19 @@
    "flagDate": "2026-12-10",
    "session": "PM",
    "legacy": {
-    "flagPrice": null,
-    "checks": {},
+    "flagPrice": 2205.0,
+    "checks": {
+     "D+3": {
+      "date": "2026-12-16",
+      "price": 2145.0,
+      "changePct": -2.72,
+      "indexPct": 3.48,
+      "excessPct": -6.2,
+      "verdict": "빗나감"
+     }
+    },
     "issues": [],
-    "valid": false
+    "valid": true
    },
    "v2": {
     "baseDate": "2026-12-11",
@@ -42989,10 +43155,19 @@
    "flagDate": "2026-12-10",
    "session": "PM",
    "legacy": {
-    "flagPrice": null,
-    "checks": {},
+    "flagPrice": 2205.0,
+    "checks": {
+     "D+3": {
+      "date": "2026-12-16",
+      "price": 2145.0,
+      "changePct": -2.72,
+      "indexPct": 3.48,
+      "excessPct": -6.2,
+      "verdict": "빗나감"
+     }
+    },
     "issues": [],
-    "valid": false
+    "valid": true
    },
    "v2": {
     "baseDate": "2026-12-11",
@@ -43025,10 +43200,19 @@
    "flagDate": "2026-12-10",
    "session": "PM",
    "legacy": {
-    "flagPrice": null,
-    "checks": {},
+    "flagPrice": 14350.0,
+    "checks": {
+     "D+3": {
+      "date": "2026-12-16",
+      "price": 14760.0,
+      "changePct": 2.86,
+      "indexPct": 3.48,
+      "excessPct": -0.62,
+      "verdict": "빗나감"
+     }
+    },
     "issues": [],
-    "valid": false
+    "valid": true
    },
    "v2": {
     "baseDate": "2026-12-11",
@@ -43061,10 +43245,19 @@
    "flagDate": "2026-12-10",
    "session": "PM",
    "legacy": {
-    "flagPrice": null,
-    "checks": {},
+    "flagPrice": 14350.0,
+    "checks": {
+     "D+3": {
+      "date": "2026-12-16",
+      "price": 14760.0,
+      "changePct": 2.86,
+      "indexPct": 3.48,
+      "excessPct": -0.62,
+      "verdict": "빗나감"
+     }
+    },
     "issues": [],
-    "valid": false
+    "valid": true
    },
    "v2": {
     "baseDate": "2026-12-11",

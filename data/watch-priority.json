@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:26:45+09:00",
+ "updatedAt": "2026-12-20T09:46:39+09:00",
  "note": "대기 예측을 학습패턴(승세테마+구체촉발재)으로 점수화. 투자권유 아님.",
  "top": [],
  "avoid": [
@@ -852,267 +852,6 @@
    "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 로보월드2026신제품전시"
   },
   {
-   "name": "머큐리(100590)",
-   "type": "leading",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-11-05",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI전력/데이터센터) · 구체촉발재: 공급계약확대 / 캐파확대"
-  },
-  {
-   "name": "브이원텍(251630)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-05",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 소규모레퍼런스수주"
-  },
-  {
-   "name": "파워넷(037030)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-07",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 신제품(로봇구동솔루션)"
-  },
-  {
-   "name": "오리엔트정공(065500)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-07",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 구체촉발재(피지컬AI실증기업선정)"
-  },
-  {
-   "name": "아이엘(307180)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-07",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 신제품(리튬메탈음극장비)"
-  },
-  {
-   "name": "아이엘(307180)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-09",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 신제품(리튬메탈음극롤투롤장비) / 특허(전고체배터리PCT출원)"
-  },
-  {
-   "name": "디와이에이(002880)",
-   "type": "leading",
-   "theme": "기타",
-   "flagDate": "2026-11-10",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(기타) · 구체촉발재: 제네시스GV80·GV70암레스트신규수주"
-  },
-  {
-   "name": "MDS테크(086960)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-10",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 엔비디아젯슨패키지40억원공급계약"
-  },
-  {
-   "name": "비나텍(126340)",
-   "type": "discovery",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-11-11",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI전력/데이터센터) · 구체촉발재: 3485억수주매출전환가시화"
-  },
-  {
-   "name": "파인텍(131760)",
-   "type": "discovery",
-   "theme": "반도체소재/장비",
-   "flagDate": "2026-11-14",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(반도체소재/장비) · 구체촉발재: OLED100억추가수주(10/29)재확인"
-  },
-  {
-   "name": "오리엔트정공(065500)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-16",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 피지컬AI실증기업선정"
-  },
-  {
-   "name": "파인텍(131760)",
-   "type": "leading",
-   "theme": "반도체소재/장비",
-   "flagDate": "2026-11-16",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(반도체소재/장비) · 구체촉발재: OLED100억추가수주"
-  },
-  {
-   "name": "가온칩스(399720)",
-   "type": "discovery",
-   "theme": "AI반도체설계(팹리스/IP)",
-   "flagDate": "2026-11-17",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI반도체설계(팹리스/IP)) · 구체촉발재: 2나노DX-M2수주 / 수주잔고1000억"
-  },
-  {
-   "name": "세미파이브(490470)",
-   "type": "discovery",
-   "theme": "AI반도체설계(팹리스/IP)",
-   "flagDate": "2026-11-17",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI반도체설계(팹리스/IP)) · 구체촉발재: 3Q신규수주437%YoY / 수주잔고역대최대"
-  },
-  {
-   "name": "대동기어(008830)",
-   "type": "discovery",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-17",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 수주잔고1.9조원"
-  },
-  {
-   "name": "파인텍(131760)",
-   "type": "leading",
-   "theme": "반도체소재/장비",
-   "flagDate": "2026-11-17",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(반도체소재/장비) · 구체촉발재: 3Q흑자전환+OLED추가수주4일연속포착"
-  },
-  {
-   "name": "M83(476080)",
-   "type": "leading",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-11-18",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI전력/데이터센터) · 구체촉발재: 대형고객납품(네이버630억서버계약)"
-  },
-  {
-   "name": "에스비비테크(389500)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-18",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 고객사누적42억공급계약"
-  },
-  {
-   "name": "아이크래프트(052460)",
-   "type": "discovery",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-11-19",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI전력/데이터센터) · 구체촉발재: 대형고객납품(네이버클라우드2091억스위치계약)"
-  },
-  {
-   "name": "앤디포스(237880)",
-   "type": "leading",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-11-20",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI전력/데이터센터) · 구체촉발재: 신제품(ESS·데이터센터소재)"
-  },
-  {
-   "name": "제주반도체(080220)",
-   "type": "discovery",
-   "theme": "반도체소재/장비",
-   "flagDate": "2026-11-21",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(반도체소재/장비) · 구체촉발재: 2028년웨이퍼물량대비선제캐파확보"
-  },
-  {
-   "name": "세미파이브(373170)",
-   "type": "leading",
-   "theme": "AI반도체설계(팹리스/IP)",
-   "flagDate": "2026-11-21",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI반도체설계(팹리스/IP)) · 구체촉발재: 3분기신규수주437%급증"
-  },
-  {
-   "name": "이엠앤아이(481070)",
-   "type": "discovery",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-24",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 경기도제조로봇이니셔티브주관기관신규선정"
-  },
-  {
-   "name": "아이크래프트(052460)",
-   "type": "leading",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-11-25",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI전력/데이터센터) · 구체촉발재: 대형고객납품(네이버클라우드2091억)"
-  },
-  {
-   "name": "GRT(900290)",
-   "type": "leading",
-   "theme": "기타",
-   "flagDate": "2026-11-25",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(기타) · 구체촉발재: 지분인수+공급계약동시공시(605억)"
-  },
-  {
-   "name": "세미파이브(373170)",
-   "type": "discovery",
-   "theme": "AI반도체설계(팹리스/IP)",
-   "flagDate": "2026-11-25",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI반도체설계(팹리스/IP)) · 구체촉발재: 3Q역대최대수주(1784억)"
-  },
-  {
-   "name": "이엠앤아이(481070)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-25",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 경기도제조로봇이니셔티브재선정"
-  },
-  {
-   "name": "GRT(900290)",
-   "type": "leading",
-   "theme": "기타",
-   "flagDate": "2026-11-26",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(기타) · 구체촉발재: 지분인수+공급계약동시공시(605억)"
-  },
-  {
-   "name": "아이크래프트(052460)",
-   "type": "leading",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-11-26",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI전력/데이터센터) · 구체촉발재: 대형고객납품(네이버클라우드2091억)"
-  },
-  {
    "name": "유일로보틱스(077460)",
    "type": "leading",
    "theme": "로봇/휴머노이드",
@@ -1120,42 +859,6 @@
    "score": 2,
    "concrete": true,
    "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 166억원로봇국책과제2건동시선정"
-  },
-  {
-   "name": "넥사다이내믹스(351320)",
-   "type": "leading",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-11-28",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI전력/데이터센터) · 구체촉발재: 대형신규공급계약755억원"
-  },
-  {
-   "name": "대동기어(008830)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-28",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 수주잔고1.9조원"
-  },
-  {
-   "name": "아이엘(307180)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-28",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(로봇/휴머노이드) · 구체촉발재: XYNOVA독점공급계약공식화"
-  },
-  {
-   "name": "넥사다이내믹스(351320)",
-   "type": "leading",
-   "theme": "반도체소재/장비",
-   "flagDate": "2026-11-29",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(반도체소재/장비) · 구체촉발재: 755억AI서버추가수주"
   },
   {
    "name": "삼현(217660)",
@@ -1167,15 +870,6 @@
    "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 북미대형고객사단독수주 / 캐파확장계획(연50만개)"
   },
   {
-   "name": "라이콤(388790)",
-   "type": "discovery",
-   "theme": "우주/방산",
-   "flagDate": "2026-12-01",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(우주/방산) · 구체촉발재: 대형방산사공급계약(55억) / 레이저모듈첫양산수주"
-  },
-  {
    "name": "삼현(217660)",
    "type": "leading",
    "theme": "로봇/휴머노이드",
@@ -1185,42 +879,6 @@
    "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 북미대형고객사단독수주 / 캐파확장계획"
   },
   {
-   "name": "씨이랩(189330)",
-   "type": "leading",
-   "theme": "피지컬AI",
-   "flagDate": "2026-12-01",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(피지컬AI) · 구체촉발재: 수주잔고3603억"
-  },
-  {
-   "name": "씨이랩(189330)",
-   "type": "discovery",
-   "theme": "피지컬AI",
-   "flagDate": "2026-12-01",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(피지컬AI) · 구체촉발재: AI인프라수주잔고공개"
-  },
-  {
-   "name": "티엠씨(217590)",
-   "type": "leading",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-12-05",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI전력/데이터센터) · 구체촉발재: 캐파증설417억"
-  },
-  {
-   "name": "에이치케이(044780)",
-   "type": "leading",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-12-05",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI전력/데이터센터) · 구체촉발재: 수주확대재점등"
-  },
-  {
    "name": "이엠앤아이",
    "type": "discovery",
    "theme": "로봇/휴머노이드",
@@ -1228,51 +886,6 @@
    "score": 2,
    "concrete": true,
    "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 정부실증과제주관기관선정"
-  },
-  {
-   "name": "이노시뮬레이션(274400)",
-   "type": "discovery",
-   "theme": "우주/방산",
-   "flagDate": "2026-12-06",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(우주/방산) · 구체촉발재: 방산수주확대4분기실적반등"
-  },
-  {
-   "name": "엠플러스(259630)",
-   "type": "discovery",
-   "theme": "우주/방산",
-   "flagDate": "2026-12-06",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(우주/방산) · 구체촉발재: 방산·전고체배터리수주다변화"
-  },
-  {
-   "name": "오브젠(417860)",
-   "type": "discovery",
-   "theme": "기타",
-   "flagDate": "2026-12-09",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(기타) · 구체촉발재: MS매니지드파트너선정"
-  },
-  {
-   "name": "티엠씨(217590)",
-   "type": "discovery",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-12-09",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI전력/데이터센터) · 구체촉발재: 캐파증설"
-  },
-  {
-   "name": "티엠씨(217590)",
-   "type": "leading",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-12-09",
-   "score": 2,
-   "concrete": true,
-   "why": "중립테마(AI전력/데이터센터) · 구체촉발재: 캐파증설"
   },
   {
    "name": "가온전선(000500)",
@@ -1291,6 +904,24 @@
    "score": 2,
    "concrete": true,
    "why": "중립테마(로봇/휴머노이드) · 구체촉발재: 삼성납품사"
+  },
+  {
+   "name": "에이치케이(044780)",
+   "type": "leading",
+   "theme": "반도체소재/장비",
+   "flagDate": "2026-12-20",
+   "score": 2,
+   "concrete": true,
+   "why": "중립테마(반도체소재/장비) · 구체촉발재: TSMC협력사추가수주"
+  },
+  {
+   "name": "한국주강(025890)",
+   "type": "discovery",
+   "theme": "신재생에너지",
+   "flagDate": "2026-12-20",
+   "score": 2,
+   "concrete": true,
+   "why": "중립테마(신재생에너지) · 구체촉발재: 1000억단조잉곳수주"
   },
   {
    "name": "덕산넵코어스(360030)",
@@ -2184,141 +1815,6 @@
    "why": "중립테마(기타) · 신호약함(테마첫거론류)"
   },
   {
-   "name": "캠시스(050110)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-05",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "포커스에이아이(331380)",
-   "type": "leading",
-   "theme": "AI반도체설계(팹리스/IP)",
-   "flagDate": "2026-11-06",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(AI반도체설계(팹리스/IP)) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "오리엔트정공(065500)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-06",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "머큐리(100590)",
-   "type": "discovery",
-   "theme": "반도체소재/장비",
-   "flagDate": "2026-11-06",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(반도체소재/장비) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "에이텀(355690)",
-   "type": "leading",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-11-07",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(AI전력/데이터센터) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "에이텀(355690)",
-   "type": "leading",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-11-09",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(AI전력/데이터센터) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "나노실리칸첨단소재(286750)",
-   "type": "discovery",
-   "theme": "반도체소재/장비",
-   "flagDate": "2026-11-10",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(반도체소재/장비) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "라온텍(418420)",
-   "type": "discovery",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-11-11",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(AI전력/데이터센터) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "버넥트(438700)",
-   "type": "leading",
-   "theme": "기타",
-   "flagDate": "2026-11-11",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(기타) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "도우인시스(484120)",
-   "type": "leading",
-   "theme": "기타",
-   "flagDate": "2026-11-13",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(기타) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "사피엔반도체(452430)",
-   "type": "leading",
-   "theme": "기타",
-   "flagDate": "2026-11-13",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(기타) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "케이피에프(024880)",
-   "type": "discovery",
-   "theme": "기타",
-   "flagDate": "2026-11-15",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(기타) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "한울소재과학(091440)",
-   "type": "leading",
-   "theme": "우주/방산",
-   "flagDate": "2026-11-16",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(우주/방산) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "아이씨에이치(368600)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-17",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "아이엘(307180)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-17",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
    "name": "한국피아이엠(448970)",
    "type": "leading",
    "theme": "로봇/휴머노이드",
@@ -2326,33 +1822,6 @@
    "score": 0,
    "concrete": false,
    "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "한울소재과학(091440)",
-   "type": "leading",
-   "theme": "우주/방산",
-   "flagDate": "2026-11-17",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(우주/방산) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "에이텀(355690)",
-   "type": "leading",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-11-18",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(AI전력/데이터센터) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "MDS스피어(009810)",
-   "type": "leading",
-   "theme": "우주/방산",
-   "flagDate": "2026-11-18",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(우주/방산) · 신호약함(테마첫거론류)"
   },
   {
    "name": "다이나믹솔루션(070120)",
@@ -2364,330 +1833,6 @@
    "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
   },
   {
-   "name": "자람테크놀로지(389020)",
-   "type": "leading",
-   "theme": "AI반도체설계(팹리스/IP)",
-   "flagDate": "2026-11-18",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(AI반도체설계(팹리스/IP)) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "아이엘(307180)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-18",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "아이씨에이치(368600)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-18",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "버넥트(438700)",
-   "type": "leading",
-   "theme": "피지컬AI",
-   "flagDate": "2026-11-18",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(피지컬AI) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "도우인시스(484120)",
-   "type": "leading",
-   "theme": "기타",
-   "flagDate": "2026-11-18",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(기타) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "위너스일렉(479960)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-19",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "갤럭시아머니트리(094480)",
-   "type": "leading",
-   "theme": "기타",
-   "flagDate": "2026-11-21",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(기타) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "아이씨에이치(368600)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-25",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "에스오에스랩(464080)",
-   "type": "leading",
-   "theme": "피지컬AI",
-   "flagDate": "2026-11-26",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(피지컬AI) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "휴림로봇(090710)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-26",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "나무가(190510)",
-   "type": "discovery",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-26",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "오픈엣지테크놀로지(394280)",
-   "type": "discovery",
-   "theme": "AI반도체설계(팹리스/IP)",
-   "flagDate": "2026-11-27",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(AI반도체설계(팹리스/IP)) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "에스엠코어(007820)",
-   "type": "discovery",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-28",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "라온로보틱스(232680)",
-   "type": "discovery",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-11-28",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "파두(440110)",
-   "type": "discovery",
-   "theme": "AI반도체설계(팹리스/IP)",
-   "flagDate": "2026-11-29",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(AI반도체설계(팹리스/IP)) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "넥사다이내믹스(351320)",
-   "type": "leading",
-   "theme": "반도체소재/장비",
-   "flagDate": "2026-11-30",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(반도체소재/장비) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "넥사다이내믹스(351320)",
-   "type": "discovery",
-   "theme": "반도체소재/장비",
-   "flagDate": "2026-11-30",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(반도체소재/장비) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "GRT(900290)",
-   "type": "leading",
-   "theme": "기타",
-   "flagDate": "2026-11-30",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(기타) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "GRT(900290)",
-   "type": "discovery",
-   "theme": "기타",
-   "flagDate": "2026-11-30",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(기타) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "그래피(318060)",
-   "type": "discovery",
-   "theme": "반도체소재/장비",
-   "flagDate": "2026-12-01",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(반도체소재/장비) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "대한조선(439260)",
-   "type": "discovery",
-   "theme": "기타",
-   "flagDate": "2026-12-01",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(기타) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "웰크론(065950)",
-   "type": "discovery",
-   "theme": "우주/방산",
-   "flagDate": "2026-12-01",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(우주/방산) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "그래피(318060)",
-   "type": "leading",
-   "theme": "반도체소재/장비",
-   "flagDate": "2026-12-01",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(반도체소재/장비) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "대원전선(006340)",
-   "type": "discovery",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-12-02",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(AI전력/데이터센터) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "KBI메탈(024840)",
-   "type": "discovery",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-12-02",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(AI전력/데이터센터) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "계양전기(012200)",
-   "type": "discovery",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-12-02",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(AI전력/데이터센터) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "벡트로보틱스(457600)",
-   "type": "leading",
-   "theme": "기타",
-   "flagDate": "2026-12-04",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(기타) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "머큐리(100590)",
-   "type": "leading",
-   "theme": "AI전력/데이터센터",
-   "flagDate": "2026-12-05",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(AI전력/데이터센터) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "SKAI(357880)",
-   "type": "discovery",
-   "theme": "피지컬AI",
-   "flagDate": "2026-12-06",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(피지컬AI) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "스피어(347700)",
-   "type": "leading",
-   "theme": "우주/방산",
-   "flagDate": "2026-12-06",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(우주/방산) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "에스엠코어(007820)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-12-06",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "애드바이오텍(179530)",
-   "type": "leading",
-   "theme": "기타",
-   "flagDate": "2026-12-08",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(기타) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "정원엔시스(045510)",
-   "type": "leading",
-   "theme": "피지컬AI",
-   "flagDate": "2026-12-08",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(피지컬AI) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "벡트로보틱스(457600)",
-   "type": "discovery",
-   "theme": "기타",
-   "flagDate": "2026-12-09",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(기타) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "다이나믹솔루션(290660)",
-   "type": "discovery",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-12-09",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "정원엔시스(045510)",
-   "type": "discovery",
-   "theme": "피지컬AI",
-   "flagDate": "2026-12-09",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(피지컬AI) · 신호약함(테마첫거론류)"
-  },
-  {
    "name": "GRT(900290)",
    "type": "discovery",
    "theme": "반도체소재/장비",
@@ -2695,24 +1840,6 @@
    "score": 0,
    "concrete": false,
    "why": "중립테마(반도체소재/장비) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "오브젠(417860)",
-   "type": "leading",
-   "theme": "기타",
-   "flagDate": "2026-12-09",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(기타) · 신호약함(테마첫거론류)"
-  },
-  {
-   "name": "다이나믹솔루션(290660)",
-   "type": "leading",
-   "theme": "로봇/휴머노이드",
-   "flagDate": "2026-12-09",
-   "score": 0,
-   "concrete": false,
-   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
   },
   {
    "name": "아이텍(119830)",
@@ -2773,6 +1900,15 @@
    "type": "leading",
    "theme": "로봇/휴머노이드",
    "flagDate": "2026-12-10",
+   "score": 0,
+   "concrete": false,
+   "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"
+  },
+  {
+   "name": "삼기(122350)",
+   "type": "discovery",
+   "theme": "로봇/휴머노이드",
+   "flagDate": "2026-12-20",
    "score": 0,
    "concrete": false,
    "why": "중립테마(로봇/휴머노이드) · 신호약함(테마첫거론류)"

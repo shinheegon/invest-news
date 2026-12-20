@@ -1,67 +1,58 @@
 {
- "updatedAt": "2026-12-18T10:26:45+09:00",
+ "updatedAt": "2026-12-20T09:46:39+09:00",
  "themes": [
   {
    "theme": "로봇/휴머노이드",
-   "n": 133,
-   "hit": 32,
-   "miss": 59,
-   "hitRate": 24.1,
-   "avgD3": 2.4,
-   "momentum": "중립"
-  },
-  {
-   "theme": "기타",
-   "n": 72,
-   "hit": 18,
-   "miss": 28,
-   "hitRate": 25.0,
-   "avgD3": 0.9,
-   "momentum": "중립"
-  },
-  {
-   "theme": "AI전력/데이터센터",
-   "n": 53,
-   "hit": 17,
-   "miss": 22,
-   "hitRate": 32.1,
-   "avgD3": -0.2,
+   "n": 199,
+   "hit": 45,
+   "miss": 86,
+   "hitRate": 22.6,
+   "avgD3": 1.9,
    "momentum": "중립"
   },
   {
    "theme": "우주/방산",
-   "n": 13,
-   "hit": 3,
-   "miss": 6,
-   "hitRate": 23.1,
-   "avgD3": -0.2,
+   "n": 21,
+   "hit": 5,
+   "miss": 10,
+   "hitRate": 23.8,
+   "avgD3": 0.2,
    "momentum": "중립"
   },
   {
-   "theme": "피지컬AI",
-   "n": 8,
-   "hit": 2,
-   "miss": 3,
+   "theme": "AI전력/데이터센터",
+   "n": 77,
+   "hit": 22,
+   "miss": 35,
+   "hitRate": 28.6,
+   "avgD3": -0.4,
+   "momentum": "중립"
+  },
+  {
+   "theme": "기타",
+   "n": 108,
+   "hit": 27,
+   "miss": 44,
    "hitRate": 25.0,
    "avgD3": -0.5,
    "momentum": "중립"
   },
   {
-   "theme": "AI반도체설계(팹리스/IP)",
-   "n": 47,
-   "hit": 7,
-   "miss": 20,
-   "hitRate": 14.9,
-   "avgD3": -0.6,
+   "theme": "반도체소재/장비",
+   "n": 44,
+   "hit": 6,
+   "miss": 24,
+   "hitRate": 13.6,
+   "avgD3": -1.5,
    "momentum": "중립"
   },
   {
-   "theme": "반도체소재/장비",
-   "n": 27,
-   "hit": 5,
-   "miss": 10,
-   "hitRate": 18.5,
-   "avgD3": -1.1,
+   "theme": "AI반도체설계(팹리스/IP)",
+   "n": 70,
+   "hit": 13,
+   "miss": 29,
+   "hitRate": 18.6,
+   "avgD3": -1.7,
    "momentum": "중립"
   },
   {
@@ -75,11 +66,11 @@
   },
   {
    "theme": "바이오/의료",
-   "n": 14,
+   "n": 15,
    "hit": 5,
-   "miss": 5,
-   "hitRate": 35.7,
-   "avgD3": -4.1,
+   "miss": 6,
+   "hitRate": 33.3,
+   "avgD3": -3.4,
    "momentum": "하락"
   },
   {
@@ -90,6 +81,15 @@
    "hitRate": 22.2,
    "avgD3": -10.1,
    "momentum": "하락"
+  },
+  {
+   "theme": "피지컬AI",
+   "n": 19,
+   "hit": 3,
+   "miss": 6,
+   "hitRate": 15.8,
+   "avgD3": -0.0,
+   "momentum": "중립"
   }
  ],
  "winning": [],

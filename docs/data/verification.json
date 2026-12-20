@@ -1,6 +1,96 @@
 {
- "updatedAt": "2026-12-18T10:26:45+09:00",
+ "updatedAt": "2026-12-20T09:46:22+09:00",
  "cases": [
+  {
+   "name": "에이치케이(044780)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-20",
+   "signals": [
+    "TSMC협력사추가수주",
+    "반도체클러스터1차협력사공급"
+   ],
+   "theme": "반도체후공정/레이저가공",
+   "status": "pending",
+   "checks": [],
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1374.0
+    }
+   ],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-20"
+  },
+  {
+   "name": "삼기(122350)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-20",
+   "signals": [
+    "휴머노이드상체프레임추가발주"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": [],
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2265.0
+    }
+   ],
+   "convScore": 4,
+   "convTier": "mid",
+   "convSignals": [
+    "승세테마",
+    "구체촉발재"
+   ],
+   "convStampedAt": "2026-12-20"
+  },
+  {
+   "name": "한국주강(025890)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-20",
+   "signals": [
+    "1000억단조잉곳수주"
+   ],
+   "theme": "조선·원전부품",
+   "status": "pending",
+   "checks": [],
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2435.0
+    }
+   ],
+   "convScore": 7,
+   "convTier": "high",
+   "convSignals": [
+    "반복포착",
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-20"
+  },
+  {
+   "name": "노타",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-20",
+   "signals": [
+    "한달새45%급등"
+   ],
+   "theme": "AI(온디바이스)",
+   "status": "pending",
+   "checks": []
+  },
   {
    "name": "엔키화이트햇",
    "type": "warning",
@@ -23,14 +113,48 @@
     "초전도체신사업전환"
    ],
    "theme": "AI플랫폼/초전도체",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-10",
+     "price": 2725.0,
+     "changePct": -13.35,
+     "indexPct": 3.75,
+     "excessPct": -17.1,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-16",
+     "price": 2875.0,
+     "changePct": -8.59,
+     "indexPct": 3.57,
+     "excessPct": -12.16,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-04"
+   "convStampedAt": "2026-12-04",
+   "flagPrice": 3145.0,
+   "flagPriceDate": "2026-12-07",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2840.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "삼현(217660)",
@@ -64,8 +188,33 @@
     "이틀째반복"
    ],
    "theme": "방산 레이저모듈(⚠️우주/방산 열세테마 주의)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-04",
+     "price": 3385.0,
+     "changePct": -5.45,
+     "indexPct": -2.78,
+     "excessPct": -2.67,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-10",
+     "price": 3455.0,
+     "changePct": -3.49,
+     "indexPct": 0.28,
+     "excessPct": -3.77,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -73,7 +222,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-01"
+   "convStampedAt": "2026-12-01",
+   "flagPrice": 3580.0,
+   "flagPriceDate": "2026-12-01",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3620.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "그래피(318060)",
@@ -86,8 +244,33 @@
     "이틀째반복"
    ],
    "theme": "치과용 3D프린팅 소재 수출",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-04",
+     "price": 9090.0,
+     "changePct": -11.4,
+     "indexPct": -2.78,
+     "excessPct": -8.63,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-10",
+     "price": 9350.0,
+     "changePct": -8.87,
+     "indexPct": 0.28,
+     "excessPct": -9.15,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -95,7 +278,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-01"
+   "convStampedAt": "2026-12-01",
+   "flagPrice": 10260.0,
+   "flagPriceDate": "2026-12-01",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 11070.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "대한조선(439260)",
@@ -108,15 +300,49 @@
     "수출확대매크로우호"
    ],
    "theme": "조선",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-04",
+     "price": 37950.0,
+     "changePct": -5.6,
+     "indexPct": -0.81,
+     "excessPct": -4.78,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-10",
+     "price": 38550.0,
+     "changePct": -4.1,
+     "indexPct": 1.26,
+     "excessPct": -5.36,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-01"
+   "convStampedAt": "2026-12-01",
+   "flagPrice": 40200.0,
+   "flagPriceDate": "2026-12-01",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 40500.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "웰크론(065950)",
@@ -129,8 +355,33 @@
     "이틀째반복"
    ],
    "theme": "방산 방호장비 수출(⚠️우주/방산 열세테마 주의)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-04",
+     "price": 1011.0,
+     "changePct": -4.98,
+     "indexPct": -2.78,
+     "excessPct": -2.2,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-10",
+     "price": 1053.0,
+     "changePct": -1.03,
+     "indexPct": 0.28,
+     "excessPct": -1.32,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
@@ -138,7 +389,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-01"
+   "convStampedAt": "2026-12-01",
+   "flagPrice": 1064.0,
+   "flagPriceDate": "2026-12-01",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1014.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "인디에프(014990)",
@@ -151,8 +411,42 @@
     "펀더멘털무관"
    ],
    "theme": "남북경협(후발 진입 경고)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-04",
+     "price": 3030.0,
+     "changePct": -5.61,
+     "indexPct": -0.81,
+     "excessPct": -4.79,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-10",
+     "price": 3435.0,
+     "changePct": 7.01,
+     "indexPct": 1.26,
+     "excessPct": 5.75,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 3210.0,
+   "flagPriceDate": "2026-12-01",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3065.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "GRT(900290)",
@@ -165,8 +459,33 @@
     "이틀째반복재확인"
    ],
    "theme": "전자부품/MLCC 공급망",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 2970.0,
+     "changePct": 10.0,
+     "indexPct": 11.59,
+     "excessPct": -1.59,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 2760.0,
+     "changePct": 2.22,
+     "indexPct": 7.86,
+     "excessPct": -5.64,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -174,7 +493,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-26"
+   "convStampedAt": "2026-11-26",
+   "flagPrice": 2700.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2880.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "에스오에스랩(464080)",
@@ -186,15 +514,49 @@
     "북미빅테크첫계약(매출142.9%)"
    ],
    "theme": "피지컬AI/모빌리티(라이다)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 8940.0,
+     "changePct": 18.41,
+     "indexPct": 11.59,
+     "excessPct": 6.82,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 8960.0,
+     "changePct": 18.68,
+     "indexPct": 7.86,
+     "excessPct": 10.81,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-26"
+   "convStampedAt": "2026-11-26",
+   "flagPrice": 7550.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 9980.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "휴림로봇(090710)",
@@ -206,8 +568,33 @@
     "체결일상한가후급락장에묻힘"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 7230.0,
+     "changePct": 6.32,
+     "indexPct": 11.59,
+     "excessPct": -5.27,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 7300.0,
+     "changePct": 7.35,
+     "indexPct": 7.86,
+     "excessPct": -0.51,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
    "convScore": 9,
    "convTier": "high",
    "convSignals": [
@@ -216,7 +603,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-26"
+   "convStampedAt": "2026-11-26",
+   "flagPrice": 6800.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 7190.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "아이크래프트(052460)",
@@ -229,8 +625,33 @@
     "재포착"
    ],
    "theme": "AI전력/데이터센터",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 8070.0,
+     "changePct": 23.21,
+     "indexPct": 11.59,
+     "excessPct": 11.61,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 7700.0,
+     "changePct": 17.56,
+     "indexPct": 7.86,
+     "excessPct": 9.69,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
@@ -238,7 +659,16 @@
     "구체촉발재",
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-11-26"
+   "convStampedAt": "2026-11-26",
+   "flagPrice": 6550.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 10140.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "안랩(053800)",
@@ -250,8 +680,42 @@
     "이틀연속상한가권반복(이미반영)"
    ],
    "theme": "사이버보안",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 184800.0,
+     "changePct": 13.17,
+     "indexPct": 11.59,
+     "excessPct": 1.57,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 192700.0,
+     "changePct": 18.0,
+     "indexPct": 7.86,
+     "excessPct": 10.14,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 163300.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 322500.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "다올투자증권(030210)",
@@ -263,8 +727,42 @@
     "공식확인전해명기사반복"
    ],
    "theme": "금융/M&A",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 3800.0,
+     "changePct": -0.26,
+     "indexPct": 12.17,
+     "excessPct": -12.43,
+     "verdict": "적중",
+     "index": "KOSPI",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 4385.0,
+     "changePct": 15.09,
+     "indexPct": 10.88,
+     "excessPct": 4.21,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 3810.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 4120.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "비나텍(126340)",
@@ -276,8 +774,33 @@
     "5개월침묵후재점등"
    ],
    "theme": "AI데이터센터/전력인프라",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-16",
+     "price": 82000.0,
+     "changePct": -16.41,
+     "indexPct": -5.59,
+     "excessPct": -10.82,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-20",
+     "price": 86000.0,
+     "changePct": -12.33,
+     "indexPct": -8.43,
+     "excessPct": -3.91,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
@@ -285,7 +808,16 @@
     "구체촉발재",
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-11-11"
+   "convStampedAt": "2026-11-11",
+   "flagPrice": 98100.0,
+   "flagPriceDate": "2026-11-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 105700.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "라온텍(418420)",
@@ -297,14 +829,48 @@
     "당일신규공개"
    ],
    "theme": "AI데이터센터/광통신",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-16",
+     "price": 3460.0,
+     "changePct": 13.07,
+     "indexPct": -5.59,
+     "excessPct": 18.67,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-20",
+     "price": 2520.0,
+     "changePct": -17.65,
+     "indexPct": -8.43,
+     "excessPct": -9.22,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    }
+   ],
    "convScore": -3,
    "convTier": "low",
    "convSignals": [
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-11-11"
+   "convStampedAt": "2026-11-11",
+   "flagPrice": 3060.0,
+   "flagPriceDate": "2026-11-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2920.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "버넥트(438700)",
@@ -316,14 +882,48 @@
     "국방부AI시뮬레이터사업착수"
    ],
    "theme": "스마트글라스/국방AI",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-16",
+     "price": 1226.0,
+     "changePct": -19.55,
+     "indexPct": -5.59,
+     "excessPct": -13.96,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-20",
+     "price": 1122.0,
+     "changePct": -26.38,
+     "indexPct": -8.43,
+     "excessPct": -17.95,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-11"
+   "convStampedAt": "2026-11-11",
+   "flagPrice": 1524.0,
+   "flagPriceDate": "2026-11-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1945.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "한진(002320)",
@@ -335,8 +935,42 @@
     "당일+17%급등(이미반영)"
    ],
    "theme": "저PBR/밸류업",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-16",
+     "price": 18480.0,
+     "changePct": -12.21,
+     "indexPct": -5.11,
+     "excessPct": -7.1,
+     "verdict": "적중",
+     "index": "KOSPI",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-20",
+     "price": 18310.0,
+     "changePct": -13.02,
+     "indexPct": -9.4,
+     "excessPct": -3.61,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 21050.0,
+   "flagPriceDate": "2026-11-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 20000.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "예스티(122640)",
@@ -349,8 +983,42 @@
     "반도체소재장비열세테마"
    ],
    "theme": "반도체소재/장비",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-16",
+     "price": 22900.0,
+     "changePct": -5.95,
+     "indexPct": -5.59,
+     "excessPct": -0.36,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-20",
+     "price": 21550.0,
+     "changePct": -11.5,
+     "indexPct": -8.43,
+     "excessPct": -3.07,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 24350.0,
+   "flagPriceDate": "2026-11-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 32050.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "안랩(053800)",
@@ -362,8 +1030,42 @@
     "당일+17.9%급등(이미반영)"
    ],
    "theme": "사이버보안",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-16",
+     "price": 105500.0,
+     "changePct": -9.52,
+     "indexPct": -5.59,
+     "excessPct": -3.92,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-20",
+     "price": 109700.0,
+     "changePct": -5.92,
+     "indexPct": -8.43,
+     "excessPct": 2.51,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 116600.0,
+   "flagPriceDate": "2026-11-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 322500.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "디와이에이(002880)",
@@ -375,15 +1077,49 @@
     "구체촉발재0→1첫거론"
    ],
    "theme": "완성차 부품 국산화",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-13",
+     "price": 4030.0,
+     "changePct": 26.93,
+     "indexPct": 0.98,
+     "excessPct": 25.95,
+     "verdict": "적중",
+     "index": "KOSPI",
+     "baseDate": "2026-11-10",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-19",
+     "price": 3540.0,
+     "changePct": 11.5,
+     "indexPct": -1.93,
+     "excessPct": 13.43,
+     "verdict": "적중",
+     "index": "KOSPI",
+     "baseDate": "2026-11-10",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-10"
+   "convStampedAt": "2026-11-10",
+   "flagPrice": 3175.0,
+   "flagPriceDate": "2026-11-10",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3070.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "코세스(058610)",
@@ -70457,8 +71193,33 @@
     "반복포착"
    ],
    "theme": "AI전력/데이터센터",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-10",
+     "price": 4490.0,
+     "changePct": 24.72,
+     "indexPct": -1.59,
+     "excessPct": 26.31,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-05",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-16",
+     "price": 4060.0,
+     "changePct": 12.78,
+     "indexPct": -1.88,
+     "excessPct": 14.66,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-05",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
@@ -70467,7 +71228,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-05"
+   "convStampedAt": "2026-11-05",
+   "flagPrice": 3600.0,
+   "flagPriceDate": "2026-11-05",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 4780.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "캠시스(050110)",
@@ -70479,8 +71249,33 @@
     "공백후재등장"
    ],
    "theme": "AI가전/로봇비전",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-10",
+     "price": 5770.0,
+     "changePct": -3.83,
+     "indexPct": -1.59,
+     "excessPct": -2.24,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-05",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-16",
+     "price": 6470.0,
+     "changePct": 7.83,
+     "indexPct": -1.88,
+     "excessPct": 9.71,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-05",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -70488,7 +71283,16 @@
     "승세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-05"
+   "convStampedAt": "2026-11-05",
+   "flagPrice": 6000.0,
+   "flagPriceDate": "2026-11-05",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 6790.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "브이원텍(251630)",
@@ -70500,8 +71304,33 @@
     "공백후재등장"
    ],
    "theme": "로봇/반도체자동화",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-10",
+     "price": 3130.0,
+     "changePct": -3.4,
+     "indexPct": -1.59,
+     "excessPct": -1.8,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-05",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-16",
+     "price": 2985.0,
+     "changePct": -7.87,
+     "indexPct": -1.88,
+     "excessPct": -5.99,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-05",
+     "rule": "v2"
+    }
+   ],
    "convScore": 9,
    "convTier": "high",
    "convSignals": [
@@ -70510,7 +71339,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-05"
+   "convStampedAt": "2026-11-05",
+   "flagPrice": 3240.0,
+   "flagPriceDate": "2026-11-05",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3485.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "심텍",
@@ -70535,15 +71373,49 @@
     "4일연속반복"
    ],
    "theme": "AI반도체설계(엣지NPU)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-11",
+     "price": 2000.0,
+     "changePct": 0.05,
+     "indexPct": 9.44,
+     "excessPct": -9.39,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-17",
+     "price": 1954.0,
+     "changePct": -2.25,
+     "indexPct": 0.9,
+     "excessPct": -3.15,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "승세테마"
    ],
-   "convStampedAt": "2026-11-06"
+   "convStampedAt": "2026-11-06",
+   "flagPrice": 1999.0,
+   "flagPriceDate": "2026-11-06",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2240.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "오리엔트정공(065500)",
@@ -70555,15 +71427,49 @@
     "한달공백후재등장"
    ],
    "theme": "피지컬AI/로봇",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-11",
+     "price": 1830.0,
+     "changePct": 4.57,
+     "indexPct": 9.44,
+     "excessPct": -4.87,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-17",
+     "price": 1756.0,
+     "changePct": 0.34,
+     "indexPct": 0.9,
+     "excessPct": -0.56,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
     "승세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-06"
+   "convStampedAt": "2026-11-06",
+   "flagPrice": 1750.0,
+   "flagPriceDate": "2026-11-06",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1812.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "머큐리(100590)",
@@ -70574,8 +71480,33 @@
     "구체촉발재(KT계약확대+생산거점)"
    ],
    "theme": "AI데이터센터/통신장비",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-11",
+     "price": 4760.0,
+     "changePct": 34.08,
+     "indexPct": 9.44,
+     "excessPct": 24.64,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-17",
+     "price": 4105.0,
+     "changePct": 15.63,
+     "indexPct": 0.9,
+     "excessPct": 14.74,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
@@ -70584,7 +71515,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-06"
+   "convStampedAt": "2026-11-06",
+   "flagPrice": 3550.0,
+   "flagPriceDate": "2026-11-06",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 4780.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "캠시스(050110)",
@@ -70595,8 +71535,42 @@
     "이미상한가반영"
    ],
    "theme": "AI가전/로봇비전",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-11",
+     "price": 5860.0,
+     "changePct": 1.91,
+     "indexPct": 9.44,
+     "excessPct": -7.53,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-17",
+     "price": 5970.0,
+     "changePct": 3.83,
+     "indexPct": 0.9,
+     "excessPct": 2.93,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 5750.0,
+   "flagPriceDate": "2026-11-06",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 6790.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "대동기어(008830)",
@@ -70607,8 +71581,42 @@
     "이미누적38회부상"
    ],
    "theme": "로봇감속기/EV",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-11",
+     "price": 7230.0,
+     "changePct": 10.55,
+     "indexPct": 9.44,
+     "excessPct": 1.11,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-17",
+     "price": 6170.0,
+     "changePct": -5.66,
+     "indexPct": 0.9,
+     "excessPct": -6.56,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 6540.0,
+   "flagPriceDate": "2026-11-06",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2905.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "삼성전자(005930)",
@@ -70620,8 +71628,42 @@
     "서킷브레이커"
    ],
    "theme": "반도체",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-11",
+     "price": 208000.0,
+     "changePct": 7.49,
+     "indexPct": 6.24,
+     "excessPct": 1.25,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-17",
+     "price": 189800.0,
+     "changePct": -1.91,
+     "indexPct": -1.8,
+     "excessPct": -0.11,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 193500.0,
+   "flagPriceDate": "2026-11-06",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 177800.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "SK하이닉스(000660)",
@@ -70633,8 +71675,42 @@
     "서킷브레이커"
    ],
    "theme": "반도체",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-11",
+     "price": 1291000.0,
+     "changePct": 9.78,
+     "indexPct": 6.24,
+     "excessPct": 3.54,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-17",
+     "price": 1100000.0,
+     "changePct": -6.46,
+     "indexPct": -1.8,
+     "excessPct": -4.66,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 1176000.0,
+   "flagPriceDate": "2026-11-06",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1224000.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "파두(440110)",
@@ -70645,8 +71721,42 @@
     "AI반도체설계셀오프직격"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-11",
+     "price": 36850.0,
+     "changePct": 4.99,
+     "indexPct": 9.44,
+     "excessPct": -4.46,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-17",
+     "price": 32200.0,
+     "changePct": -8.26,
+     "indexPct": 0.9,
+     "excessPct": -9.16,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 35100.0,
+   "flagPriceDate": "2026-11-06",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 33600.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "자람테크놀로지(389020)",
@@ -70657,8 +71767,42 @@
     "AI반도체설계셀오프직격"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-11",
+     "price": 10140.0,
+     "changePct": 8.33,
+     "indexPct": 9.44,
+     "excessPct": -1.11,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-17",
+     "price": 9710.0,
+     "changePct": 3.74,
+     "indexPct": 0.9,
+     "excessPct": 2.84,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-06",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 9360.0,
+   "flagPriceDate": "2026-11-06",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 12590.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "파워넷(037030)",
@@ -70671,8 +71815,33 @@
     "선행포착"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-12",
+     "price": 2695.0,
+     "changePct": 8.67,
+     "indexPct": 9.01,
+     "excessPct": -0.34,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-18",
+     "price": 2595.0,
+     "changePct": 4.64,
+     "indexPct": 3.73,
+     "excessPct": 0.91,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 6,
    "convTier": "high",
    "convSignals": [
@@ -70680,7 +71849,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-07"
+   "convStampedAt": "2026-11-07",
+   "flagPrice": 2480.0,
+   "flagPriceDate": "2026-11-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2950.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "오리엔트정공(065500)",
@@ -70694,8 +71872,33 @@
     "선행Top3"
    ],
    "theme": "피지컬AI/로봇",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-12",
+     "price": 1770.0,
+     "changePct": 1.84,
+     "indexPct": 9.01,
+     "excessPct": -7.17,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-18",
+     "price": 1718.0,
+     "changePct": -1.15,
+     "indexPct": 3.73,
+     "excessPct": -4.88,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 9,
    "convTier": "high",
    "convSignals": [
@@ -70704,7 +71907,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-07"
+   "convStampedAt": "2026-11-07",
+   "flagPrice": 1738.0,
+   "flagPriceDate": "2026-11-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1812.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "아이엘(307180)",
@@ -70718,8 +71930,33 @@
     "선행Top3"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-12",
+     "price": 4470.0,
+     "changePct": 6.68,
+     "indexPct": 9.01,
+     "excessPct": -2.33,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-18",
+     "price": 4420.0,
+     "changePct": 5.49,
+     "indexPct": 3.73,
+     "excessPct": 1.76,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 6,
    "convTier": "high",
    "convSignals": [
@@ -70729,7 +71966,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-07"
+   "convStampedAt": "2026-11-07",
+   "flagPrice": 4190.0,
+   "flagPriceDate": "2026-11-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3995.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "에이텀(355690)",
@@ -70743,8 +71989,33 @@
     "선행Top3"
    ],
    "theme": "AI전력변환",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-12",
+     "price": 5850.0,
+     "changePct": 5.22,
+     "indexPct": 9.01,
+     "excessPct": -3.79,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-18",
+     "price": 5270.0,
+     "changePct": -5.22,
+     "indexPct": 3.73,
+     "excessPct": -8.95,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
@@ -70753,7 +72024,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-07"
+   "convStampedAt": "2026-11-07",
+   "flagPrice": 5560.0,
+   "flagPriceDate": "2026-11-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 5610.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "한진칼(180640)",
@@ -70765,8 +72045,42 @@
     "후발경고"
    ],
    "theme": "항공/지주",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-12",
+     "price": 198000.0,
+     "changePct": -8.33,
+     "indexPct": 6.45,
+     "excessPct": -14.79,
+     "verdict": "적중",
+     "index": "KOSPI",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-18",
+     "price": 222500.0,
+     "changePct": 3.01,
+     "indexPct": 0.97,
+     "excessPct": 2.04,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 216000.0,
+   "flagPriceDate": "2026-11-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 172800.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "제주항공(089590)",
@@ -70779,8 +72093,42 @@
     "후발경고"
    ],
    "theme": "항공",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-12",
+     "price": 7390.0,
+     "changePct": 5.72,
+     "indexPct": 6.45,
+     "excessPct": -0.73,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-18",
+     "price": 7650.0,
+     "changePct": 9.44,
+     "indexPct": 0.97,
+     "excessPct": 8.47,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 6990.0,
+   "flagPriceDate": "2026-11-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 10250.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "아이엘(307180)",
@@ -70795,8 +72143,33 @@
     "선행Top1"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-12",
+     "price": 4470.0,
+     "changePct": 6.68,
+     "indexPct": 9.01,
+     "excessPct": -2.33,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-18",
+     "price": 4420.0,
+     "changePct": 5.49,
+     "indexPct": 3.73,
+     "excessPct": 1.76,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 6,
    "convTier": "high",
    "convSignals": [
@@ -70806,7 +72179,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-09"
+   "convStampedAt": "2026-11-09",
+   "flagPrice": 4190.0,
+   "flagPriceDate": "2026-11-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3995.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "에이텀(355690)",
@@ -70820,8 +72202,33 @@
     "선행Top2"
    ],
    "theme": "AI전력/전력변환",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-12",
+     "price": 5850.0,
+     "changePct": 5.22,
+     "indexPct": 9.01,
+     "excessPct": -3.79,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-18",
+     "price": 5270.0,
+     "changePct": -5.22,
+     "indexPct": 3.73,
+     "excessPct": -8.95,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
@@ -70830,7 +72237,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-09"
+   "convStampedAt": "2026-11-09",
+   "flagPrice": 5560.0,
+   "flagPriceDate": "2026-11-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 5610.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "대동기어(008830)",
@@ -70843,8 +72259,42 @@
     "후발경고"
    ],
    "theme": "로봇감속기/EV",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-12",
+     "price": 6940.0,
+     "changePct": 12.85,
+     "indexPct": 9.01,
+     "excessPct": 3.84,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-18",
+     "price": 6050.0,
+     "changePct": -1.63,
+     "indexPct": 3.73,
+     "excessPct": -5.36,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-09",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 6150.0,
+   "flagPriceDate": "2026-11-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2905.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "MDS테크(086960)",
@@ -70856,8 +72306,33 @@
     "2026로보월드피지컬AI솔루션공개"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-16",
+     "price": 2065.0,
+     "changePct": 9.38,
+     "indexPct": -5.59,
+     "excessPct": 14.97,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-20",
+     "price": 1830.0,
+     "changePct": -3.07,
+     "indexPct": -8.43,
+     "excessPct": 5.36,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -70865,7 +72340,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-10"
+   "convStampedAt": "2026-11-10",
+   "flagPrice": 1888.0,
+   "flagPriceDate": "2026-11-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2210.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "나노실리칸첨단소재(286750)",
@@ -70877,15 +72361,49 @@
     "3일연속반복보도"
    ],
    "theme": "신소재/위조방지라벨",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-16",
+     "price": 2080.0,
+     "changePct": -9.96,
+     "indexPct": -5.59,
+     "excessPct": -4.36,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-20",
+     "price": 1991.0,
+     "changePct": -13.81,
+     "indexPct": -8.43,
+     "excessPct": -5.38,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-10"
+   "convStampedAt": "2026-11-10",
+   "flagPrice": 2310.0,
+   "flagPriceDate": "2026-11-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1202.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "NHN(181710)",
@@ -70897,8 +72415,42 @@
     "당일+29.87%이미반영"
    ],
    "theme": "AI클라우드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-16",
+     "price": 67500.0,
+     "changePct": -15.94,
+     "indexPct": -5.11,
+     "excessPct": -10.83,
+     "verdict": "적중",
+     "index": "KOSPI",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-20",
+     "price": 61200.0,
+     "changePct": -23.79,
+     "indexPct": -9.4,
+     "excessPct": -14.38,
+     "verdict": "적중",
+     "index": "KOSPI",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 80300.0,
+   "flagPriceDate": "2026-11-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 66000.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "한올바이오파마(009420)",
@@ -70911,8 +72463,42 @@
     "바이오열세테마"
    ],
    "theme": "바이오/의료(⚠️열세테마)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-16",
+     "price": 50400.0,
+     "changePct": 1.51,
+     "indexPct": -5.11,
+     "excessPct": 6.62,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-20",
+     "price": 53300.0,
+     "changePct": 7.35,
+     "indexPct": -9.4,
+     "excessPct": 16.75,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-11-11",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 49650.0,
+   "flagPriceDate": "2026-11-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 61800.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "코어위브(CRWV)",
@@ -70938,12 +72524,46 @@
     "아직주가·언급미반영"
    ],
    "theme": "AI안경/스마트글라스",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-18",
+     "price": 14350.0,
+     "changePct": -12.92,
+     "indexPct": -5.27,
+     "excessPct": -7.66,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-13",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-24",
+     "price": 14530.0,
+     "changePct": -11.83,
+     "indexPct": -4.83,
+     "excessPct": -7.0,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-13",
+     "rule": "v2"
+    }
+   ],
    "convScore": 0,
    "convTier": "low",
    "convSignals": [],
-   "convStampedAt": "2026-11-13"
+   "convStampedAt": "2026-11-13",
+   "flagPrice": 16480.0,
+   "flagPriceDate": "2026-11-13",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 16990.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "사피엔반도체(452430)",
@@ -70956,14 +72576,48 @@
     "아직주가·언급미반영"
    ],
    "theme": "AI안경/스마트글라스",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-18",
+     "price": 21750.0,
+     "changePct": -18.39,
+     "indexPct": -5.27,
+     "excessPct": -13.12,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-13",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-24",
+     "price": 23500.0,
+     "changePct": -11.82,
+     "indexPct": -4.83,
+     "excessPct": -6.99,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-13",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
     "승세테마"
    ],
-   "convStampedAt": "2026-11-13"
+   "convStampedAt": "2026-11-13",
+   "flagPrice": 26650.0,
+   "flagPriceDate": "2026-11-13",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 27000.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "파인텍(131760)",
@@ -70977,8 +72631,33 @@
     "아직주가미반영"
    ],
    "theme": "디스플레이소재",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-19",
+     "price": 795.0,
+     "changePct": -2.45,
+     "indexPct": 2.88,
+     "excessPct": -5.33,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-16",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-25",
+     "price": 742.0,
+     "changePct": -8.96,
+     "indexPct": -2.25,
+     "excessPct": -6.7,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-16",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -70986,7 +72665,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-14"
+   "convStampedAt": "2026-11-14",
+   "flagPrice": 815.0,
+   "flagPriceDate": "2026-11-16",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1118.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "엔비디아(NVDA)",
@@ -71012,14 +72700,48 @@
     "3일연속반복"
    ],
    "theme": "기타(산업용 부품)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-19",
+     "price": 3070.0,
+     "changePct": -0.32,
+     "indexPct": 2.88,
+     "excessPct": -3.2,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-16",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-25",
+     "price": 2940.0,
+     "changePct": -4.55,
+     "indexPct": -2.25,
+     "excessPct": -2.29,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-16",
+     "rule": "v2"
+    }
+   ],
    "convScore": 3,
    "convTier": "mid",
    "convSignals": [
     "반복포착"
    ],
-   "convStampedAt": "2026-11-15"
+   "convStampedAt": "2026-11-15",
+   "flagPrice": 3080.0,
+   "flagPriceDate": "2026-11-16",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3570.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "오리엔트정공(065500)",
@@ -71033,8 +72755,21 @@
     "아직주가미반영"
    ],
    "theme": "피지컬AI/로봇",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-19",
+     "price": 1662.0,
+     "changePct": -5.35,
+     "indexPct": 2.88,
+     "excessPct": -8.23,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-16",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71042,7 +72777,19 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-16"
+   "convStampedAt": "2026-11-16",
+   "flagPrice": 1756.0,
+   "flagPriceDate": "2026-11-16",
+   "scoreIssues": [
+    "no_trade_on_D+7"
+   ],
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1812.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "한울소재과학(091440)",
@@ -71055,8 +72802,33 @@
     "공시일무반응"
    ],
    "theme": "통신인프라(방산인접)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-19",
+     "price": 1693.0,
+     "changePct": -5.63,
+     "indexPct": 2.88,
+     "excessPct": -8.51,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-16",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-25",
+     "price": 1502.0,
+     "changePct": -16.28,
+     "indexPct": -2.25,
+     "excessPct": -14.02,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-16",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71064,7 +72836,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-16"
+   "convStampedAt": "2026-11-16",
+   "flagPrice": 1794.0,
+   "flagPriceDate": "2026-11-16",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1045.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "파인텍(131760)",
@@ -71077,8 +72858,33 @@
     "초소형시총74억"
    ],
    "theme": "디스플레이소재",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-19",
+     "price": 795.0,
+     "changePct": -2.45,
+     "indexPct": 2.88,
+     "excessPct": -5.33,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-16",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-25",
+     "price": 742.0,
+     "changePct": -8.96,
+     "indexPct": -2.25,
+     "excessPct": -6.7,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-16",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71086,7 +72892,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-16"
+   "convStampedAt": "2026-11-16",
+   "flagPrice": 815.0,
+   "flagPriceDate": "2026-11-16",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1118.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "세미파이브(490470)",
@@ -71099,8 +72914,42 @@
     "사상최대실적셀온패턴"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-19",
+     "price": 12850.0,
+     "changePct": 14.22,
+     "indexPct": 2.88,
+     "excessPct": 11.34,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-16",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-25",
+     "price": 10370.0,
+     "changePct": -7.82,
+     "indexPct": -2.25,
+     "excessPct": -5.57,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-16",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 11250.0,
+   "flagPriceDate": "2026-11-16",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 18440.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "씨메스로보틱스(475400)",
@@ -71113,8 +72962,42 @@
     "사상최대실적셀온패턴"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-19",
+     "price": 15230.0,
+     "changePct": 0.99,
+     "indexPct": 2.88,
+     "excessPct": -1.88,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-16",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-25",
+     "price": 17280.0,
+     "changePct": 14.59,
+     "indexPct": -2.25,
+     "excessPct": 16.84,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-16",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 15080.0,
+   "flagPriceDate": "2026-11-16",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 24550.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "엔비디아(NVDA)",
@@ -71141,8 +73024,33 @@
     "3Q영업손실91%축소"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-20",
+     "price": 3350.0,
+     "changePct": -5.23,
+     "indexPct": -0.67,
+     "excessPct": -4.56,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-26",
+     "price": 3325.0,
+     "changePct": -5.94,
+     "indexPct": 0.87,
+     "excessPct": -6.81,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71150,7 +73058,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-17"
+   "convStampedAt": "2026-11-17",
+   "flagPrice": 3535.0,
+   "flagPriceDate": "2026-11-17",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3750.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "아이엘(307180)",
@@ -71163,15 +73080,49 @@
     "7일공백후재점등"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-20",
+     "price": 4035.0,
+     "changePct": -6.27,
+     "indexPct": -0.67,
+     "excessPct": -5.6,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-26",
+     "price": 3845.0,
+     "changePct": -10.69,
+     "indexPct": 0.87,
+     "excessPct": -11.55,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "승세테마"
    ],
-   "convStampedAt": "2026-11-17"
+   "convStampedAt": "2026-11-17",
+   "flagPrice": 4305.0,
+   "flagPriceDate": "2026-11-17",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3995.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "한국피아이엠(448970)",
@@ -71204,8 +73155,33 @@
     "수주잔고1000억"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-20",
+     "price": 32700.0,
+     "changePct": -13.83,
+     "indexPct": -0.67,
+     "excessPct": -13.16,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-26",
+     "price": 30800.0,
+     "changePct": -18.84,
+     "indexPct": 0.87,
+     "excessPct": -19.71,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71213,7 +73189,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-17"
+   "convStampedAt": "2026-11-17",
+   "flagPrice": 37950.0,
+   "flagPriceDate": "2026-11-17",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 36600.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "세미파이브(490470)",
@@ -71225,8 +73210,33 @@
     "수주잔고역대최대"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-20",
+     "price": 10780.0,
+     "changePct": -20.21,
+     "indexPct": -0.67,
+     "excessPct": -19.53,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-26",
+     "price": 10640.0,
+     "changePct": -21.24,
+     "indexPct": 0.87,
+     "excessPct": -22.11,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71234,7 +73244,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-17"
+   "convStampedAt": "2026-11-17",
+   "flagPrice": 13510.0,
+   "flagPriceDate": "2026-11-17",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 18440.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "대동기어(008830)",
@@ -71246,8 +73265,33 @@
     "체어로봇감속기모듈개발완료"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-20",
+     "price": 5480.0,
+     "changePct": -11.18,
+     "indexPct": -0.67,
+     "excessPct": -10.51,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-26",
+     "price": 5450.0,
+     "changePct": -11.67,
+     "indexPct": 0.87,
+     "excessPct": -12.54,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71255,7 +73299,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-17"
+   "convStampedAt": "2026-11-17",
+   "flagPrice": 6170.0,
+   "flagPriceDate": "2026-11-17",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2905.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "나무가(190510)",
@@ -71267,8 +73320,42 @@
     "이미25.9%급등반영"
    ],
    "theme": "기타(이벤트성)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-20",
+     "price": 15030.0,
+     "changePct": -14.75,
+     "indexPct": -0.67,
+     "excessPct": -14.07,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-26",
+     "price": 17770.0,
+     "changePct": 0.79,
+     "indexPct": 0.87,
+     "excessPct": -0.08,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 17630.0,
+   "flagPriceDate": "2026-11-17",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 19550.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "세코닉스(053450)",
@@ -71280,8 +73367,42 @@
     "이미반영"
    ],
    "theme": "기타(이벤트성)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-20",
+     "price": 2705.0,
+     "changePct": -24.02,
+     "indexPct": -0.67,
+     "excessPct": -23.34,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-26",
+     "price": 2535.0,
+     "changePct": -28.79,
+     "indexPct": 0.87,
+     "excessPct": -29.66,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 3560.0,
+   "flagPriceDate": "2026-11-17",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3035.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "파인텍(131760)",
@@ -71294,8 +73415,33 @@
     "아직주가미반영"
    ],
    "theme": "디스플레이소재",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-23",
+     "price": 712.0,
+     "changePct": -7.89,
+     "indexPct": -4.13,
+     "excessPct": -3.76,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-27",
+     "price": 809.0,
+     "changePct": 4.66,
+     "indexPct": 6.97,
+     "excessPct": -2.31,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71303,7 +73449,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-17"
+   "convStampedAt": "2026-11-17",
+   "flagPrice": 773.0,
+   "flagPriceDate": "2026-11-18",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1118.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "한울소재과학(091440)",
@@ -71316,8 +73471,33 @@
     "공시후주가미반영"
    ],
    "theme": "통신인프라(방산인접)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-23",
+     "price": 1495.0,
+     "changePct": -9.28,
+     "indexPct": -4.13,
+     "excessPct": -5.16,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-27",
+     "price": 1590.0,
+     "changePct": -3.52,
+     "indexPct": 6.97,
+     "excessPct": -10.49,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71325,7 +73505,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-17"
+   "convStampedAt": "2026-11-17",
+   "flagPrice": 1648.0,
+   "flagPriceDate": "2026-11-18",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1045.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "세미파이브(490470)",
@@ -71337,8 +73526,42 @@
     "당일추격비권고"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-20",
+     "price": 10780.0,
+     "changePct": -20.21,
+     "indexPct": -0.67,
+     "excessPct": -19.53,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-26",
+     "price": 10640.0,
+     "changePct": -21.24,
+     "indexPct": 0.87,
+     "excessPct": -22.11,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 13510.0,
+   "flagPriceDate": "2026-11-17",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 18440.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "씨메스로보틱스(475400)",
@@ -71350,8 +73573,42 @@
     "당일추격비권고"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-20",
+     "price": 14170.0,
+     "changePct": -1.73,
+     "indexPct": -0.67,
+     "excessPct": -1.06,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-26",
+     "price": 18020.0,
+     "changePct": 24.97,
+     "indexPct": 0.87,
+     "excessPct": 24.1,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-17",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 14420.0,
+   "flagPriceDate": "2026-11-17",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 24550.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "에이텀(355690)",
@@ -71364,8 +73621,33 @@
     "베트남법인구조개편흑자전환추진"
    ],
    "theme": "AI전력변환",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-23",
+     "price": 4845.0,
+     "changePct": -8.06,
+     "indexPct": -4.13,
+     "excessPct": -3.94,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-27",
+     "price": 5280.0,
+     "changePct": 0.19,
+     "indexPct": 6.97,
+     "excessPct": -6.78,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
@@ -71374,7 +73656,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-18"
+   "convStampedAt": "2026-11-18",
+   "flagPrice": 5270.0,
+   "flagPriceDate": "2026-11-18",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 5610.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "M83(476080)",
@@ -71386,8 +73677,33 @@
     "5개월침묵후재점등"
    ],
    "theme": "AI데이터센터 인프라",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-23",
+     "price": 4615.0,
+     "changePct": -13.9,
+     "indexPct": -4.13,
+     "excessPct": -9.77,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-27",
+     "price": 5180.0,
+     "changePct": -3.36,
+     "indexPct": 6.97,
+     "excessPct": -10.33,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    }
+   ],
    "convScore": 1,
    "convTier": "low",
    "convSignals": [
@@ -71395,7 +73711,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-18"
+   "convStampedAt": "2026-11-18",
+   "flagPrice": 5360.0,
+   "flagPriceDate": "2026-11-18",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 5710.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "MDS스피어(009810)",
@@ -71408,15 +73733,49 @@
     "초소형주저인지도"
    ],
    "theme": "피지컬AI/방산SW보안",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-23",
+     "price": 1779.0,
+     "changePct": 1.77,
+     "indexPct": -7.08,
+     "excessPct": 8.86,
+     "verdict": "적중",
+     "index": "KOSPI",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-27",
+     "price": 1745.0,
+     "changePct": -0.17,
+     "indexPct": -2.99,
+     "excessPct": 2.82,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-18"
+   "convStampedAt": "2026-11-18",
+   "flagPrice": 1748.0,
+   "flagPriceDate": "2026-11-18",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1740.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "다이나믹솔루션(070120)",
@@ -71449,8 +73808,42 @@
     "추격비권고"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-23",
+     "price": 32600.0,
+     "changePct": -14.32,
+     "indexPct": -4.13,
+     "excessPct": -10.2,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-27",
+     "price": 32600.0,
+     "changePct": -14.32,
+     "indexPct": 6.97,
+     "excessPct": -21.29,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 38050.0,
+   "flagPriceDate": "2026-11-18",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 36600.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "대동기어(008830)",
@@ -71462,8 +73855,42 @@
     "다수매체동시보도"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-23",
+     "price": 5270.0,
+     "changePct": -12.89,
+     "indexPct": -4.13,
+     "excessPct": -8.76,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-27",
+     "price": 5890.0,
+     "changePct": -2.64,
+     "indexPct": 6.97,
+     "excessPct": -9.61,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 6050.0,
+   "flagPriceDate": "2026-11-18",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2905.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "세미파이브(490470)",
@@ -71475,8 +73902,42 @@
     "확산속도빨라선행구간지남"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-23",
+     "price": 11130.0,
+     "changePct": -18.46,
+     "indexPct": -4.13,
+     "excessPct": -14.33,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-27",
+     "price": 11720.0,
+     "changePct": -14.14,
+     "indexPct": 6.97,
+     "excessPct": -21.11,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 13650.0,
+   "flagPriceDate": "2026-11-18",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 18440.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "로보티즈(108490)",
@@ -71489,8 +73950,42 @@
     "이미전량반영"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-23",
+     "price": 249500.0,
+     "changePct": 3.1,
+     "indexPct": -4.13,
+     "excessPct": 7.23,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-27",
+     "price": 304000.0,
+     "changePct": 25.62,
+     "indexPct": 6.97,
+     "excessPct": 18.65,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 242000.0,
+   "flagPriceDate": "2026-11-18",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 269000.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "자람테크놀로지(389020)",
@@ -71502,15 +73997,49 @@
     "52주저점권테마내소외"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-24",
+     "price": 9200.0,
+     "changePct": -8.18,
+     "indexPct": -2.76,
+     "excessPct": -5.42,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-30",
+     "price": 10790.0,
+     "changePct": 7.68,
+     "indexPct": 7.56,
+     "excessPct": 0.13,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "승세테마"
    ],
-   "convStampedAt": "2026-11-18"
+   "convStampedAt": "2026-11-18",
+   "flagPrice": 10020.0,
+   "flagPriceDate": "2026-11-19",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 12590.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "아이엘(307180)",
@@ -71523,15 +74052,49 @@
     "주가거의무반응"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-24",
+     "price": 3930.0,
+     "changePct": -8.71,
+     "indexPct": -2.76,
+     "excessPct": -5.95,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-30",
+     "price": 4405.0,
+     "changePct": 2.32,
+     "indexPct": 7.56,
+     "excessPct": -5.23,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "승세테마"
    ],
-   "convStampedAt": "2026-11-18"
+   "convStampedAt": "2026-11-18",
+   "flagPrice": 4305.0,
+   "flagPriceDate": "2026-11-19",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3995.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "아이씨에이치(368600)",
@@ -71544,8 +74107,33 @@
     "CB오버행리스크주의"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-24",
+     "price": 3365.0,
+     "changePct": -5.34,
+     "indexPct": -2.76,
+     "excessPct": -2.58,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-30",
+     "price": 3825.0,
+     "changePct": 7.59,
+     "indexPct": 7.56,
+     "excessPct": 0.04,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71553,7 +74141,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-18"
+   "convStampedAt": "2026-11-18",
+   "flagPrice": 3555.0,
+   "flagPriceDate": "2026-11-19",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3750.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "에스비비테크(389500)",
@@ -71565,8 +74162,33 @@
     "고객사누적42억공급계약"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-23",
+     "price": 34950.0,
+     "changePct": -0.71,
+     "indexPct": -4.13,
+     "excessPct": 3.42,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-27",
+     "price": 38550.0,
+     "changePct": 9.52,
+     "indexPct": 6.97,
+     "excessPct": 2.55,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71574,7 +74196,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-18"
+   "convStampedAt": "2026-11-18",
+   "flagPrice": 35200.0,
+   "flagPriceDate": "2026-11-18",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 49000.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "버넥트(438700)",
@@ -71586,14 +74217,48 @@
     "산업용AI스마트글래스VisionX"
    ],
    "theme": "피지컬AI/XR",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-24",
+     "price": 1040.0,
+     "changePct": -8.29,
+     "indexPct": -2.76,
+     "excessPct": -5.52,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-30",
+     "price": 1101.0,
+     "changePct": -2.91,
+     "indexPct": 7.56,
+     "excessPct": -10.47,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    }
+   ],
    "convScore": 3,
    "convTier": "mid",
    "convSignals": [
     "반복포착"
    ],
-   "convStampedAt": "2026-11-18"
+   "convStampedAt": "2026-11-18",
+   "flagPrice": 1134.0,
+   "flagPriceDate": "2026-11-19",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1945.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "도우인시스(484120)",
@@ -71605,12 +74270,46 @@
     "3Q매출+127.8%흑자전환"
    ],
    "theme": "폴더블디스플레이부품",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-24",
+     "price": 14530.0,
+     "changePct": 1.68,
+     "indexPct": -2.76,
+     "excessPct": 4.44,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-30",
+     "price": 16600.0,
+     "changePct": 16.17,
+     "indexPct": 7.56,
+     "excessPct": 8.61,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    }
+   ],
    "convScore": 0,
    "convTier": "low",
    "convSignals": [],
-   "convStampedAt": "2026-11-18"
+   "convStampedAt": "2026-11-18",
+   "flagPrice": 14290.0,
+   "flagPriceDate": "2026-11-19",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 16990.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "파두(440110)",
@@ -71622,8 +74321,42 @@
     "고점대비약75%하락"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-23",
+     "price": 27850.0,
+     "changePct": -14.18,
+     "indexPct": -4.13,
+     "excessPct": -10.05,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-27",
+     "price": 29300.0,
+     "changePct": -9.71,
+     "indexPct": 6.97,
+     "excessPct": -16.67,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 32450.0,
+   "flagPriceDate": "2026-11-18",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 33600.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "한국피아이엠(448970)",
@@ -71648,8 +74381,42 @@
     "실적발표후차익실현"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-23",
+     "price": 14700.0,
+     "changePct": -3.86,
+     "indexPct": -4.13,
+     "excessPct": 0.27,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-27",
+     "price": 18620.0,
+     "changePct": 21.78,
+     "indexPct": 6.97,
+     "excessPct": 14.81,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-18",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 15290.0,
+   "flagPriceDate": "2026-11-18",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 24550.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "에이디테크놀로지(200710)",
@@ -71661,8 +74428,42 @@
     "수개월째반복스토리다수매체노출"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-24",
+     "price": 14740.0,
+     "changePct": -14.3,
+     "indexPct": -2.76,
+     "excessPct": -11.54,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-30",
+     "price": 16640.0,
+     "changePct": -3.26,
+     "indexPct": 7.56,
+     "excessPct": -10.81,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 17200.0,
+   "flagPriceDate": "2026-11-19",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 17870.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "삼성전기(009150)",
@@ -71674,8 +74475,42 @@
     "장초반7~8%대급등다수매체특징주보도"
    ],
    "theme": "AI데이터센터/반도체부품",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-24",
+     "price": 820000.0,
+     "changePct": -7.13,
+     "indexPct": -2.57,
+     "excessPct": -4.57,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-30",
+     "price": 914000.0,
+     "changePct": 3.51,
+     "indexPct": 1.62,
+     "excessPct": 1.89,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 883000.0,
+   "flagPriceDate": "2026-11-19",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 980000.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "아이크래프트(052460)",
@@ -71687,8 +74522,33 @@
     "전년매출101.26%규모확정계약"
    ],
    "theme": "AI전력/데이터센터",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-24",
+     "price": 5800.0,
+     "changePct": -9.66,
+     "indexPct": -2.76,
+     "excessPct": -6.89,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-30",
+     "price": 6970.0,
+     "changePct": 8.57,
+     "indexPct": 7.56,
+     "excessPct": 1.01,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    }
+   ],
    "convScore": 1,
    "convTier": "low",
    "convSignals": [
@@ -71696,7 +74556,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-19"
+   "convStampedAt": "2026-11-19",
+   "flagPrice": 6420.0,
+   "flagPriceDate": "2026-11-19",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 10140.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "위너스일렉(479960)",
@@ -71708,14 +74577,48 @@
     "로봇전략적투자"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-24",
+     "price": 4900.0,
+     "changePct": -2.39,
+     "indexPct": -2.76,
+     "excessPct": 0.37,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-30",
+     "price": 5160.0,
+     "changePct": 2.79,
+     "indexPct": 7.56,
+     "excessPct": -4.77,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
     "승세테마"
    ],
-   "convStampedAt": "2026-11-19"
+   "convStampedAt": "2026-11-19",
+   "flagPrice": 5020.0,
+   "flagPriceDate": "2026-11-19",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 5670.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "갤럭시아머니트리(094480)",
@@ -71727,14 +74630,48 @@
     "테마확산전"
    ],
    "theme": "스테이블코인/핀테크 결제",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-26",
+     "price": 4015.0,
+     "changePct": -0.5,
+     "indexPct": 3.19,
+     "excessPct": -3.68,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-23",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-02",
+     "price": 4565.0,
+     "changePct": 13.14,
+     "indexPct": 15.23,
+     "excessPct": -2.09,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-23",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-21"
+   "convStampedAt": "2026-11-21",
+   "flagPrice": 4035.0,
+   "flagPriceDate": "2026-11-23",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 5410.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "제주반도체(080220)",
@@ -71746,15 +74683,49 @@
     "2028년웨이퍼물량대비선제캐파확보"
    ],
    "theme": "AI전력/데이터센터(후공정)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-26",
+     "price": 46600.0,
+     "changePct": -6.99,
+     "indexPct": 3.19,
+     "excessPct": -10.17,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-23",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-02",
+     "price": 54500.0,
+     "changePct": 8.78,
+     "indexPct": 15.23,
+     "excessPct": -6.44,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-23",
+     "rule": "v2"
+    }
+   ],
    "convScore": -1,
    "convTier": "low",
    "convSignals": [
     "구체촉발재",
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-11-21"
+   "convStampedAt": "2026-11-21",
+   "flagPrice": 50100.0,
+   "flagPriceDate": "2026-11-23",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 53300.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "코리아써키트(007810)",
@@ -71766,8 +74737,42 @@
     "한달새43%급등다수매체보도"
    ],
    "theme": "AI데이터센터/반도체부품",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-24",
+     "price": 87400.0,
+     "changePct": -12.95,
+     "indexPct": -2.57,
+     "excessPct": -10.38,
+     "verdict": "적중",
+     "index": "KOSPI",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-11-30",
+     "price": 82500.0,
+     "changePct": -17.83,
+     "indexPct": 1.62,
+     "excessPct": -19.45,
+     "verdict": "적중",
+     "index": "KOSPI",
+     "baseDate": "2026-11-19",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 100400.0,
+   "flagPriceDate": "2026-11-19",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 75600.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "스튜디오드래곤(253450)",
@@ -71779,8 +74784,42 @@
     "2일연속상한가(이미반영)"
    ],
    "theme": "미디어/엔터(한한령해제)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-25",
+     "price": 33450.0,
+     "changePct": 9.31,
+     "indexPct": 0.77,
+     "excessPct": 8.55,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-20",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-01",
+     "price": 31200.0,
+     "changePct": 1.96,
+     "indexPct": 13.33,
+     "excessPct": -11.36,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-20",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 30600.0,
+   "flagPriceDate": "2026-11-20",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 28300.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "앤디포스(237880)",
@@ -71792,15 +74831,49 @@
     "신제품(ESS·데이터센터소재)"
    ],
    "theme": "AI전력/데이터센터",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-25",
+     "price": 10910.0,
+     "changePct": 6.75,
+     "indexPct": 0.77,
+     "excessPct": 5.98,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-20",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-01",
+     "price": 10840.0,
+     "changePct": 6.07,
+     "indexPct": 13.33,
+     "excessPct": -7.26,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-20",
+     "rule": "v2"
+    }
+   ],
    "convScore": -1,
    "convTier": "low",
    "convSignals": [
     "구체촉발재",
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-11-20"
+   "convStampedAt": "2026-11-20",
+   "flagPrice": 10220.0,
+   "flagPriceDate": "2026-11-20",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 10760.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "세미파이브(373170)",
@@ -71812,8 +74885,33 @@
     "구체촉발재"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-26",
+     "price": 1380.0,
+     "changePct": -4.17,
+     "indexPct": 3.19,
+     "excessPct": -7.35,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-23",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-02",
+     "price": 1419.0,
+     "changePct": -1.46,
+     "indexPct": 15.23,
+     "excessPct": -16.68,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-23",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71821,7 +74919,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-21"
+   "convStampedAt": "2026-11-21",
+   "flagPrice": 1440.0,
+   "flagPriceDate": "2026-11-23",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1432.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "이엠앤아이(481070)",
@@ -71833,8 +74940,33 @@
     "오늘신규공시"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-27",
+     "price": 11540.0,
+     "changePct": 43.35,
+     "indexPct": 6.47,
+     "excessPct": 36.88,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-24",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-03",
+     "price": 12530.0,
+     "changePct": 55.65,
+     "indexPct": 13.55,
+     "excessPct": 42.1,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-24",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71842,7 +74974,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-24"
+   "convStampedAt": "2026-11-24",
+   "flagPrice": 8050.0,
+   "flagPriceDate": "2026-11-24",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 11280.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "위너스일렉(479960)",
@@ -71854,8 +74995,42 @@
     "선점구간소멸판정"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-27",
+     "price": 4900.0,
+     "changePct": 0.0,
+     "indexPct": 6.47,
+     "excessPct": -6.47,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-24",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-03",
+     "price": 5280.0,
+     "changePct": 7.76,
+     "indexPct": 13.55,
+     "excessPct": -5.8,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-24",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 4900.0,
+   "flagPriceDate": "2026-11-24",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 5670.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "아이크래프트(052460)",
@@ -71868,8 +75043,33 @@
     "재포착"
    ],
    "theme": "AI전력/데이터센터",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-30",
+     "price": 6970.0,
+     "changePct": 17.14,
+     "indexPct": 13.2,
+     "excessPct": 3.94,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-04",
+     "price": 7220.0,
+     "changePct": 21.34,
+     "indexPct": 9.34,
+     "excessPct": 12.01,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
@@ -71877,7 +75077,16 @@
     "구체촉발재",
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-11-25"
+   "convStampedAt": "2026-11-25",
+   "flagPrice": 5950.0,
+   "flagPriceDate": "2026-11-25",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 10140.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "GRT(900290)",
@@ -71889,15 +75098,49 @@
     "오늘신규포착"
    ],
    "theme": "전자부품/MLCC 공급망",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-30",
+     "price": 2920.0,
+     "changePct": 17.51,
+     "indexPct": 13.2,
+     "excessPct": 4.3,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-04",
+     "price": 2820.0,
+     "changePct": 13.48,
+     "indexPct": 9.34,
+     "excessPct": 4.14,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-25"
+   "convStampedAt": "2026-11-25",
+   "flagPrice": 2485.0,
+   "flagPriceDate": "2026-11-25",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2880.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "세미파이브(373170)",
@@ -71910,8 +75153,33 @@
     "테마열세(hitRate14.9%)"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-30",
+     "price": 1423.0,
+     "changePct": 2.37,
+     "indexPct": 13.2,
+     "excessPct": -10.83,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-04",
+     "price": 1392.0,
+     "changePct": 0.14,
+     "indexPct": 9.34,
+     "excessPct": -9.19,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71919,7 +75187,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-25"
+   "convStampedAt": "2026-11-25",
+   "flagPrice": 1390.0,
+   "flagPriceDate": "2026-11-25",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1432.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "이엠앤아이(481070)",
@@ -71931,8 +75208,33 @@
     "누적16회반복(부상단계)"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-30",
+     "price": 11900.0,
+     "changePct": 43.37,
+     "indexPct": 13.2,
+     "excessPct": 30.17,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-04",
+     "price": 11470.0,
+     "changePct": 38.19,
+     "indexPct": 9.34,
+     "excessPct": 28.86,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -71940,7 +75242,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-25"
+   "convStampedAt": "2026-11-25",
+   "flagPrice": 8300.0,
+   "flagPriceDate": "2026-11-25",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 11280.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "삼성전자(005930)",
@@ -71952,8 +75263,42 @@
     "D+1재급락여진"
    ],
    "theme": "반도체(메모리)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-30",
+     "price": 191100.0,
+     "changePct": 14.5,
+     "indexPct": 11.15,
+     "excessPct": 3.35,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-04",
+     "price": 190900.0,
+     "changePct": 14.38,
+     "indexPct": 11.58,
+     "excessPct": 2.8,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 166900.0,
+   "flagPriceDate": "2026-11-25",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 177800.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "SK하이닉스(000660)",
@@ -71965,8 +75310,42 @@
     "D+1재급락여진"
    ],
    "theme": "반도체(메모리)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-30",
+     "price": 1249000.0,
+     "changePct": 23.18,
+     "indexPct": 11.15,
+     "excessPct": 12.03,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-04",
+     "price": 1268000.0,
+     "changePct": 25.05,
+     "indexPct": 11.58,
+     "excessPct": 13.47,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 1014000.0,
+   "flagPriceDate": "2026-11-25",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1224000.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "한미반도체(042700)",
@@ -71977,8 +75356,42 @@
     "11/24+9.75%이미반영"
    ],
    "theme": "반도체(HBM장비)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-30",
+     "price": 168400.0,
+     "changePct": 17.76,
+     "indexPct": 11.15,
+     "excessPct": 6.61,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-04",
+     "price": 170200.0,
+     "changePct": 19.02,
+     "indexPct": 11.58,
+     "excessPct": 7.44,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 143000.0,
+   "flagPriceDate": "2026-11-25",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 177400.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "현대오토에버(307950)",
@@ -71989,8 +75402,42 @@
     "로봇테마동반랠리상한가"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-30",
+     "price": 390500.0,
+     "changePct": 8.47,
+     "indexPct": 11.15,
+     "excessPct": -2.68,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-04",
+     "price": 382500.0,
+     "changePct": 6.25,
+     "indexPct": 11.58,
+     "excessPct": -5.33,
+     "verdict": "적중",
+     "index": "KOSPI",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 360000.0,
+   "flagPriceDate": "2026-11-25",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 418000.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "휴림로봇(090710)",
@@ -72001,8 +75448,42 @@
     "엔비디아훈풍+한화로보틱스계약상한가"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-30",
+     "price": 7360.0,
+     "changePct": -0.81,
+     "indexPct": 13.2,
+     "excessPct": -14.01,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-04",
+     "price": 6690.0,
+     "changePct": -9.84,
+     "indexPct": 9.34,
+     "excessPct": -19.18,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 7420.0,
+   "flagPriceDate": "2026-11-25",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 7190.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "KH바텍(060720)",
@@ -72013,8 +75494,42 @@
     "로봇테마동반랠리상한가"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-30",
+     "price": 16450.0,
+     "changePct": 26.83,
+     "indexPct": 13.2,
+     "excessPct": 13.63,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-04",
+     "price": 16190.0,
+     "changePct": 24.83,
+     "indexPct": 9.34,
+     "excessPct": 15.49,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 12970.0,
+   "flagPriceDate": "2026-11-25",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 16050.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "에스오에스랩(464080)",
@@ -72025,8 +75540,42 @@
     "북미라이다계약당일+19%이미반영"
    ],
    "theme": "피지컬AI/모빌리티",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-30",
+     "price": 8680.0,
+     "changePct": 18.1,
+     "indexPct": 13.2,
+     "excessPct": 4.89,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-04",
+     "price": 9150.0,
+     "changePct": 24.49,
+     "indexPct": 9.34,
+     "excessPct": 15.15,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 7350.0,
+   "flagPriceDate": "2026-11-25",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 9980.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "제주반도체(080220)",
@@ -72037,8 +75586,42 @@
     "11/24+6.53%이미반영"
    ],
    "theme": "AI전력/데이터센터(후공정)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-30",
+     "price": 56000.0,
+     "changePct": 23.76,
+     "indexPct": 13.2,
+     "excessPct": 10.55,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-04",
+     "price": 54300.0,
+     "changePct": 20.0,
+     "indexPct": 9.34,
+     "excessPct": 10.66,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 45250.0,
+   "flagPriceDate": "2026-11-25",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 53300.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "위너스일렉(479960)",
@@ -72049,8 +75632,42 @@
     "D+6누적7회선점구간소멸"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-11-30",
+     "price": 5160.0,
+     "changePct": 9.09,
+     "indexPct": 13.2,
+     "excessPct": -4.11,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-04",
+     "price": 5630.0,
+     "changePct": 19.03,
+     "indexPct": 9.34,
+     "excessPct": 9.69,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-25",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 4730.0,
+   "flagPriceDate": "2026-11-25",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 5670.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "다올투자증권(030210)",
@@ -72062,8 +75679,42 @@
     "이미반영후발"
    ],
    "theme": "경영권매각테마",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 3800.0,
+     "changePct": -0.26,
+     "indexPct": 12.17,
+     "excessPct": -12.43,
+     "verdict": "적중",
+     "index": "KOSPI",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 4385.0,
+     "changePct": 15.09,
+     "indexPct": 10.88,
+     "excessPct": 4.21,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 3810.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 4120.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "대성하이텍(129920)",
@@ -72075,8 +75726,42 @@
     "이미반영후발"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 10260.0,
+     "changePct": 63.12,
+     "indexPct": 11.59,
+     "excessPct": 51.52,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 11120.0,
+     "changePct": 76.79,
+     "indexPct": 7.86,
+     "excessPct": 68.93,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 6290.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 13000.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "로보티즈(108490)",
@@ -72088,8 +75773,42 @@
     "이미반영후발"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 304500.0,
+     "changePct": 6.84,
+     "indexPct": 11.59,
+     "excessPct": -4.75,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 270500.0,
+     "changePct": -5.09,
+     "indexPct": 7.86,
+     "excessPct": -12.95,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 285000.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 269000.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "레인보우로보틱스(277810)",
@@ -72101,8 +75820,42 @@
     "이미반영후발"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 589000.0,
+     "changePct": 22.45,
+     "indexPct": 11.59,
+     "excessPct": 10.86,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 522000.0,
+     "changePct": 8.52,
+     "indexPct": 7.86,
+     "excessPct": 0.66,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 481000.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 531000.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "에이디테크놀로지(200710)",
@@ -72114,8 +75867,42 @@
     "+7.67%이미반영"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 16860.0,
+     "changePct": 19.66,
+     "indexPct": 11.59,
+     "excessPct": 8.07,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 15920.0,
+     "changePct": 12.99,
+     "indexPct": 7.86,
+     "excessPct": 5.12,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 14090.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 17870.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "한국피아이엠(448970)",
@@ -72140,8 +75927,42 @@
     "11.17%급등후되돌림-4.37%"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 6070.0,
+     "changePct": 11.38,
+     "indexPct": 11.59,
+     "excessPct": -0.22,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 5440.0,
+     "changePct": -0.18,
+     "indexPct": 7.86,
+     "excessPct": -8.05,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 5450.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2905.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "유진로봇(056080)",
@@ -72153,8 +75974,42 @@
     "대주주248억블록딜리스크"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 10340.0,
+     "changePct": 14.51,
+     "indexPct": 11.59,
+     "excessPct": 2.92,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 9290.0,
+     "changePct": 2.88,
+     "indexPct": 7.86,
+     "excessPct": -4.98,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 9030.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 8560.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "아이씨에이치(368600)",
@@ -72166,8 +76021,33 @@
     "3Q영업손실91%축소"
    ],
    "theme": "ESS소재/로봇관절PU폼",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-01",
+     "price": 3865.0,
+     "changePct": 16.24,
+     "indexPct": 11.59,
+     "excessPct": 4.65,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-07",
+     "price": 3510.0,
+     "changePct": 5.56,
+     "indexPct": 7.86,
+     "excessPct": -2.3,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-26",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -72175,7 +76055,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-25"
+   "convStampedAt": "2026-11-25",
+   "flagPrice": 3325.0,
+   "flagPriceDate": "2026-11-26",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3750.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "유일로보틱스(077460)",
@@ -72207,15 +76096,49 @@
     "오늘신규포착"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-02",
+     "price": 17940.0,
+     "changePct": -0.61,
+     "indexPct": 3.27,
+     "excessPct": -3.88,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-27",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-08",
+     "price": 18490.0,
+     "changePct": 2.44,
+     "indexPct": 2.9,
+     "excessPct": -0.46,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-27",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-26"
+   "convStampedAt": "2026-11-26",
+   "flagPrice": 18050.0,
+   "flagPriceDate": "2026-11-27",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 19550.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "KH바텍(060720)",
@@ -72227,8 +76150,42 @@
     "이미급등후강세지속·후발진입주의"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-02",
+     "price": 16530.0,
+     "changePct": 18.92,
+     "indexPct": 3.27,
+     "excessPct": 15.65,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-27",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-08",
+     "price": 15690.0,
+     "changePct": 12.88,
+     "indexPct": 2.9,
+     "excessPct": 9.98,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-27",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 13900.0,
+   "flagPriceDate": "2026-11-27",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 16050.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "오픈엣지테크놀로지(394280)",
@@ -72241,15 +76198,49 @@
     "6개월간조용하다재점화"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 7130.0,
+     "changePct": 8.19,
+     "indexPct": 2.66,
+     "excessPct": 5.54,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 6800.0,
+     "changePct": 3.19,
+     "indexPct": -1.62,
+     "excessPct": 4.81,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "승세테마"
    ],
-   "convStampedAt": "2026-11-27"
+   "convStampedAt": "2026-11-27",
+   "flagPrice": 6590.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 8760.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "에스엠코어(007820)",
@@ -72262,15 +76253,49 @@
     "오늘신규포착"
    ],
    "theme": "반도체 공장 로봇팹 전환",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 3265.0,
+     "changePct": 6.18,
+     "indexPct": 2.66,
+     "excessPct": 3.52,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 3295.0,
+     "changePct": 7.15,
+     "indexPct": -1.62,
+     "excessPct": 8.77,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-28"
+   "convStampedAt": "2026-11-28",
+   "flagPrice": 3075.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3215.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "라온로보틱스(232680)",
@@ -72283,14 +76308,48 @@
     "오늘신규포착"
    ],
    "theme": "반도체 공장 로봇팹 전환",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 15880.0,
+     "changePct": 3.25,
+     "indexPct": 2.66,
+     "excessPct": 0.59,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 15230.0,
+     "changePct": -0.98,
+     "indexPct": -1.62,
+     "excessPct": 0.64,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
     "승세테마"
    ],
-   "convStampedAt": "2026-11-28"
+   "convStampedAt": "2026-11-28",
+   "flagPrice": 15380.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 14880.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "제닉스로보틱스(381620)",
@@ -72302,8 +76361,42 @@
     "이미반영완료후발위험"
    ],
    "theme": "반도체 공장 로봇팹 전환",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 7860.0,
+     "changePct": -3.56,
+     "indexPct": 2.66,
+     "excessPct": -6.22,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 7720.0,
+     "changePct": -5.28,
+     "indexPct": -1.62,
+     "excessPct": -3.66,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 8150.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 7140.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "넥사다이내믹스(351320)",
@@ -72316,8 +76409,33 @@
     "공시후주가무반응(buried-contract-rebound)"
    ],
    "theme": "AI서버/데이터센터",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 4105.0,
+     "changePct": -5.96,
+     "indexPct": 2.66,
+     "excessPct": -8.61,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 3880.0,
+     "changePct": -11.11,
+     "indexPct": -1.62,
+     "excessPct": -9.49,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
@@ -72326,7 +76444,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-28"
+   "convStampedAt": "2026-11-28",
+   "flagPrice": 4365.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 4100.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "대동기어(008830)",
@@ -72339,8 +76466,33 @@
     "구체공시없이조용히반복재확인"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 5980.0,
+     "changePct": -1.64,
+     "indexPct": 2.66,
+     "excessPct": -4.3,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 5300.0,
+     "changePct": -12.83,
+     "indexPct": -1.62,
+     "excessPct": -11.21,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -72348,7 +76500,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-28"
+   "convStampedAt": "2026-11-28",
+   "flagPrice": 6080.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2905.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "아이엘(307180)",
@@ -72361,8 +76522,33 @@
     "11/27+14.53%반응개시(선행→진행전환경계)"
    ],
    "theme": "로봇/피지컬AI",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 4410.0,
+     "changePct": 0.11,
+     "indexPct": 2.66,
+     "excessPct": -2.54,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 3985.0,
+     "changePct": -9.53,
+     "indexPct": -1.62,
+     "excessPct": -7.92,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -72370,7 +76556,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-28"
+   "convStampedAt": "2026-11-28",
+   "flagPrice": 4405.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3995.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "한국피아이엠(448970)",
@@ -72395,8 +76590,42 @@
     "개별신규공시없음(theme-first-only해당가능)"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 11420.0,
+     "changePct": 5.84,
+     "indexPct": 2.66,
+     "excessPct": 3.18,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 11190.0,
+     "changePct": 3.71,
+     "indexPct": -1.62,
+     "excessPct": 5.33,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 10790.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 12590.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "넥사다이내믹스(351320)",
@@ -72409,8 +76638,33 @@
     "74일째가격무반응"
    ],
    "theme": "AI서버/데이터센터 장비",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 4105.0,
+     "changePct": -5.96,
+     "indexPct": 2.66,
+     "excessPct": -8.61,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 3880.0,
+     "changePct": -11.11,
+     "indexPct": -1.62,
+     "excessPct": -9.49,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
@@ -72419,7 +76673,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-11-29"
+   "convStampedAt": "2026-11-29",
+   "flagPrice": 4365.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 4100.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "파두(440110)",
@@ -72432,8 +76695,33 @@
     "매출대비22%"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 36450.0,
+     "changePct": 5.96,
+     "indexPct": 2.66,
+     "excessPct": 3.3,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 31200.0,
+     "changePct": -9.3,
+     "indexPct": -1.62,
+     "excessPct": -7.68,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -72441,7 +76729,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-29"
+   "convStampedAt": "2026-11-29",
+   "flagPrice": 34400.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 33600.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "아이엘(307180)",
@@ -72454,8 +76751,42 @@
     "후발진입경고"
    ],
    "theme": "로봇/피지컬AI",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 4410.0,
+     "changePct": 0.11,
+     "indexPct": 2.66,
+     "excessPct": -2.54,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 3985.0,
+     "changePct": -9.53,
+     "indexPct": -1.62,
+     "excessPct": -7.92,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 4405.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3995.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "대동기어(008830)",
@@ -72468,8 +76799,42 @@
     "후발진입경고"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 5980.0,
+     "changePct": -1.64,
+     "indexPct": 2.66,
+     "excessPct": -4.3,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 5300.0,
+     "changePct": -12.83,
+     "indexPct": -1.62,
+     "excessPct": -11.21,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 6080.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2905.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "세미파이브(490470)",
@@ -72481,8 +76846,42 @@
     "후발진입경고"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 14490.0,
+     "changePct": 13.03,
+     "indexPct": 2.66,
+     "excessPct": 10.37,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 13770.0,
+     "changePct": 7.41,
+     "indexPct": -1.62,
+     "excessPct": 9.03,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 12820.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 18440.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "한국피아이엠(448970)",
@@ -72509,8 +76908,42 @@
     "후발진입경고"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 11420.0,
+     "changePct": 5.84,
+     "indexPct": 2.66,
+     "excessPct": 3.18,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 11190.0,
+     "changePct": 3.71,
+     "indexPct": -1.62,
+     "excessPct": 5.33,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 10790.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 12590.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "라온로보틱스(232680)",
@@ -72523,8 +76956,42 @@
     "후발진입경고"
    ],
    "theme": "반도체 공장 로봇팹 전환",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 15880.0,
+     "changePct": 3.25,
+     "indexPct": 2.66,
+     "excessPct": 0.59,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 15230.0,
+     "changePct": -0.98,
+     "indexPct": -1.62,
+     "excessPct": 0.64,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 15380.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 14880.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "제닉스로보틱스(381620)",
@@ -72537,8 +77004,42 @@
     "후발진입경고"
    ],
    "theme": "반도체 공장 로봇팹 전환",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 7860.0,
+     "changePct": -3.56,
+     "indexPct": 2.66,
+     "excessPct": -6.22,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 7720.0,
+     "changePct": -5.28,
+     "indexPct": -1.62,
+     "excessPct": -3.66,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 8150.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 7140.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "넥사다이내믹스(351320)",
@@ -72551,8 +77052,33 @@
     "매매정지후재개"
    ],
    "theme": "AI서버/데이터센터 장비",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 4105.0,
+     "changePct": -5.96,
+     "indexPct": 2.66,
+     "excessPct": -8.61,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 3880.0,
+     "changePct": -11.11,
+     "indexPct": -1.62,
+     "excessPct": -9.49,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
@@ -72560,7 +77086,16 @@
     "구체촉발재",
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-11-30"
+   "convStampedAt": "2026-11-30",
+   "flagPrice": 4365.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 4100.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "넥사다이내믹스(351320)",
@@ -72572,15 +77107,49 @@
     "buried-contract-rebound"
    ],
    "theme": "AI서버/데이터센터 장비",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 4105.0,
+     "changePct": -5.96,
+     "indexPct": 2.66,
+     "excessPct": -8.61,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 3880.0,
+     "changePct": -11.11,
+     "indexPct": -1.62,
+     "excessPct": -9.49,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
    "convScore": 0,
    "convTier": "low",
    "convSignals": [
     "반복포착",
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-11-30"
+   "convStampedAt": "2026-11-30",
+   "flagPrice": 4365.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 4100.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "GRT(900290)",
@@ -72592,15 +77161,49 @@
     "6일째무반응"
    ],
    "theme": "전자부품/MLCC 공급망",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 2940.0,
+     "changePct": 0.68,
+     "indexPct": 2.66,
+     "excessPct": -1.97,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 2740.0,
+     "changePct": -6.16,
+     "indexPct": -1.62,
+     "excessPct": -4.55,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-30"
+   "convStampedAt": "2026-11-30",
+   "flagPrice": 2920.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2880.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "GRT(900290)",
@@ -72612,15 +77215,49 @@
     "concrete-catalyst"
    ],
    "theme": "전자부품/MLCC 공급망",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 2940.0,
+     "changePct": 0.68,
+     "indexPct": 2.66,
+     "excessPct": -1.97,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 2740.0,
+     "changePct": -6.16,
+     "indexPct": -1.62,
+     "excessPct": -4.55,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-11-30"
+   "convStampedAt": "2026-11-30",
+   "flagPrice": 2920.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2880.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "파두(440110)",
@@ -72632,8 +77269,42 @@
     "253억신규계약후이미급등"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 36450.0,
+     "changePct": 5.96,
+     "indexPct": 2.66,
+     "excessPct": 3.3,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 31200.0,
+     "changePct": -9.3,
+     "indexPct": -1.62,
+     "excessPct": -7.68,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 34400.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 33600.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "아이엘(307180)",
@@ -72645,8 +77316,42 @@
     "목표가1만원리포트후추격경계"
    ],
    "theme": "로봇/피지컬AI",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-03",
+     "price": 4410.0,
+     "changePct": 0.11,
+     "indexPct": 2.66,
+     "excessPct": -2.54,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-09",
+     "price": 3985.0,
+     "changePct": -9.53,
+     "indexPct": -1.62,
+     "excessPct": -7.92,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-11-30",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 4405.0,
+   "flagPriceDate": "2026-11-30",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3995.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "인탑스(049070)",
@@ -72659,8 +77364,42 @@
     "이미반영후발"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-04",
+     "price": 17120.0,
+     "changePct": -8.25,
+     "indexPct": -2.78,
+     "excessPct": -5.47,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-10",
+     "price": 18840.0,
+     "changePct": 0.96,
+     "indexPct": 0.28,
+     "excessPct": 0.68,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 18660.0,
+   "flagPriceDate": "2026-12-01",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 17920.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "그래피(318060)",
@@ -72674,8 +77413,33 @@
     "아직미반영"
    ],
    "theme": "치과용 3D프린팅 소재 수출",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-04",
+     "price": 9090.0,
+     "changePct": -11.4,
+     "indexPct": -2.78,
+     "excessPct": -8.63,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-10",
+     "price": 9350.0,
+     "changePct": -8.87,
+     "indexPct": 0.28,
+     "excessPct": -9.15,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -72683,7 +77447,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-01"
+   "convStampedAt": "2026-12-01",
+   "flagPrice": 10260.0,
+   "flagPriceDate": "2026-12-01",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 11070.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "삼현(217660)",
@@ -72716,15 +77489,49 @@
     "기관커버리지확산전"
    ],
    "theme": "AI인프라/피지컬AI",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-04",
+     "price": 7090.0,
+     "changePct": -1.8,
+     "indexPct": -2.78,
+     "excessPct": 0.98,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-10",
+     "price": 7380.0,
+     "changePct": 2.22,
+     "indexPct": 0.28,
+     "excessPct": 1.93,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-01"
+   "convStampedAt": "2026-12-01",
+   "flagPrice": 7220.0,
+   "flagPriceDate": "2026-12-01",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 7710.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "씨이랩(189330)",
@@ -72736,8 +77543,33 @@
     "이틀째반복"
    ],
    "theme": "AI인프라/피지컬AI",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-04",
+     "price": 7090.0,
+     "changePct": -1.8,
+     "indexPct": -2.78,
+     "excessPct": 0.98,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-10",
+     "price": 7380.0,
+     "changePct": 2.22,
+     "indexPct": 0.28,
+     "excessPct": 1.93,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-01",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -72745,7 +77577,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-01"
+   "convStampedAt": "2026-12-01",
+   "flagPrice": 7220.0,
+   "flagPriceDate": "2026-12-01",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 7710.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "파두(440110)",
@@ -72757,8 +77598,42 @@
     "폭넓게보도"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-07",
+     "price": 32200.0,
+     "changePct": -3.01,
+     "indexPct": -3.4,
+     "excessPct": 0.39,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-11",
+     "price": 30500.0,
+     "changePct": -8.13,
+     "indexPct": -3.32,
+     "excessPct": -4.81,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 33200.0,
+   "flagPriceDate": "2026-12-02",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 33600.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "가온칩스(399720)",
@@ -72770,8 +77645,42 @@
     "이미반영"
    ],
    "theme": "AI반도체설계(팹리스/IP)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-07",
+     "price": 33650.0,
+     "changePct": -7.3,
+     "indexPct": -3.4,
+     "excessPct": -3.9,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-11",
+     "price": 34250.0,
+     "changePct": -5.65,
+     "indexPct": -3.32,
+     "excessPct": -2.33,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 36300.0,
+   "flagPriceDate": "2026-12-02",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 36600.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "우림피티에스(101170)",
@@ -72782,8 +77691,42 @@
     "보스턴다이내믹스공급11/28상한가이미반영"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-07",
+     "price": 8800.0,
+     "changePct": 1.62,
+     "indexPct": -3.4,
+     "excessPct": 5.02,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-11",
+     "price": 10060.0,
+     "changePct": 16.17,
+     "indexPct": -3.32,
+     "excessPct": 19.49,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 8660.0,
+   "flagPriceDate": "2026-12-02",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 9320.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "아이씨에이치(368600)",
@@ -72794,8 +77737,42 @@
     "이틀연속10%대급등이미반영"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-07",
+     "price": 3510.0,
+     "changePct": -6.4,
+     "indexPct": -3.4,
+     "excessPct": -3.0,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-11",
+     "price": 3930.0,
+     "changePct": 4.8,
+     "indexPct": -3.32,
+     "excessPct": 8.12,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 3750.0,
+   "flagPriceDate": "2026-12-02",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3750.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "한국피아이엠(448900)",
@@ -72807,8 +77784,42 @@
     "실적부진재료괴리"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-07",
+     "price": 56800.0,
+     "changePct": -6.58,
+     "indexPct": -3.4,
+     "excessPct": -3.17,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-11",
+     "price": 84500.0,
+     "changePct": 38.98,
+     "indexPct": -3.32,
+     "excessPct": 42.3,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 60800.0,
+   "flagPriceDate": "2026-12-02",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 88900.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "유일로보틱스(388720)",
@@ -72820,8 +77831,42 @@
     "섹터동반급등"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-07",
+     "price": 60800.0,
+     "changePct": -4.7,
+     "indexPct": -3.4,
+     "excessPct": -1.3,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-11",
+     "price": 64400.0,
+     "changePct": 0.94,
+     "indexPct": -3.32,
+     "excessPct": 4.26,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 63800.0,
+   "flagPriceDate": "2026-12-02",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 62300.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "유진로봇(056080)",
@@ -72833,8 +77878,42 @@
     "섹터동반급등"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-07",
+     "price": 9290.0,
+     "changePct": -4.03,
+     "indexPct": -3.4,
+     "excessPct": -0.62,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-11",
+     "price": 9580.0,
+     "changePct": -1.03,
+     "indexPct": -3.32,
+     "excessPct": 2.29,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-02",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 9680.0,
+   "flagPriceDate": "2026-12-02",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 8560.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "아이씨티케이",
@@ -72860,14 +77939,48 @@
     "가격반응+13.92%"
    ],
    "theme": "전력기기(AI데이터센터 전력망)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-08",
+     "price": 11530.0,
+     "changePct": -1.54,
+     "indexPct": -3.44,
+     "excessPct": 1.9,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-12-03",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-14",
+     "price": 10510.0,
+     "changePct": -10.25,
+     "indexPct": -7.01,
+     "excessPct": -3.23,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-12-03",
+     "rule": "v2"
+    }
+   ],
    "convScore": -3,
    "convTier": "low",
    "convSignals": [
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-12-02"
+   "convStampedAt": "2026-12-02",
+   "flagPrice": 11710.0,
+   "flagPriceDate": "2026-12-03",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 11030.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "KBI메탈(024840)",
@@ -72880,14 +77993,48 @@
     "상한가"
    ],
    "theme": "전력기기(AI데이터센터 전력망)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-08",
+     "price": 4705.0,
+     "changePct": -12.06,
+     "indexPct": -3.52,
+     "excessPct": -8.54,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-03",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-14",
+     "price": 4580.0,
+     "changePct": -14.39,
+     "indexPct": -2.9,
+     "excessPct": -11.49,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-03",
+     "rule": "v2"
+    }
+   ],
    "convScore": -3,
    "convTier": "low",
    "convSignals": [
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-12-02"
+   "convStampedAt": "2026-12-02",
+   "flagPrice": 5350.0,
+   "flagPriceDate": "2026-12-03",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 4485.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "계양전기(012200)",
@@ -72899,14 +78046,48 @@
     "3개월공백후재등장"
    ],
    "theme": "전력기기(AI데이터센터 전력망)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-08",
+     "price": 2965.0,
+     "changePct": -8.77,
+     "indexPct": -3.44,
+     "excessPct": -5.33,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-12-03",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-14",
+     "price": 3030.0,
+     "changePct": -6.77,
+     "indexPct": -7.01,
+     "excessPct": 0.24,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-12-03",
+     "rule": "v2"
+    }
+   ],
    "convScore": -3,
    "convTier": "low",
    "convSignals": [
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-12-02"
+   "convStampedAt": "2026-12-02",
+   "flagPrice": 3250.0,
+   "flagPriceDate": "2026-12-03",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3010.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "티엠씨(217590)",
@@ -72919,8 +78100,33 @@
     "3일째저빈도반복"
    ],
    "theme": "AI전력/데이터센터",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-10",
+     "price": 9340.0,
+     "changePct": -0.95,
+     "indexPct": 2.43,
+     "excessPct": -3.39,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-16",
+     "price": 9300.0,
+     "changePct": -1.38,
+     "indexPct": -3.53,
+     "excessPct": 2.15,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
@@ -72929,7 +78135,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-05"
+   "convStampedAt": "2026-12-05",
+   "flagPrice": 9430.0,
+   "flagPriceDate": "2026-12-07",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 9380.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "에이치케이(044780)",
@@ -72941,8 +78156,33 @@
     "수주확대재점등"
    ],
    "theme": "AI전력/데이터센터",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-10",
+     "price": 1258.0,
+     "changePct": 1.21,
+     "indexPct": 3.75,
+     "excessPct": -2.54,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-16",
+     "price": 1317.0,
+     "changePct": 5.95,
+     "indexPct": 3.57,
+     "excessPct": 2.38,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
@@ -72951,7 +78191,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-05"
+   "convStampedAt": "2026-12-05",
+   "flagPrice": 1243.0,
+   "flagPriceDate": "2026-12-07",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1374.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "머큐리(100590)",
@@ -72964,8 +78213,33 @@
     "영업익198%증가"
    ],
    "theme": "AI전력/데이터센터",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-10",
+     "price": 4735.0,
+     "changePct": -0.53,
+     "indexPct": 3.75,
+     "excessPct": -4.27,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-16",
+     "price": 4550.0,
+     "changePct": -4.41,
+     "indexPct": 3.57,
+     "excessPct": -7.98,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
@@ -72973,7 +78247,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-05"
+   "convStampedAt": "2026-12-05",
+   "flagPrice": 4760.0,
+   "flagPriceDate": "2026-12-07",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 4780.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "이엠앤아이",
@@ -73006,8 +78289,42 @@
     "CES모멘텀으로+27.2%이미반영"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-10",
+     "price": 12080.0,
+     "changePct": 8.63,
+     "indexPct": 3.75,
+     "excessPct": 4.88,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-16",
+     "price": 12270.0,
+     "changePct": 10.34,
+     "indexPct": 3.57,
+     "excessPct": 6.77,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 11120.0,
+   "flagPriceDate": "2026-12-07",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 13000.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "에이텀(355690)",
@@ -73019,8 +78336,42 @@
     "커버리지확산완료"
    ],
    "theme": "AI전력/전기차부품",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-10",
+     "price": 5940.0,
+     "changePct": 0.68,
+     "indexPct": 3.75,
+     "excessPct": -3.07,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-16",
+     "price": 5820.0,
+     "changePct": -1.36,
+     "indexPct": 3.57,
+     "excessPct": -4.93,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 5900.0,
+   "flagPriceDate": "2026-12-07",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 5610.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "코나아이(052400)",
@@ -73032,8 +78383,42 @@
     "단기과열"
    ],
    "theme": "지역화폐",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-10",
+     "price": 27200.0,
+     "changePct": -5.72,
+     "indexPct": 3.75,
+     "excessPct": -9.47,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-16",
+     "price": 35150.0,
+     "changePct": 21.84,
+     "indexPct": 3.57,
+     "excessPct": 18.27,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 28850.0,
+   "flagPriceDate": "2026-12-07",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 34800.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "이노시뮬레이션(274400)",
@@ -73046,8 +78431,33 @@
     "신규출몰"
    ],
    "theme": "방산/피지컬AI(⚠️방산 경계테마)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-10",
+     "price": 2590.0,
+     "changePct": 7.47,
+     "indexPct": 3.75,
+     "excessPct": 3.72,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-16",
+     "price": 2570.0,
+     "changePct": 6.64,
+     "indexPct": 3.57,
+     "excessPct": 3.07,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -73055,7 +78465,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-06"
+   "convStampedAt": "2026-12-06",
+   "flagPrice": 2410.0,
+   "flagPriceDate": "2026-12-07",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2595.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "엠플러스(259630)",
@@ -73068,8 +78487,33 @@
     "3주침묵후재점등"
    ],
    "theme": "방산·이차전지(⚠️이중 경계테마)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-10",
+     "price": 9060.0,
+     "changePct": 13.68,
+     "indexPct": 3.75,
+     "excessPct": 9.93,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-16",
+     "price": 8870.0,
+     "changePct": 11.29,
+     "indexPct": 3.57,
+     "excessPct": 7.72,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -73077,7 +78521,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-06"
+   "convStampedAt": "2026-12-06",
+   "flagPrice": 7970.0,
+   "flagPriceDate": "2026-12-07",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 8700.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "SKAI(357880)",
@@ -73089,8 +78542,33 @@
     "⚠️구체계약수치미확인(약신호)"
    ],
    "theme": "피지컬AI",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-10",
+     "price": 1203.0,
+     "changePct": 2.56,
+     "indexPct": 3.75,
+     "excessPct": -1.19,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-16",
+     "price": 1178.0,
+     "changePct": 0.43,
+     "indexPct": 3.57,
+     "excessPct": -3.14,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -73098,7 +78576,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-06"
+   "convStampedAt": "2026-12-06",
+   "flagPrice": 1173.0,
+   "flagPriceDate": "2026-12-07",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1164.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "스피어(347700)",
@@ -73111,8 +78598,33 @@
     "3주침묵후재점등"
    ],
    "theme": "우주/방산(⚠️경계테마)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-10",
+     "price": 24250.0,
+     "changePct": 7.3,
+     "indexPct": 3.75,
+     "excessPct": 3.55,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-16",
+     "price": 26100.0,
+     "changePct": 15.49,
+     "indexPct": 3.57,
+     "excessPct": 11.92,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -73120,7 +78632,16 @@
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-06"
+   "convStampedAt": "2026-12-06",
+   "flagPrice": 22600.0,
+   "flagPriceDate": "2026-12-07",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 27000.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "에스엠코어(007820)",
@@ -73133,15 +78654,49 @@
     "반복재확인"
    ],
    "theme": "반도체공장 로봇팹 전환",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-10",
+     "price": 3295.0,
+     "changePct": 6.12,
+     "indexPct": 3.75,
+     "excessPct": 2.37,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-16",
+     "price": 3255.0,
+     "changePct": 4.83,
+     "indexPct": 3.57,
+     "excessPct": 1.26,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-07",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "승세테마"
    ],
-   "convStampedAt": "2026-12-06"
+   "convStampedAt": "2026-12-06",
+   "flagPrice": 3105.0,
+   "flagPriceDate": "2026-12-07",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3215.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "삼성SDS(018260)",
@@ -73153,8 +78708,42 @@
     "이미반영"
    ],
    "theme": "양자내성암호(PQC)/보안",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-11",
+     "price": 279000.0,
+     "changePct": -0.53,
+     "indexPct": -4.96,
+     "excessPct": 4.42,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-12-08",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-17",
+     "price": 293500.0,
+     "changePct": 4.63,
+     "indexPct": -3.28,
+     "excessPct": 7.91,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-12-08",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 280500.0,
+   "flagPriceDate": "2026-12-08",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 286000.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "애드바이오텍(179530)",
@@ -73167,14 +78756,48 @@
     "조기포착"
    ],
    "theme": "K뷰티(중앙아시아)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-11",
+     "price": 810.0,
+     "changePct": -6.68,
+     "indexPct": -2.97,
+     "excessPct": -3.71,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-08",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-17",
+     "price": 910.0,
+     "changePct": 4.84,
+     "indexPct": 1.91,
+     "excessPct": 2.93,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-08",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-08"
+   "convStampedAt": "2026-12-08",
+   "flagPrice": 868.0,
+   "flagPriceDate": "2026-12-08",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 857.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "정원엔시스(045510)",
@@ -73187,15 +78810,49 @@
     "107일공백후재점등"
    ],
    "theme": "피지컬AI/AI인프라",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-11",
+     "price": 1092.0,
+     "changePct": 0.55,
+     "indexPct": -2.97,
+     "excessPct": 3.52,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-08",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-17",
+     "price": 1255.0,
+     "changePct": 15.56,
+     "indexPct": 1.91,
+     "excessPct": 13.65,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-08",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-08"
+   "convStampedAt": "2026-12-08",
+   "flagPrice": 1086.0,
+   "flagPriceDate": "2026-12-08",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1243.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "아이엘(307180)",
@@ -73208,15 +78865,49 @@
     "후발진입경고"
    ],
    "theme": "피지컬AI(조선업)",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-14",
+     "price": 4010.0,
+     "changePct": 0.63,
+     "indexPct": 1.32,
+     "excessPct": -0.69,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-18",
+     "price": 3995.0,
+     "changePct": 0.25,
+     "indexPct": 3.08,
+     "excessPct": -2.83,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
     "반복포착",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-08"
+   "convStampedAt": "2026-12-08",
+   "flagPrice": 3985.0,
+   "flagPriceDate": "2026-12-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3995.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "오브젠(417860)",
@@ -73227,15 +78918,49 @@
     "MS매니지드파트너선정"
    ],
    "theme": "AI서비스/시스템통합",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-14",
+     "price": 7530.0,
+     "changePct": -0.92,
+     "indexPct": 1.32,
+     "excessPct": -2.24,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-18",
+     "price": 7550.0,
+     "changePct": -0.66,
+     "indexPct": 3.08,
+     "excessPct": -3.73,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-09"
+   "convStampedAt": "2026-12-09",
+   "flagPrice": 7600.0,
+   "flagPriceDate": "2026-12-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 7550.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "벡트로보틱스(457600)",
@@ -73247,15 +78972,49 @@
     "이사선임추진"
    ],
    "theme": "AI플랫폼/초전도체",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-14",
+     "price": 2845.0,
+     "changePct": 5.37,
+     "indexPct": 1.32,
+     "excessPct": 4.05,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-18",
+     "price": 2840.0,
+     "changePct": 5.19,
+     "indexPct": 3.08,
+     "excessPct": 2.11,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-09"
+   "convStampedAt": "2026-12-09",
+   "flagPrice": 2700.0,
+   "flagPriceDate": "2026-12-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2840.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "다이나믹솔루션(290660)",
@@ -73267,8 +79026,33 @@
     "재점등"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-14",
+     "price": 1098.0,
+     "changePct": 8.07,
+     "indexPct": 1.32,
+     "excessPct": 6.75,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-18",
+     "price": 1066.0,
+     "changePct": 4.92,
+     "indexPct": 3.08,
+     "excessPct": 1.85,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -73276,7 +79060,16 @@
     "승세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-09"
+   "convStampedAt": "2026-12-09",
+   "flagPrice": 1016.0,
+   "flagPriceDate": "2026-12-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1066.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "티엠씨(217590)",
@@ -73288,8 +79081,33 @@
     "반복포착9회"
    ],
    "theme": "AI전력/데이터센터",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-14",
+     "price": 9180.0,
+     "changePct": 0.11,
+     "indexPct": -2.46,
+     "excessPct": 2.57,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-18",
+     "price": 9380.0,
+     "changePct": 2.29,
+     "indexPct": -2.1,
+     "excessPct": 4.39,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
@@ -73297,7 +79115,16 @@
     "구체촉발재",
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-12-09"
+   "convStampedAt": "2026-12-09",
+   "flagPrice": 9170.0,
+   "flagPriceDate": "2026-12-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 9380.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "정원엔시스(045510)",
@@ -73309,15 +79136,49 @@
     "매출턴어라운드438%"
    ],
    "theme": "AI인프라/피지컬AI",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-14",
+     "price": 1087.0,
+     "changePct": -0.55,
+     "indexPct": 1.32,
+     "excessPct": -1.87,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-18",
+     "price": 1243.0,
+     "changePct": 13.72,
+     "indexPct": 3.08,
+     "excessPct": 10.65,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 5,
    "convTier": "high",
    "convSignals": [
     "반복포착",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-09"
+   "convStampedAt": "2026-12-09",
+   "flagPrice": 1093.0,
+   "flagPriceDate": "2026-12-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1243.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "GRT(900290)",
@@ -73330,7 +79191,20 @@
    ],
    "theme": "반도체소재 공급망",
    "status": "pending",
-   "checks": [],
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-15",
+     "price": 2770.0,
+     "changePct": -1.42,
+     "indexPct": 0.92,
+     "excessPct": -2.34,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-10",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
@@ -73339,7 +79213,16 @@
     "⚠️열세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-09"
+   "convStampedAt": "2026-12-09",
+   "flagPrice": 2810.0,
+   "flagPriceDate": "2026-12-10",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2880.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "오브젠(417860)",
@@ -73350,15 +79233,49 @@
     "대형파트너인증"
    ],
    "theme": "AI서비스/시스템통합",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-14",
+     "price": 7530.0,
+     "changePct": -0.92,
+     "indexPct": 1.32,
+     "excessPct": -2.24,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-18",
+     "price": 7550.0,
+     "changePct": -0.66,
+     "indexPct": 3.08,
+     "excessPct": -3.73,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-09"
+   "convStampedAt": "2026-12-09",
+   "flagPrice": 7600.0,
+   "flagPriceDate": "2026-12-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 7550.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "티엠씨(217590)",
@@ -73370,8 +79287,33 @@
     "반복포착"
    ],
    "theme": "AI전력/데이터센터",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-14",
+     "price": 9180.0,
+     "changePct": 0.11,
+     "indexPct": -2.46,
+     "excessPct": 2.57,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-18",
+     "price": 9380.0,
+     "changePct": 2.29,
+     "indexPct": -2.1,
+     "excessPct": 4.39,
+     "verdict": "중립",
+     "index": "KOSPI",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
@@ -73379,7 +79321,16 @@
     "구체촉발재",
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-12-09"
+   "convStampedAt": "2026-12-09",
+   "flagPrice": 9170.0,
+   "flagPriceDate": "2026-12-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 9380.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "다이나믹솔루션(290660)",
@@ -73390,8 +79341,33 @@
     "M&A즉시매출편입"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
-   "checks": [],
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-14",
+     "price": 1098.0,
+     "changePct": 8.07,
+     "indexPct": 1.32,
+     "excessPct": 6.75,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-18",
+     "price": 1066.0,
+     "changePct": 4.92,
+     "indexPct": 3.08,
+     "excessPct": 1.85,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -73399,7 +79375,16 @@
     "승세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-09"
+   "convStampedAt": "2026-12-09",
+   "flagPrice": 1016.0,
+   "flagPriceDate": "2026-12-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1066.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "에이치케이(044780)",
@@ -73411,8 +79396,42 @@
     "후발위험"
    ],
    "theme": "반도체장비/완성차장비",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-14",
+     "price": 1297.0,
+     "changePct": 2.21,
+     "indexPct": 1.32,
+     "excessPct": 0.89,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-18",
+     "price": 1374.0,
+     "changePct": 8.27,
+     "indexPct": 3.08,
+     "excessPct": 5.2,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 1269.0,
+   "flagPriceDate": "2026-12-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1374.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "아이엘(307180)",
@@ -73424,8 +79443,42 @@
     "후발위험"
    ],
    "theme": "피지컬AI(조선업)",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-14",
+     "price": 4010.0,
+     "changePct": 0.63,
+     "indexPct": 1.32,
+     "excessPct": -0.69,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-18",
+     "price": 3995.0,
+     "changePct": 0.25,
+     "indexPct": 3.08,
+     "excessPct": -2.83,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 3985.0,
+   "flagPriceDate": "2026-12-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 3995.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "SKAI(357880)",
@@ -73437,8 +79490,42 @@
     "구체재료부재"
    ],
    "theme": "피지컬AI",
-   "status": "pending",
-   "checks": []
+   "status": "verified",
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-14",
+     "price": 1173.0,
+     "changePct": -1.92,
+     "indexPct": 1.32,
+     "excessPct": -3.24,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-18",
+     "price": 1164.0,
+     "changePct": -2.68,
+     "indexPct": 3.08,
+     "excessPct": -5.75,
+     "verdict": "적중",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-09",
+     "rule": "v2"
+    }
+   ],
+   "flagPrice": 1196.0,
+   "flagPriceDate": "2026-12-09",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 1164.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "아이텍(119830)",
@@ -73452,14 +79539,36 @@
    ],
    "theme": "첨단소재(FCCL)",
    "status": "pending",
-   "checks": [],
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-15",
+     "price": 5840.0,
+     "changePct": -0.51,
+     "indexPct": 0.92,
+     "excessPct": -1.43,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-10",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
     "구체촉발재",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-09"
+   "convStampedAt": "2026-12-09",
+   "flagPrice": 5870.0,
+   "flagPriceDate": "2026-12-10",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 4330.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "가온전선(000500)",
@@ -73473,7 +79582,20 @@
    ],
    "theme": "AI전력/데이터센터",
    "status": "pending",
-   "checks": [],
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-15",
+     "price": 233000.0,
+     "changePct": -11.74,
+     "indexPct": -6.37,
+     "excessPct": -5.37,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-12-10",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
@@ -73481,7 +79603,16 @@
     "구체촉발재",
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-12-09"
+   "convStampedAt": "2026-12-09",
+   "flagPrice": 264000.0,
+   "flagPriceDate": "2026-12-10",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 236500.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "로보티즈(108490)",
@@ -73496,7 +79627,20 @@
    ],
    "theme": "로봇/휴머노이드",
    "status": "pending",
-   "checks": [],
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-15",
+     "price": 289000.0,
+     "changePct": 1.4,
+     "indexPct": 0.92,
+     "excessPct": 0.48,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-10",
+     "rule": "v2"
+    }
+   ],
    "convScore": 7,
    "convTier": "high",
    "convSignals": [
@@ -73504,7 +79648,16 @@
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-12-09"
+   "convStampedAt": "2026-12-09",
+   "flagPrice": 285000.0,
+   "flagPriceDate": "2026-12-10",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 269000.0
+    }
+   ],
+   "finalVerdict": "중립"
   },
   {
    "name": "현대위아(011210)",
@@ -73519,14 +79672,36 @@
    ],
    "theme": "로봇/휴머노이드",
    "status": "pending",
-   "checks": [],
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-15",
+     "price": 51400.0,
+     "changePct": -0.96,
+     "indexPct": -6.37,
+     "excessPct": 5.41,
+     "verdict": "적중",
+     "index": "KOSPI",
+     "baseDate": "2026-12-10",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
     "승세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-10"
+   "convStampedAt": "2026-12-10",
+   "flagPrice": 51900.0,
+   "flagPriceDate": "2026-12-10",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 51500.0
+    }
+   ],
+   "finalVerdict": "적중"
   },
   {
    "name": "에스트래픽(234300)",
@@ -73540,13 +79715,35 @@
    ],
    "theme": "AI보안/인프라",
    "status": "pending",
-   "checks": [],
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-15",
+     "price": 2950.0,
+     "changePct": -4.38,
+     "indexPct": 0.92,
+     "excessPct": -5.29,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-10",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-10"
+   "convStampedAt": "2026-12-10",
+   "flagPrice": 3085.0,
+   "flagPriceDate": "2026-12-10",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2930.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "파버나인(177830)",
@@ -73559,14 +79756,36 @@
    ],
    "theme": "로봇/휴머노이드",
    "status": "pending",
-   "checks": [],
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-16",
+     "price": 2145.0,
+     "changePct": -2.72,
+     "indexPct": 3.48,
+     "excessPct": -6.2,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-11",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-12-10"
+   "convStampedAt": "2026-12-10",
+   "flagPrice": 2205.0,
+   "flagPriceDate": "2026-12-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2145.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "파버나인(177830)",
@@ -73580,14 +79799,36 @@
    ],
    "theme": "로봇/휴머노이드",
    "status": "pending",
-   "checks": [],
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-16",
+     "price": 2145.0,
+     "changePct": -2.72,
+     "indexPct": 3.48,
+     "excessPct": -6.2,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-11",
+     "rule": "v2"
+    }
+   ],
    "convScore": 4,
    "convTier": "mid",
    "convSignals": [
     "승세테마",
     "구체촉발재"
    ],
-   "convStampedAt": "2026-12-10"
+   "convStampedAt": "2026-12-10",
+   "flagPrice": 2205.0,
+   "flagPriceDate": "2026-12-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 2145.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "네오오토(212560)",
@@ -73600,13 +79841,35 @@
    ],
    "theme": "로봇/휴머노이드",
    "status": "pending",
-   "checks": [],
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-16",
+     "price": 14760.0,
+     "changePct": 2.86,
+     "indexPct": 3.48,
+     "excessPct": -0.62,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-11",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
     "승세테마"
    ],
-   "convStampedAt": "2026-12-10"
+   "convStampedAt": "2026-12-10",
+   "flagPrice": 14350.0,
+   "flagPriceDate": "2026-12-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 14200.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   },
   {
    "name": "네오오토(212560)",
@@ -73620,40 +79883,62 @@
    ],
    "theme": "로봇/휴머노이드",
    "status": "pending",
-   "checks": [],
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-16",
+     "price": 14760.0,
+     "changePct": 2.86,
+     "indexPct": 3.48,
+     "excessPct": -0.62,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-11",
+     "rule": "v2"
+    }
+   ],
    "convScore": 2,
    "convTier": "low",
    "convSignals": [
     "승세테마"
    ],
-   "convStampedAt": "2026-12-10"
+   "convStampedAt": "2026-12-10",
+   "flagPrice": 14350.0,
+   "flagPriceDate": "2026-12-11",
+   "priceLog": [
+    {
+     "date": "2026-12-18",
+     "price": 14200.0
+    }
+   ],
+   "finalVerdict": "빗나감"
   }
  ],
  "stats": {
-  "verified": 387,
-  "hit": 94,
-  "neutral": 129,
-  "miss": 164,
-  "hitRate": 24.3,
-  "avgD3ChangePct": 0.32,
-  "pending": 487,
-  "total": 874,
+  "verified": 573,
+  "hit": 131,
+  "neutral": 191,
+  "miss": 251,
+  "hitRate": 22.9,
+  "avgD3ChangePct": -0.12,
+  "pending": 305,
+  "total": 878,
   "byType": {
    "leading": {
-    "verified": 163,
-    "hit": 32,
-    "neutral": 41,
-    "miss": 90,
-    "hitRate": 19.6,
-    "avgD3ChangePct": -0.57
+    "verified": 229,
+    "hit": 41,
+    "neutral": 52,
+    "miss": 136,
+    "hitRate": 17.9,
+    "avgD3ChangePct": -0.76
    },
    "discovery": {
-    "verified": 100,
-    "hit": 21,
-    "neutral": 33,
-    "miss": 46,
-    "hitRate": 21.0,
-    "avgD3ChangePct": 1.87
+    "verified": 143,
+    "hit": 28,
+    "neutral": 42,
+    "miss": 73,
+    "hitRate": 19.6,
+    "avgD3ChangePct": 1.07
    }
   }
  }
