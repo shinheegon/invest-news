@@ -107,6 +107,14 @@ else
 fi
 
 PROMPT="$(cat "$PROJECT_DIR/prompt/briefing-prompt.md")"
+# 에이전트는 셸을 쓸 수 없어 환경변수를 읽지 못한다. 값을 지시문에 직접 적어 준다.
+run_context() {
+  printf '\n\n---\n## 이번 실행의 확정 값 (환경변수를 조회하지 말고 이 값을 그대로 쓴다)\n'
+  printf -- '- BRIEFING_DATE = %s\n- BRIEFING_SESSION = %s\n- COUNT_MODE = %s\n' "$DATE" "$SESSION" "$COUNT_MODE"
+  printf -- '- 브리핑 파일 경로는 반드시 briefings/%s-%s.md 이다. 다른 날짜·회차 파일을 만들거나 고치지 않는다.\n' "$DATE" "$SESSION"
+  printf -- '- 임시 파일(.new, .tmp, .bak 등)을 만들지 않는다. 허용된 출력 파일만 직접 쓴다.\n'
+  printf -- '- 이 실행은 자동 실행이다. CLAUDE.md의 memory.md 기록(write-back)은 건너뛴다. 질문하거나 승인을 기다리지 말고 끝까지 작성한다.\n'
+}
 echo "[$(ts)] START session=$SESSION date=$DATE count_mode=$COUNT_MODE" >> "$LOG"
 
 # 절전 복귀 직후일 수 있으니 네트워크부터 기다린다
@@ -140,7 +148,7 @@ RC=1
 for attempt in $(seq 1 "$MAX_ATTEMPTS"); do
   echo "[$(ts)] ATTEMPT $attempt/$MAX_ATTEMPTS (timeout ${ATTEMPT_TIMEOUT}s)" >> "$LOG"
   run_with_timeout "$ATTEMPT_TIMEOUT" \
-    claude -p "$PROMPT" \
+    claude -p "$PROMPT$(run_context)" \
       --permission-mode acceptEdits \
       --allowedTools "WebSearch,WebFetch,Read,Write,Edit" \
     >> "$LOG" 2>&1

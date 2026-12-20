@@ -45,16 +45,25 @@ jobs:
           # 구독 토큰 방식(claude setup-token) — 구독에 포함, 추가비용 0.
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           INPUT_SESSION: ${{ github.event.inputs.session }}
+          INPUT_SCHEDULE: ${{ github.event.schedule }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           TO_EMAIL: ${{ vars.TO_EMAIL || 'shinheegon@gmail.com' }}
         run: |
           chmod +x scripts/*.sh
           DATE="$(TZ=Asia/Seoul date +%F)"
           SESSION="$INPUT_SESSION"
+          HOUR="$(TZ=Asia/Seoul date +%H)"
           if [ "$SESSION" != "AM" ] && [ "$SESSION" != "PM" ]; then
-            HOUR="$(TZ=Asia/Seoul date +%H)"
-            if [ "$HOUR" -lt 12 ]; then SESSION="AM"; else SESSION="PM"; fi
+            # 예약 실행은 몇 시간씩 늦게 시작될 수 있다. 시작 시각이 아니라 예약표로 회차를 정한다.
+            if [ "$INPUT_SCHEDULE" = "5 22 * * *" ]; then
+              SESSION="AM"
+            elif [ "$INPUT_SCHEDULE" = "5 10 * * *" ]; then
+              SESSION="PM"
+              # 저녁 회차가 자정을 넘겨 시작되면 날짜는 전날이다.
+              if [ "$HOUR" -lt 12 ]; then DATE="$(TZ=Asia/Seoul date -d yesterday +%F)"; fi
+            elif [ "$HOUR" -lt 12 ]; then SESSION="AM"; else SESSION="PM"; fi
           fi
+          export BRIEFING_DATE="$DATE"
           echo "BRIEFING_DATE=$DATE" >> "$GITHUB_ENV"
           echo "BRIEFING_SESSION=$SESSION" >> "$GITHUB_ENV"
           bash scripts/ci-run.sh "$SESSION"
