@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-20T09:45:17+09:00",
+ "updatedAt": "2026-12-22T04:52:08+09:00",
  "note": "금리·인플레이션·달러환율 3대 축의 수준·추세와 통합 신호. 위기 플레이북(완화=금리인하 트리거)과 연결. 투자권유 아님.",
  "rates": {
-  "ust10y": 4.97,
-  "ust10yTrend": null,
-  "kr3y": 3.543,
+  "ust10y": 5.0,
+  "ust10yTrend": "상승",
+  "kr3y": 3.528,
   "kr3yTrend": "하락",
   "krBase": 3.25,
   "usBase": 4.0,
@@ -19,25 +19,21 @@
   "tracked": true
  },
  "fx": {
-  "usdkrw": 1338.1,
+  "usdkrw": 1332.4,
   "usdkrwTrend": "상승",
-  "dxy": 106.0,
-  "dxyTrend": null,
+  "dxy": 106.3,
+  "dxyTrend": "상승",
   "level": "안정권",
   "phase": "원화약세(위험회피)"
  },
  "gold": {
-  "value": 3713.0,
-  "trend": null,
-  "changePct": null,
+  "value": 3640.0,
+  "trend": "하락",
+  "changePct": -2.0,
   "tracked": true,
   "read": "안정/중립"
  },
- "staleAxes": [
-  "dxy",
-  "gold",
-  "ust10y"
- ],
+ "staleAxes": [],
  "signal": {
   "regime": "위험회피",
   "tilt": -1,

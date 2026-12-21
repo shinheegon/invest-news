@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-20T09:46:39+09:00",
- "asOf": "2026-12-20",
+ "updatedAt": "2026-12-22T04:52:43+09:00",
+ "asOf": "2026-12-22",
  "rule": {
   "base": "포착 이후 첫 거래 종가(오전 포착=포착일 종가, 오후·회차 미상·휴장일 포착=다음 거래일 종가)",
   "alignment": "종목과 비교 지수의 기준일·평가일을 동일하게 맞춤. 그날 거래가 없으면 채점하지 않음",
@@ -21,7 +21,7 @@
   "no_trade_on_D+7": "D+7 평가일에 거래 없음"
  },
  "summary": {
-  "total": 878,
+  "total": 881,
   "before": {
    "n": 573,
    "hit": 131,
@@ -46,8 +46,8 @@
    "no_trade_on_base": 13,
    "not_domestic": 7,
    "pre_capture_after_close": 177,
-   "date_mismatch": 12,
    "base_unmatched": 65,
+   "date_mismatch": 12,
    "pre_capture_prev_day": 47,
    "no_trade_on_D+7": 4,
    "no_trade_on_D+3": 3
@@ -62,12 +62,12 @@
     "avgExcessPct": -0.06
    },
    "D+7": {
-    "n": 782,
-    "hit": 228,
+    "n": 788,
+    "hit": 229,
     "neutral": 220,
-    "miss": 334,
-    "hitRate": 29.2,
-    "avgExcessPct": 0.35
+    "miss": 339,
+    "hitRate": 29.1,
+    "avgExcessPct": 0.29
    }
   },
   "afterByType": {
@@ -81,12 +81,12 @@
      "avgExcessPct": 0.03
     },
     "D+7": {
-     "n": 297,
+     "n": 298,
      "hit": 76,
      "neutral": 61,
-     "miss": 160,
-     "hitRate": 25.6,
-     "avgExcessPct": 0.51
+     "miss": 161,
+     "hitRate": 25.5,
+     "avgExcessPct": 0.48
     }
    },
    "discovery": {
@@ -99,12 +99,12 @@
      "avgExcessPct": 0.21
     },
     "D+7": {
-     "n": 192,
-     "hit": 49,
+     "n": 197,
+     "hit": 50,
      "neutral": 47,
-     "miss": 96,
-     "hitRate": 25.5,
-     "avgExcessPct": 1.16
+     "miss": 100,
+     "hitRate": 25.4,
+     "avgExcessPct": 0.97
     }
    },
    "warning": {
@@ -127,7 +127,7 @@
    }
   },
   "scored": 794,
-  "pending": 3,
+  "pending": 6,
   "unscorable": 81,
   "d3VerdictFlips": {
    "same": 259,
@@ -1225,11 +1225,11 @@
  ],
  "cases": [
   {
-   "id": "2026-12-20|leading|에이치케이(044780)",
-   "name": "에이치케이(044780)",
+   "id": "2026-12-22|leading|제이엔비(452160)",
+   "name": "제이엔비(452160)",
    "type": "leading",
-   "theme": "반도체후공정/레이저가공",
-   "flagDate": "2026-12-20",
+   "theme": "반도체소재/장비",
+   "flagDate": "2026-12-22",
    "session": "AM",
    "legacy": {
     "flagPrice": null,
@@ -1241,6 +1241,90 @@
     "baseDate": null,
     "basePrice": null,
     "indexBase": null,
+    "issues": [],
+    "checks": {},
+    "pending": [
+     "D+3",
+     "D+7"
+    ],
+    "index": "KOSDAQ"
+   },
+   "issues": [],
+   "final": false
+  },
+  {
+   "id": "2026-12-22|discovery|DI동일(001530)",
+   "name": "DI동일(001530)",
+   "type": "discovery",
+   "theme": "로봇/휴머노이드",
+   "flagDate": "2026-12-22",
+   "session": "AM",
+   "legacy": {
+    "flagPrice": null,
+    "checks": {},
+    "issues": [],
+    "valid": false
+   },
+   "v2": {
+    "baseDate": null,
+    "basePrice": null,
+    "indexBase": null,
+    "issues": [],
+    "checks": {},
+    "pending": [
+     "D+3",
+     "D+7"
+    ],
+    "index": "KOSPI"
+   },
+   "issues": [],
+   "final": false
+  },
+  {
+   "id": "2026-12-22|warning|현대차(005380)",
+   "name": "현대차(005380)",
+   "type": "warning",
+   "theme": "로봇/휴머노이드",
+   "flagDate": "2026-12-22",
+   "session": "AM",
+   "legacy": {
+    "flagPrice": null,
+    "checks": {},
+    "issues": [],
+    "valid": false
+   },
+   "v2": {
+    "baseDate": null,
+    "basePrice": null,
+    "indexBase": null,
+    "issues": [],
+    "checks": {},
+    "pending": [
+     "D+3",
+     "D+7"
+    ],
+    "index": "KOSPI"
+   },
+   "issues": [],
+   "final": false
+  },
+  {
+   "id": "2026-12-20|leading|에이치케이(044780)",
+   "name": "에이치케이(044780)",
+   "type": "leading",
+   "theme": "반도체후공정/레이저가공",
+   "flagDate": "2026-12-20",
+   "session": "AM",
+   "legacy": {
+    "flagPrice": 1409.0,
+    "checks": {},
+    "issues": [],
+    "valid": false
+   },
+   "v2": {
+    "baseDate": "2026-12-21",
+    "basePrice": 1409.0,
+    "indexBase": 759.19,
     "issues": [],
     "checks": {},
     "pending": [
@@ -1260,15 +1344,15 @@
    "flagDate": "2026-12-20",
    "session": "AM",
    "legacy": {
-    "flagPrice": null,
+    "flagPrice": 2280.0,
     "checks": {},
     "issues": [],
     "valid": false
    },
    "v2": {
-    "baseDate": null,
-    "basePrice": null,
-    "indexBase": null,
+    "baseDate": "2026-12-21",
+    "basePrice": 2280.0,
+    "indexBase": 759.19,
     "issues": [],
     "checks": {},
     "pending": [
@@ -1288,15 +1372,15 @@
    "flagDate": "2026-12-20",
    "session": "AM",
    "legacy": {
-    "flagPrice": null,
+    "flagPrice": 2640.0,
     "checks": {},
     "issues": [],
     "valid": false
    },
    "v2": {
-    "baseDate": null,
-    "basePrice": null,
-    "indexBase": null,
+    "baseDate": "2026-12-21",
+    "basePrice": 2640.0,
+    "indexBase": 5290.34,
     "issues": [],
     "checks": {},
     "pending": [
@@ -42597,6 +42681,14 @@
       "indexPct": 0.92,
       "excessPct": -2.34,
       "verdict": "빗나감"
+     },
+     "D+7": {
+      "date": "2026-12-21",
+      "price": 2860.0,
+      "changePct": 1.78,
+      "indexPct": 3.46,
+      "excessPct": -1.68,
+      "verdict": "빗나감"
      }
     },
     "issues": [],
@@ -42615,15 +42707,21 @@
       "indexPct": 0.92,
       "excessPct": -2.34,
       "verdict": "빗나감"
+     },
+     "D+7": {
+      "date": "2026-12-21",
+      "price": 2860.0,
+      "changePct": 1.78,
+      "indexPct": 3.46,
+      "excessPct": -1.68,
+      "verdict": "빗나감"
      }
     },
-    "pending": [
-     "D+7"
-    ],
+    "pending": [],
     "index": "KOSDAQ"
    },
    "issues": [],
-   "final": false
+   "final": true
   },
   {
    "id": "2026-12-09|leading|오브젠(417860)",
@@ -42894,6 +42992,14 @@
       "indexPct": 0.92,
       "excessPct": -1.43,
       "verdict": "빗나감"
+     },
+     "D+7": {
+      "date": "2026-12-21",
+      "price": 4785.0,
+      "changePct": -18.48,
+      "indexPct": 3.46,
+      "excessPct": -21.95,
+      "verdict": "빗나감"
      }
     },
     "issues": [],
@@ -42912,15 +43018,21 @@
       "indexPct": 0.92,
       "excessPct": -1.43,
       "verdict": "빗나감"
+     },
+     "D+7": {
+      "date": "2026-12-21",
+      "price": 4785.0,
+      "changePct": -18.48,
+      "indexPct": 3.46,
+      "excessPct": -21.95,
+      "verdict": "빗나감"
      }
     },
-    "pending": [
-     "D+7"
-    ],
+    "pending": [],
     "index": "KOSDAQ"
    },
    "issues": [],
-   "final": false
+   "final": true
   },
   {
    "id": "2026-12-09|discovery|가온전선(000500)",
@@ -42938,6 +43050,14 @@
       "changePct": -11.74,
       "indexPct": -6.37,
       "excessPct": -5.37,
+      "verdict": "빗나감"
+     },
+     "D+7": {
+      "date": "2026-12-21",
+      "price": 239000.0,
+      "changePct": -9.47,
+      "indexPct": -1.14,
+      "excessPct": -8.33,
       "verdict": "빗나감"
      }
     },
@@ -42957,15 +43077,21 @@
       "indexPct": -6.37,
       "excessPct": -5.37,
       "verdict": "빗나감"
+     },
+     "D+7": {
+      "date": "2026-12-21",
+      "price": 239000.0,
+      "changePct": -9.47,
+      "indexPct": -1.14,
+      "excessPct": -8.33,
+      "verdict": "빗나감"
      }
     },
-    "pending": [
-     "D+7"
-    ],
+    "pending": [],
     "index": "KOSPI"
    },
    "issues": [],
-   "final": false
+   "final": true
   },
   {
    "id": "2026-12-09|discovery|로보티즈(108490)",
@@ -42984,6 +43110,14 @@
       "indexPct": 0.92,
       "excessPct": 0.48,
       "verdict": "중립"
+     },
+     "D+7": {
+      "date": "2026-12-21",
+      "price": 275000.0,
+      "changePct": -3.51,
+      "indexPct": 3.46,
+      "excessPct": -6.97,
+      "verdict": "빗나감"
      }
     },
     "issues": [],
@@ -43002,15 +43136,21 @@
       "indexPct": 0.92,
       "excessPct": 0.48,
       "verdict": "중립"
+     },
+     "D+7": {
+      "date": "2026-12-21",
+      "price": 275000.0,
+      "changePct": -3.51,
+      "indexPct": 3.46,
+      "excessPct": -6.97,
+      "verdict": "빗나감"
      }
     },
-    "pending": [
-     "D+7"
-    ],
+    "pending": [],
     "index": "KOSDAQ"
    },
    "issues": [],
-   "final": false
+   "final": true
   },
   {
    "id": "2026-12-10|discovery|현대위아(011210)",
@@ -43028,6 +43168,14 @@
       "changePct": -0.96,
       "indexPct": -6.37,
       "excessPct": 5.41,
+      "verdict": "적중"
+     },
+     "D+7": {
+      "date": "2026-12-21",
+      "price": 54600.0,
+      "changePct": 5.2,
+      "indexPct": -1.14,
+      "excessPct": 6.34,
       "verdict": "적중"
      }
     },
@@ -43047,15 +43195,21 @@
       "indexPct": -6.37,
       "excessPct": 5.41,
       "verdict": "적중"
+     },
+     "D+7": {
+      "date": "2026-12-21",
+      "price": 54600.0,
+      "changePct": 5.2,
+      "indexPct": -1.14,
+      "excessPct": 6.34,
+      "verdict": "적중"
      }
     },
-    "pending": [
-     "D+7"
-    ],
+    "pending": [],
     "index": "KOSPI"
    },
    "issues": [],
-   "final": false
+   "final": true
   },
   {
    "id": "2026-12-10|leading|에스트래픽(234300)",
@@ -43073,6 +43227,14 @@
       "changePct": -4.38,
       "indexPct": 0.92,
       "excessPct": -5.29,
+      "verdict": "빗나감"
+     },
+     "D+7": {
+      "date": "2026-12-21",
+      "price": 2950.0,
+      "changePct": -4.38,
+      "indexPct": 3.46,
+      "excessPct": -7.84,
       "verdict": "빗나감"
      }
     },
@@ -43092,15 +43254,21 @@
       "indexPct": 0.92,
       "excessPct": -5.29,
       "verdict": "빗나감"
+     },
+     "D+7": {
+      "date": "2026-12-21",
+      "price": 2950.0,
+      "changePct": -4.38,
+      "indexPct": 3.46,
+      "excessPct": -7.84,
+      "verdict": "빗나감"
      }
     },
-    "pending": [
-     "D+7"
-    ],
+    "pending": [],
     "index": "KOSDAQ"
    },
    "issues": [],
-   "final": false
+   "final": true
   },
   {
    "id": "2026-12-10|discovery|파버나인(177830)",

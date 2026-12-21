@@ -1,1202 +1,3 @@
-{"date": "2026-11-21", "title": "\"'7만전자·20만닉스' 갈 수밖에 없다\"…전문가의 섬뜩한 경고", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "\"12월에 끝날 줄 알았는데\"…JP모건, 美 금리 3연속 인상 전망", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "\"1만피 되면 매도하려고 했는데 결혼도 미룰 판\"…전 국민 '비명'", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "\"1인 가구 최저주거면적 14㎡→최대 21㎡로 확대해야\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "\"2억7000만원이 1억 됐다\"…버티다 지친 삼전닉스 개미들", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "\"4인 가족 모임에 100만원\"…연말 앞두고 초고가 뷔페 '불티' [권용훈의 트렌드워치]", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "\"6월 꿈같다, 구조대 오긴 하나요\"…5000선 또 무너진 코스피에 '한숨' [개미의 세계]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "\"8만전자 찍는데 우리는\" 개미 속 태우는 현대차…증권가 엇갈린 시선", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"AI가 일자리 뺏으면 집값 반토막?\"…'30년 주담대'의 섬뜩한 경고", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "\"Open AI와 제휴로 카카오 레벨업 기대\"…장 초반 3%대 강세", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"SK텔레콤, 앤스로픽 지분가치 5조원…주가엔 44%만 반영\"", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "\"美 주식, 다음주엔 팔고 10월에 사라\"…계절적 약세 맞을까[오미주]", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"겨울철 산재 없도록\"…노동장관, 서대문구 공사현장 불시 방문", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "\"결혼식장 64%, 계약 이후 최소보증인원 낮출 수 없어\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "\"기름값 2~3주 지나야 1원 정도 싸져\"...27주간 하락에도 1800원대", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "\"내 수강생은 5억에 샀는데\"…전민기, 27억 찍은 '마래푸' 놓치고 후회 막심", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "\"담보 AI칩 우주로 보내지 마\"…머스크 우주 데이터센터에 제동", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "\"대치동 몸테크, 이제 끝나나\"…AI 커닝 사태가 흔든 '학군지 집값'의 미래", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "\"돈 싸들고 줄 서더니\"…4개월 만에 75% 증발 '줄도산 공포' [차이나 워치]", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "\"로봇 수술 늘수록 의사 실력 저하\"…과학자가 말하는 AI 시대 생존법", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "\"마통 1억 되죠?\" 회계사 합격증 내밀어도…2000만원도 못 받고 당혹", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"명품이랑 똑같네\" 입소문 나더니…2030 꽂힌 'OO맛' 쇼핑", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "\"믿었던 AI마저\"…기술주 투매에 나스닥 5% 급락 [뉴욕증시 브리핑]", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "\"믿을 건 金뿐이라더니\" 와르르…최악의 상황에 '비명'", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "\"반도체 꺾이면 동탄도 흔들\"…전문가가 짚은 경기 남부 집값의 위험 변수", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "\"반도체 호황에도 파급 미미…10억원당 취업유발 2.4명\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "\"배당 9%에도 모멘텀 없다\"…증권사 증권업 '중립' 하향", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "\"배보다 배꼽이 더 클 판\"…서학개미 200만원 벌고 '날벼락' [고정삼의 절세GPT]", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "\"본격 폭락 아직 시작 안 했다\"…'7만전자·20만닉스' 제시한 애널리스트의 경고", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "\"부채 72억·임금체불까지\"…전주 부실 시내버스 업체 도마 위", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "\"불안과 조급함이 문제\"…파산 전문 변호사가 지적한 '빚더미'의 원인", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "\"삼성역 연결 언제?\"…국민연금, GTX-A 인프라투자 '발동동'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"삼전 7% 폭락보다 무서운 45조\"…외국인은 왜 한국 주식을 버리나 [머니 시그널]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "\"삼전 나만 없어\" 포모에 울상이라면…\"덜 오른 이것 사라\" 전문가 조언", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"설악산 호텔 손님 절반이 외국인\"…한국 여행 지도가 바뀐다 [권용훈의 트렌드워치]", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "\"수요 넘치고 부르는 게 값\"…현대글로비스, 車운반선 초호황 올라탄다", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "\"술에서 바다 맛이?\"…한국서 유독 잘 팔린다는 '이 술' [현장+]", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "\"스톤테리어 감성을 그대로\"..KCC글라스 홈씨씨 '숲 강마루 스톤'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"스페이스X 5G 기지국, 삼전 공급망 수혜 기대\"", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "\"씹고 뜯고 맛보고~ '이가탄' 상장\"...꽁꽁 언 IPO 시장 녹일까", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"아침밥·간식으로 초코파이\"…슈퍼마켓 먼지 닦으며 쌓은 정, 통했다[르포]", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"안주하면 바로 적자…포드·닛산 실패에서 배워라\"", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "\"앤트로픽 투자했는데 왜 이래\"…8% 폭락한 SKT의 미스터리", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "\"앤트로픽 흥행도 못 막네\"…亞 증시, AI 거품 공포에 '검은 금요일'", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "\"앤트로픽, 제2의 구글 될까\"…월가 기대 속 '추격 매수' 경고", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "\"어제 샀으면 14% 벌었네\"…중국발 호재에 대박 난 ETF 뭐길래", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "\"에이치피오, 중국 사업 확대·수익성 개선 기대\"", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "\"여친 쇼핑하는 동안 여기 계세요\"…'남친존' 뭐길래 [영상]", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "\"오늘도?\" 최고치 찍더니 '숨 고르기'…외인 '팔자'에 코스피 하락 마감", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"외국인 26조원 팔아치웠다\"…국내 증시서 두 달째 매도 행렬", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "\"우리 애가 좋아해\" 한국 과자 쇼핑…'K간식 열풍' 앓는 베트남", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"월요일엔 또 무슨 악몽이\"…삼전닉스 개미들 멘탈도 '바닥' [분석+]", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "\"인구 감소 지역 공공시설 유지비, 서울의 20배\"…국가 재정 흔드는 '빈집 리스크'", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "\"일본·북한과 차원이 다르다!\" 현무-5 뒤 숨겨둔 진짜무기", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "\"일주일 만에 1년 수익 모두 증발\"…엔비디아 14% 폭락, 월가 초토화 'AI 대공포' [머니 시그널]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "\"재고 언제 풀리나\" 대기만 무려…난리 난 다이소 '5000원템'", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "\"전투기 뜰 때까지 버팁니다\"…밤새 불침번 서는 공무원 정체", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "\"정부안으론 못막는다\"…주가누르기 방지법, '하위 25%' 대신 'PBR 0.8배'로 가닥", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "\"주총장 안 가도 의결권 행사\"…예탁원, 전자주총 플랫폼 'EVOP' 개설", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "\"중국 자동차 수출 급증에 선박 부족\"… 현대글로비스, 내년 역대 최대 실적 전망", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "\"지역 농가 판로부터 관광까지…\" 사학연금, 화순군과 협력 확대", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "\"코스피 9000에서 5000으로\"…개미들 손실 563조원 추정", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "\"한강벨트 꺾였는데 우리 동네는 왜 오르지\"…전월세난에 '풍선효과'", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "\"한국서 미중 정상 만난다\" 또 훈풍…미 증시 최고치 랠리[뉴욕마감]", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"현대차, CEO 인베스터 데이…신성장 계획 無, 관세 부담은 여전\"- 메리츠", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"호텔신라, DF1 영업 중단…면세 영업실적 개선 전망\"-교보", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"호텔신라, 인천공항 면세점 철수…영업익 개선될 것\"-대신증권", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "\"흔들리는 삼성·하이닉스, 팔아야 할까?…내년 실적 '역대급 반전' 예고한 결정적 이유", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "&quot;HD현대重 주가 회복 의지&quot;…이상균 부회장·조민수 사장 자사주 매입", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "&quot;듀레이션보다는 커브&quot;…노무라, 2·10년 스티프너 전략 제시", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "&quot;보험사 금리 리스크 효과적 관리 위해 위험회피회계 적용해야&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "&quot;앤트로픽 '메가 IPO' 조정은 매수 기회…삼전닉스 팔 때 아니다&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "&quot;올해 국내 ESG채권 발행 16% 증가…내년엔 일반기업 참여 확대가 관건&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "'10월 인상 주장' 리사 쿡 &quot;인플레 용납 못할 수준…인내할 사치 없어&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "'10주년' 트와이스, 日 돔 40만 관객 동원…'에너미' 앨범 골드 인증 겹경사", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "'26년 경력' 배관공 철탑산업훈장…건설기능인의 날 38명 포상", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "'29만전자 vs 69만전자'… 목표주가 엇갈리는 이유", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "'AI 커닝' 비상, 경기도 중등 교사 임용시험에 전파탐지기 투입", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "'AI 테마' 한국·대만 증시 떠나더니…외국인 큰 손들 대신 몰려 '반전'", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "'AI병목 발생 인프라기업 투자 액티브' 등 ETF 2종 신규상장", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "'Who and what comes next': Analysts expect Nvidia investor uncertainty despite earnings beat", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "'거버넌스·회계·감사'로 주주 잡은 KT&G..사상 첫 6조클럽 눈앞", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "'검은 금요일' 코스피 4800선 마감…10개월 만에 최저치[fn마감시황]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "'국내 1호 증권사' 교보증권, 창립 77주년…나눔활동도 이어가", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "'돈 버는 AI'만 골라 담는다…AI 모델·플랫폼 ETF 다음달 상장", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "'반포현대 2.2억' '은마 4.6억'…재초환 집행 현실화에 줄소송 예고", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "'새 성장축' 서비스 수출 15.5% 늘었지만…26년째 적자에 경쟁력 숙제", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "'아르뮤제자이' 오피스텔 분양 돌입…84㎡ 단일면적", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "'왕숙 한신더휴 센텀' 이달 말 청약…환매·이익공유 無", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "'의료용 기기 제조업' 엠비디, 코스닥 신규상장…24일 첫 거래", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "'파주 운정역 2.5㎞ 구간 철도지하화' 정부 신규 추진사업 포함", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "'폭락했으니 물타기할 타이밍?', 고수와 하수는 여기서 갈린다[인치범의 주식투자 부트캠프]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "'폭설·한파 대비' 익산시, 대형 민간 건축공사장 안전점검", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "'한한령' 해빙 기대에 관련주 훈풍…여행·엔터·항공주 화색 [종목 NOW]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "'핫한 산업' 부품은 다 만든다…올해 주가 네배 넘게 뛴 '이 종목'", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "10년 국채선물 60틱 가까이 급등…코스피 급락에 매도 사이드카(종합)", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "10년 국채선물 60틱 급등…코스피 급락에 매도 사이드카", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "10대 수출시장 중 8곳서 흑자…잘 팔고도 눈치 보는 한국", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "10월 독일 생산자 물가지수 8.1%↑…\"에너지 가격 상승률 44개월 만에 최고\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "10월 생산자물가 0.1%↓... 석 달 만에 하락", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "10월 영국 소매매출 0.7%↑…\"비상물자 비축·추위에 소비 회복\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "10월 인도 인프라 생산 10.9% 급증…\"석탄·철광석·전력 호조\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "15년 만에 필리핀서 '무상원조 특권' 구체화…현장 어려움 해소", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "15년 묵은 최저주거기준 손질하나…1인가구 21㎡ 제시", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "1분 만에 마감…'여기서도 뛴다고?' 러너 2200명 몰렸다", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "27만원 vs 1만원대…'중간' 사라진 연말 뷔페 시장", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "29만전자 vs 69만전자…160만닉스 vs 470만닉스", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "3분기 신규 주담대 평균 2억1천451만원…622만원 늘어", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "42% 올랐던 증시, 결국 수익률 '마이너스'…코스피200 동일가중 음전", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "4년 만에 대중 무역흑자 돌아섰지만…반도체 빼면 적자 확대", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "4년 만의 대중 무역흑자에도 '경고'...반도체 빼면 '적자'", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "5%대 급락 '검은 금요일'…사흘만에 '5천피' 밑으로", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "5%대 급락 '검은 금요일'…코스피 4,800대로 후퇴, 10개월만 최저(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "50대 투자자 \"주식 평가액 55억원…대주주 양도세 피하려면\"[세무 재테크 Q&A]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "6개월 감정평가사 합격생, \"어떤 부정행위도 안 했다\" 해명글", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[2027 대전망] 무너진 오천피…\"내가 산 가격 잊어라\" 2조 큰손의 조언", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "[AI돋보기] 해킹에 커닝까지…AI의 역습에 한국 사회 비상", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[AI픽] 시각장애인 돕는 AI 로봇까지…애플 아카데미 5년의 성과", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[게시판] NH농협은행, 기후금융·포용금융 강화 위한 ESG추진위원회", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[게시판] 교보증권, 창립 77주년 기념식·나눔 활동 진행", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[게시판] 기획처·중장기전략委, AI 확산 영향 논의", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[게시판] 대한주택관리사협회 신임 회장에 박병남 서울시회장", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[게시판] 미래에셋, '금융상품 지식 AI 검색' 서비스 개시", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[게시판] 신협, '신협자산관리회사' 창립…부실자산 관리 강화", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[게시판] 우리은행 발달장애 작가와 '원(WON) 아르떼 갤러리' 전시", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[게시판] 우리은행, 삼성SSAFY와 '원(WON)뱅킹 아이디어 경진대회'", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[게시판] 하나운용, 엔비디아·AI 반도체 전망 웹세미나", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[고래사냥] 'LG전자, PS일렉트로닉스, 코리아써키트, 휴네시온!' 오늘 장 궁금종목 분석", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[고래사냥] '블루엠텍, 아이씨티케이, 주성엔지니어링, 한컴위드!' 오늘 장 궁금종목 분석", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[그래픽 경제] 한국 수출 '세계 4번째' 1조 달러 돌파…일본보다 먼저", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[금주핫템] 일리윤 '멀티베리어 페이셜'·템퍼 '어고 프로 스마트 베이스'", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[금통위 프리뷰] HSBC &quot;11월 만장일치 25bp 인상…내년 2월 3.5% 도달&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[금통위 프리뷰] 도이체 &quot;한은, 11월 25bp 인상 전망…최종금리 3.75%&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[급등수사본부] 10월 APEC 통한 한한령 해제 수혜 기대 vs 10월 황금연휴·中 국경절 등 여행수요 급증 전망", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[김도형의 럭키7] 끝나지 않은 로봇주 '씨메스' 재공략 타이밍이 왔다, 목표가는?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[뉴욕 금가격] 증시 급락발 포지션 처분에 4%↓…3천500달러선 위태", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[뉴욕마켓워치] 나스닥, 코로나 이후 최악의 한주…증시 패닉 속 채권↑달러↓", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[뉴욕유가] 이란 불확실성에 WTI 사흘만에 상승…WTI, 0.93%↑", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[뉴욕증시-1보] '시계 제로' 반도체주 패닉 장세…필리 10.7%↓", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[뉴욕증시] '시계 제로' AI 테마 패닉 장세…필리 10.7%↓", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[뉴욕채권] 단기물 주도 초강세…美 기술주 패닉에 '내달 동결' 고개", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[뉴욕환시] 달러 소폭↓…기술주 투매에 급락 후 보합권 반등", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[다음주 경제] 숨 고르기 한 기준금리, 인상할까…한은 성장률 전망은", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[다음주 재정경제부 등 경제부처 일정]", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[다음주 한국은행 및 금융위·금감원 일정]", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[단독] 국내 생산 전기차 한 대당 250만원 稅감면", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "[단독] 국산 전기차 250만원 稅감면", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "[단독] 한국 안방 노리는 中…정부 '250만원 카드' 꺼냈다", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "[더벨]'해킹 보안 강화' 나선 폴라리스오피스 \"2차피해 차단\"", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[더벨][이지트로닉스 줌인]2022년 상장 후 최대 손실 \"내년 BEP 목표\"", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[더벨][이지트로닉스 줌인]SKT 해킹사태 여파, 통신 매출 '뚝'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[더벨][이지트로닉스 줌인]인도·중국 해외사업 성과 '관건'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[더벨]네온테크, 150억 BW 덕에 성장·안정 '두 마리 토끼'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[더벨]다이나믹디자인, 광주 마이스터고 학생에 격려금 전달", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[더벨]원영식 희망기금, 수동휠체어 전달식", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[더벨]큐브엔터 아이들 우기, 신곡 'M.O.' \"자신감·두려움 없는 본성 담아\"", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[더벨]크레버스-퓨리오사AI, AI 기술 활용한 사업화 공동추진 MOU 체결", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[도쿄증시-마감] 닛케이, 앤트로픽발 기술주 매도에 4월 이후 종가 최저치", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[도쿄환시] 달러-엔 하락…글로벌 증시 급락에 리스크오프", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[동포의 창] 동포청, 한상 네트워크 활용해 AI 스타트업 美 진출 지원", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[마감시황]코스피 4869 마감…외국인 1조2682억원 순매도, 양 시장 매도 사이드카", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "[무안소식] 전남농협, 계절근로자에 구급함 등 지원", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[문제적 섹터] 정책주로 부상한 로봇주…본격 담을 때?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[민선9기 서울] 서준오 노원구청장 \"베드타운 벗고 기업집중 경제도시로\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[바이오사이언스] 바이오의약품 임상 승인 203건…분기마다 증가", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[바이오스냅] GC녹십자, 차세대 RNA·LNP 기술 발표", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[박소운의 종가 공략] 반도체부터 에너지까지 지금 당장 알아야 할 예쁜 종목 '미코'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[박진섭의 황금선] 농심에 비해 지주사 주가 저평가 '농심홀딩스'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[부고] 구자옥씨(전 육일씨엔에쓰 대표이사)별세", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "[부고] 심원보(금호건설 홍보IR팀 팀장)씨 부친상", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[부고] 이병상(삼성중공업 커뮤니케이션미디어그룹 프로)씨 별세", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "[부고] 이병상(삼성중공업 커뮤니케이션미디어그룹 프로)씨 본인상", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[부고] 이창봉(삼성증권 이사)씨 장모상", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[부고]심원보(금호건설 홍보IR팀장)씨 부친상", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[부고]전우진(하나증권 유성금융센터장)씨 장인상", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[부동산캘린더] 내주 서울 경희궁 에피트 등 전국서 6천295가구 분양", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[속보] 中, 기준금리 1년물 LPR 3.0% 5년물 3.5%…18개월 연속 동결", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[속보] 급락장에 코스피 이어 코스닥서도 매도 사이드카", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "[속보] 뉴욕증시 혼조 출발…다우 0.18%↑·나스닥 1.49%↓", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[속보] 뉴욕증시, AI주 약세에 하락…나스닥 2.25%↓", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[속보] 또 '검은 금요일'…코스피·코스닥 5%대 급락 마감", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[속보] 코스피, 209.38p(4.08%) 내린 4928.51 출발…코스닥 3.48%↓", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "[속보] 코스피, 4%대 급락...매도 사이드카 발동", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "[속보] 코스피, 4%대 급락에 매도 사이드카 발동", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[속보] 코스피, 장중 5% 가까이 하락…9개월 반만에 4900선 아래로", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "[속보]국토부, 철도사고 재난 위기경보 '주의' 발령…수습 만전", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[속보]소정리역서 화물열차 탈선…경부선 천안~소정리역 구간 운행 중지", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[수익 내비게이터] 국책과제 정부출연금 증가 추세…AI 반도체 기술력 입증 '에이직랜드' VS 글로벌 시장 프리미엄 가전 브랜드로 경쟁력 강화 'LG전자'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[스팟]코스닥 0.97포인트(0.11%) 오른 858.08 출발", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[스팟]코스닥 6.00포인트(0.70%) 오른 863.11 마감", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[스팟]코스피 0.07포인트(0.00%) 내린 3461.23 출발", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[스팟]코스피 16.06포인트(0.46%) 내린 3445.24 마감", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[스페셜리스트] 금리인하 했지만 시장 여전히 불안, 주식+금 같이 들고 가자?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[신상잇슈] 동서식품 '겨울한정 카누캡슐'·팔도 '팔도비빔면 윈터에디션'", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[여의도 클라쓰] '제이엔비, 칩스앤미디어, 농심홀딩스' 클라쓰 올릴 종목은?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[연합뉴스 이 시각 헤드라인] - 10:30", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[연합뉴스 이 시각 헤드라인] - 14:30", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[연합뉴스 이 시각 헤드라인] - 18:00", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[오늘의 주요일정]경제(11월20일금요일)", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[오늘의 주요일정]기후에너지환경부(11월20일금요일)", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[오늘의 테마] '뉴로모픽 반도체' VS '로봇'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[오전시황] 외국인·기관 1조원 넘게 팔았다…코스피 장중 4900선 하회", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "[오후 시황] 코스피 5.4% 급락…코스피·코스닥 매도 사이드카 잇달아 발동", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "[올댓차이나] 中, 기준금리 1년물 LPR 3.0%·5년물 3.5%…18개월째 유지", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[올댓차이나] 中, 신생 레드칩 기업 해외 상장 제한…홍콩 IPO 시장 타격 우려", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[올댓차이나] 대만 증시, 美 AI·반도체주 약세에 급락 마감…6.23%↓", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[올댓차이나] 위안화 기준치 1달러=6.7131위안…0.0044% 절하", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[올댓차이나] 중국 증시 하락 마감…상하이지수 1.23%↓", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[올댓차이나] 중국 증시 하락 출발…상하이지수 1.41%↓", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[올댓차이나] 홍콩 증시, 美 반도체주 약세에 나흘째 속락 마감… H주 1.77%↓", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[올댓차이나] 홍콩 증시, 美 반도체주 약세에 속락 출발… H주 1.82%↓", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[외환-마감] 주식 폭락에도 환율은 '태풍의 눈'…1,330원대 중후반", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[외환] 美 기술주 투매에 1,340원대로 급등", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[외환] 원/달러 환율 6.2원 오른 1,336.2원(15:30 기준가)", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[울산소식] 보이스피싱 피해 막은 새마을금고 직원에 경찰 감사장", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[월가 톡톡] 올트먼 &quot;인간이 AI의 '리트리버' 되는 미래 원치 않아&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[이달해 달달한10분] 정부가 칼빼든 해킹 사태! 케이사인, 보안주 탑픽?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[이재상의 하프타임 빅매치] 미투온 돌아온 상승 모멘텀! 美 따라가는 韓스테이블코인주", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[이창대의 잠금해제] 피지컬 AI 주도하는 MLCC 삼성전기 신고가부터가 진짜 기회", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[이항영의 월가이드] 뉴욕증시, 금리인하+기술주 투자에 사상최고치…시장 평가는?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[인사] 해양수산부", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[인사]국토교통부", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[인사]해양수산부", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "[인터뷰] 미슐랭 2스타 셰프는 왜 돌연 뉴욕으로 갔나…'주옥'의 신창호", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[적중! 대박 예감] '농심, 티엑스알로보틱스, 다이버시파이드 에너지 컴퍼니' 예감 좋은 대박 종목은?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[종목상담소 주식민원처리반 1부] '미투온 vs 아이시티케이' ... 다음주 승자는?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[주식민원처리반 2부] 스마트레이더시스템 vs 파크시스템스, 매매 포인트는?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[주식민원처리반 3부] '녹십자, 실리콘투' 월요일에 선택할 이 종목은?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[중국증시-마감] 검은 금요일…기술주 중심 하락", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[증시-마감] 코스피 AMD發 반도체 불안에 5.2%↓…10개월 만에 최저", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[집중분석] 하루 만에 바뀐 시장 분위기…9월 계절적 약세에도 강세장 지속?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[채권-마감] 주가 조정에 금리 급락…국고 3년·10년 3.7%·3.9% 하회", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "[충북소식] '제20회 기업인의 날' 행사 개최", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[투자 알고리즘]덜 오른 핵심 섹터 찾기! 화장품주 지금 사면 하반기 수익률 극대화?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[투자 핫플레이스] 비만·당뇨·MASH·ADC 파이프라인 보유 '동아에스티'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[투자원정대 동행] 로체시스템즈 vs 클래시스 vs 엠디바이스, 공략법은?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "[특징주] 이수페타시스, 목표가 하향속 16% 폭락 마감(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "[포토] 반도체주 급락…코스피 4800선 마감", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "[포토] 수출 1조 달러 달성 계기 경제 6단체 오찬 간담회", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "[포토] 제17회 '대한민국을 세운 손끝, 더 큰 내일을 짓다' 기념식", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "[포토] 현대차, LA오토쇼서 G80 하이브리드 공개", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "[필승매매 승부사] '삼현 '추천 한달만에 +111% 급등! 기세 이어갈 로봇주는? '에브리봇'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "AI 투자 공포 확산…연말 랠리 가능할까 [월가 백브리핑]", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "AI 투자 초점 '인프라→수익화'…한투운용, 25일 라이브 세미나", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "AI 투자금 55%가 생태계 내부에서 돈다…AI '빚잔치' 경고음", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "AI로 내게 맞는 중소기업 찾는다…부산서 '청년 공감 잡 페스타'", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "Anthropic’s stock sees dramatic slide but manages to stay above its IPO price", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "Anthropic’s stock slides closer to IPO price and drags down the AI trade", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "Berkshire Hathaway raised its stake in Delta in the third quarter. It also trimmed a key bank holding", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "Chip stocks see $2.3 trillion weekly wipeout as panic grips the AI trade", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "DGP, 유증·CB로 180억 조달…최대주주 변경·신사업 추진 '투트랙'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "Disney beats fourth-quarter estimates, targets $3 billion in savings through cost-cutting efforts", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "Dow, S&P 500 enter correction as Nasdaq suffers worst week since 2020", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "ECB 정책위원 &quot;인플레 압력 여전히 상당&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "Everyone’s making money off ‘GTA 6’ this week — except investors in Take-Two’s stock", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "Fed Chairman Kevin Warsh stresses importance of AI to economy, but says it could ‘disappoint’", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "Fed’s Waller says central bank may need to ‘shock people’ with half-point rate hike", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "FX스와프, 증시發 리스크오프에 약세…1년물은 선방", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "Gap names new Athleta CEO, says Old Navy turnaround is seeing signs of progress", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "Gap stock soars as retailer says Old Navy turnaround shows signs of improvement", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "GS리테일, 3Q 소비쿠폰 수혜…성장세 돌아설 것-IBK", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "HD현대 조선소 찾은 美해사청…함정 수주 탄력 받나", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "HEM파마 \"나이스헬스디바이스코퍼레이션 주식 22억에 추가취득\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "Here’s what’s been proven to help GLP-1 users from losing too much muscle from the drug", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "Home Depot names Richard McPhail as new CEO, beats earnings expectations", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "HUG, 든든전세주택 현장 점검…연말까지 3600호 공급 목표", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "HUG, 하나자산신탁과 전월세 안심신탁 양해각서…850가구 접수", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "HUG, 하나자산신탁과 전월세 안심신탁 확대 나선다", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "I watched Trump, Xi and Putin gather in China. Here are my top takeaways", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "IEA \"韓, 에너지 수입의존도 높아…재생에너지 보급으로 해소\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "IEA \"호르무즈 사태는 역대 최대 에너지 충격\"… 한국 수입의존 80%로 일본과 세계 최고", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "Investors fled to healthcare stocks for safety. Now insurance and hospital shares are plunging.", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "IRS 금리 강세 플래트닝…가파른 증시 조정 영향 지속", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "Is Social Security a Ponzi scheme? No. Don’t get carried away with 1930s-era prophecies of doom.", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "Japan core inflation soars to highest this year as energy subsidy expiry pushes up consumer prices", "source": "CNBC·Economy"}
-{"date": "2026-11-21", "title": "Japan exports in October surge 20.5%, beating estimates on robust chip shipments", "source": "CNBC·Economy"}
-{"date": "2026-11-21", "title": "JPMorgan Chase says temporary software bug is affecting consumer banking", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "JPMorgan is working on AI agent transactions that don’t involve humans", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "KB금융 떠나는 양종희 회장 \"어디에 있든 KB 맨\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "KB금융 신임 회장에 이재근, 자본시장 경쟁력 강화 나선다", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "KT 소액결제 사태 확대에…보안주 '불기둥'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "LG디스플레이, 3분기 영업익 시장 기대치 넘어설듯-키움증권", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "LG생활건강, '발을씻자' 3천만개 판매 기념 '딸기향' 출시", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "LG유플러스, 볼트업 완전자회사로…카카오 지분 510억에 인수", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "LH, 2030년까지 모듈러주택 1.8만호 발주…민·관·학 협력 강화", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "Lowe's posts strong online sales, raises outlook despite slow housing market", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "LS ELECTRIC 9%대 급락…전력기기주 동반 약세 [종목NOW]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "MBK, 롯데카드 '보안투자 소홀' 억울 \"71억→128억, 꾸준히 확대\"", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "Medicare beneficiaries could skip the nursing home for cheaper care at home under new bill", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "Micron and Sandisk stocks might look like bargains, but analysts say that’s actually a red flag", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "NDF, 1,345.20/ 1,345.60원…10.10원↑", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "Nvidia takes positive step forward with stronger sales outlook. Here’s our thoughts on the stock", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "Nvidia's Colette Kress tells Cramer: Employees and customers are not going anywhere", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "Nvidia’s stock clinches a stretch of weekly losses not seen since 2008", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "Nvidia’s stock heads for a stretch of weekly losses unseen since 2008", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "Off-price retailer TJX keeps its promise and the stock soars. We’re satisfied, for now", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "One thing Thanksgiving travelers can be thankful for: Gas prices are down 75 cents from this year’s peak", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "Palo Alto inks $4.5 billion deal for AI startup Applied Compute, shares pop 7% on earnings", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "Palo Alto stock jumps on earnings beat and company's big bet on securing open-weight models", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "Palo Alto stock surges as all signs point to how important cybersecurity is in the AI age", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "Peterson: Nvidia’s leadership crisis tests the chipmaker’s role as the ‘central bank of AI’", "source": "CNBC·Economy"}
-{"date": "2026-11-21", "title": "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means", "source": "CNBC·Economy"}
-{"date": "2026-11-21", "title": "Prediction markets outlook for stocks in 2026 dims amid AI sell-off", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "Putin says EU is losing industry, falling behind competition, ahead of meeting with Trump and Xi", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "Record diesel prices drive UK inflation to 1-year high of 3.6%", "source": "CNBC·Economy"}
-{"date": "2026-11-21", "title": "SK하이닉스, 日키옥시아 전환사채 주식으로 전환", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "SK하이닉스, 일본 키옥시아 전환사채 주식으로 전환", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "SK하이닉스, 키옥시아 투자 CB 주식 전환…간접 지분 14.1% 확보(종합)", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "SLL중앙, 추가청약으로 회사채 증액발행…최종 350억 모집", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "Southeast Asia’s data center boom leaned on Chinese demand. New U.S. rules put that pipeline at risk", "source": "CNBC·Economy"}
-{"date": "2026-11-21", "title": "St. Louis Fed's Musalem says four more rate hikes may be needed in coming months", "source": "CNBC·Economy"}
-{"date": "2026-11-21", "title": "Target shares rise 7% as retailer posts best sales growth in five years, hikes guidance", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "Tech outages are causing people to panic-buy. Costco is benefiting, Mizuho says", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "The bull market has a new problem. The 'smart money' is selling", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "The hidden catch in Anthropic’s IPO: Billions of locked-up shares are waiting in the wings", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "These stocks were crushed the most this week as the tech wreck accelerated", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "Three things to watch as Trump, Xi and Putin meet in China", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "Trump praises ‘great relationship’ with Putin after meeting, as Ukraine war takes center stage", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "U.S. companies from Nvidia to Apple face a growing China dilemma", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "U.S. crude oil declines to $85 a barrel on recovering Middle East exports", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "U.S.-China trade, Taiwan and tech tensions remain unresolved as Trump returns from Asia", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "Warsh wants Fed officials to talk less. Instead, they’re talking more", "source": "CNBC·Finance"}
-{"date": "2026-11-21", "title": "Why Home Depot shares are falling despite an earnings beat — and how to proceed", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "Why year-end portfolio rebalancing is a risky bet that bonds will beat stocks in 2027", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "With Jensen Huang gone, Colette Kress shows Nvidia is still at the center of AI", "source": "CNBC·Markets"}
-{"date": "2026-11-21", "title": "‘Buyers are out for blood’: With home sales at a record low, buyers are calling the shots", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?", "source": "MarketWatch"}
-{"date": "2026-11-21", "title": "㈜코오롱 대표에 현대차 출신 한용빈", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "弗 약해질수록, 뜨거워지는 金", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "李대통령 &quot;AI 부정행위에 국가시험 A부터 Z까지 전면 개편…일벌백계&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "獨 10월 PPI 전년비 8.1%↑…2023년 2월 이후 최고(상보)", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "美 MMF는 연 4~5% 주는데…이자 없는 금, 고점서 3분의 1 빠졌다", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "美 국채가, 안전 선호 쏠림에 강세 지속…10년물 6bp↓", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "美 반도체 쇼크에 삼전닉스 급락…코스피 4800선으로 밀려[fn오후시황]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "美 신규 실업수당 청구 20만3000건…시장 예상 웃돌아", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "美 해사청 대표단, HD현대 방문…“군수지원함·항만 현대화 협력”", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "美, 엔비디아 사태에 中 'AI 칩 원격 우회' 차단…장비 수출도 옥죈다", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "美재무, '빅스텝' 월러 연준 이사 겨냥 &quot;다소 종잡을 수 없는 행보&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "與, '조희대 대법원장 탄핵' 당론 채택…연내 탄핵안 발의", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "靑, 임광현 이끄는 '시험 공정성 회복 TF' 구성…과거 부정행위까지 조사", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "韓·우루과이, 메르코수르 무역협정 협상 재개 논의…12월 선언 추진", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "韓총리 \"수능 블루투스·와이파이 신호 분석…부정행위 끝까지 추적\"", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "가계대출 줄었는데 주담대는 늘었다… 차주당 622만원 반등", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "가온전선, 美 전력 인프라 투자 재개 기대…'증설 효과' 본격화 주목", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "강원대 대학원에 국방반도체학과 신설…한화시스템 취업 연계", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "강원도, 글로벌 웰니스데이와 관광 협력…7개 기관 업무협약", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "개미들 계좌 1억개 넘었는데… \"주식 살 돈은 없어요\"", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "거래소, 코스닥150 위클리옵션 상장…파생상품시장 개장 15분 앞당겨", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "건설경영협회 우수 건설기술 시상식…AI 활용 기술 등 선정", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "검은 금요일 맞은 亞증시…韓·日·대만, 일제히 4∼6%대 급락", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "경부선 소정리역서 화물열차 탈선…새마을·무궁화호 운행 중지(종합)", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "경부선 소정리역서 화물열차 탈선…일반열차 운행 중지", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "경부선 화물열차 5량 탈선…국토부, 철도사고 위기경보 '주의' 발령", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "경북 산불 피해 지역 인공둥지서 멸종위기 '하늘다람쥐' 번식 확인", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "고려아연, ESG 평가 최고등급 'AAA'…지배구조도 한 단계 상승", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "고양시, 내달 14일 투자설명회…개발 현장도 방문", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "고추 3.1%·참깨 16.0%·감자 36.6%↑…양호한 기상여건에 생산 늘어", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "공공 일감 6.5조 줄었다…상반기 공공조달 첫 감소, 中企도 2.9조↓", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "공시가격 현실화율 5년 연속 동결 69%…\"세제개편·국민 수용성 고려\"(종합)", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "공정위, 진보건설·가온 모범업체 선정…\"하도급대금 40일 내 현금 지급\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "공정위, 태양광 패널 담합 의혹 조사…한화솔루션 등 현장조사", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "공정위, 한화솔루션 등 현장조사…태양광 발전 패널 담합 의혹", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "공정위, 한화솔루션 등 현장조사…태양광 패널 담합 의혹(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "광주-일본 시코쿠 세무사회, 30년간 우호 교류", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "광주은행, 창립 58주년…\"지역 대표은행 새롭게 도약\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "국고채 금리 일제히 하락…3년물 연 3.642%", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "국고채 금리 일제히 하락…3년물 장중 연 3.669%", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "국내 증시 급락과 시험 부정 조사 지시까지 이시각 주요뉴스", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "국민주의 배신…'불신의 늪' 빠진 삼전닉스, 반등 모멘텀은?", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "국제 금값, 14개월만에 최저…달러는 19개월 최고 수준", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "국제 유가 3주 연속 주간 하락세", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "국채선물, 美 기술주 투매에 상승…10년물 57틱↑", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "국토부, 테슬라 '중국산 FSD' 보완 요구", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "국토부, 테슬라코리아 FSD 특례 신청에 &quot;자료 보완 요구&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "국토장관 \"겨울철 교통·건설 현장 빈틈없는 안전 확보 만전\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "국표원, 'AI 제조전환' 데이터 수집 공통 활용 기준 마련", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "금감원 \"AI 활용 해킹 확산…가상자산업계 외부접점 전수점검\"", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "금감원, 'AI 커닝' 세무사 수석 고소…회계사 시험서도 부정행위", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "급락장에 IPO시장 '꽁꽁'…잇단 상장철회에 공모청약 미달도", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "급성장에 주가 급등한 네오클라우드, AI 버블의 핵일까", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "기술 설명 '고작 2쪽'…테슬라, 중국산 FSD 허용 요청 제동", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "기판업종 눈높이 낮아졌다…이수페타시스 목표가 하향", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "기흥 국평이 16억…반도체벨트 집값 줄줄이 전고점 돌파", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "김정관 \"반도체 이을 미래산업 걱정…이젠 R&D 전쟁\"", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "김치가 붕어빵·휘낭시에로 변신…'김치의 날' 맞아 30% 할인도", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "나노실리칸첨단소재, 한·중동 협력포럼서 의약품 위조 방지 성과 공유", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "나랏빚 이자만 25조원 넘었다…1~9월 기준 사상 처음", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "나스닥 5% 폭락…시험대 오른 국내 증시, 반등 열쇠는 [다음주 주요 변수 미리보기]", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "나신평, SK이터닉스 전단채 'A3+' 평가…따라올 신평사 어디?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "내년 경제성장전략에 쏠린 눈…정부, 성장 전망 4%대로 올릴까", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "내년 공동주택 공시가격 현실화율 69% 유지…5년째 동결", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "내년도 공동주택 공시가 현실화율 69%로 동결…5년째", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "내년도 공시가격 현실화율 69%로…5년 연속 동결", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "내달 철도망 발표 앞두고 '들썩'…\"교통 호재만 보고 사면 물려\" 경고도", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "네이버, 글로벌 AI 업체 공세에도 국내 성과 거둘것-NH투자증권", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "노동부, 청주·전주서 '고용정책 팝업스토어'…청년에 직접 소개", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "노동장관, 'AI 커닝' 사태 속 첫 국가자격시험 현장 점검", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "노동장관, 건설현장 불시 점검…한파쉼터 없고 추락방지 부실", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "농식품부, 美 CIA에 한식 정규 수업 추진…공동 콘텐츠 발굴", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "농식품부, 김치의 날 기념행사 개최…김장 체험·김치 홍보", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "농식품부, 미국 요리학교 CIA와 한식 정규 교육과정 확대 논의", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "농식품업계엔 너무 먼 AI…도입률 4.2%, 미사용 업체 77% \"어디다 쓸지\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "농어촌 기본소득, 돌봄·일자리로 잇는다…사회연대경제 연계 논의", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "뉴온, 추석맞이 99특가 프로모션…인기 건강기능식품 4종 특별 혜택가", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "뉴욕증시 급락, 앤트로픽 상장 상승 반납", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "뉴욕증시, AI주 약세 속 혼조 출발…나스닥 1.49%↓", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "뉴욕증시, AI주 약세에 2%대 하락…다우지수 5만선 붕괴", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "뉴욕증시, 기술주 투심 위축 속 혼조 출발", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "달러-원, 뉴욕장서 1,340원 초반대 거래", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "달러-원, 야간 거래서 1,346원으로 급등…기술주 투매發 위험자산 회피", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "대만 증시 6.23% 급락 마감…1991년 이후 최악의 주간 하락", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "도쿄증시, 美기술주 급락 여파에 하락 출발…닛케이 1.5%↓", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "동서발전, 중기부 상생협력 우수기업 선정 장관상 수상", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "디앤디파마텍, \"결과 속단 일러…하반기 비만치료제 기대감도\"-하나", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "로봇이 사람보다 낫다...퇴직연금 수익률 최대 44%", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "롯데관광개발, 코스타 크루즈 한국 단독 공식 총판 계약 체결", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "마오타이 안 팔리자 위스키에 꽂힌 中…칭다오맥주까지 가세한 '위스키 전쟁'", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "머니투데이 오프라인 헤드라인-19일", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "메쎄이상 \"한산마케팅연구원 주식 74억원에 취득…지분율 100%\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "멜콘, EUV 전환 수혜…올해 영업익 38% 증가 전망", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "무안 국가산단 지정 연내 신청…앵커기업 확보가 '관건'", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "미 달러화, 낙폭 축소…AI 거품 우려에 안전자산 선호", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "미래에셋증권, AWS 기반 '금융상품 지식 AI 검색' 본격 운영", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "미시간대 11월 소비자심리지수 51.5…1년 기대 인플레 '4.7→3.7%' 급락", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "민주유공자법, 與 주도로 국회 본회의 통과", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "바이낸스 \"해킹 자산 회수 법원 명령 확보\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "반도체 굴기?…알고 보니 中 반도체주도 고점대비 반토막", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "반등 발목 잡는 공매도…외국인, 11월 들어 16조 쏟아냈다 [증시는 왜]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "배홍용 HL만도 수석부사장, 한국자동차공학회 '기술상'", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "베트남에 녹아든 오리온..\"브랜드 자체로 아우라, 꾸준히 사랑받길\"", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "보은군, 청년보금자리 28가구 내달 준공…견본주택 공개", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "부산항만공사, 청년인턴 대상 면접·PT 역량 강화 교육", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "불법 고액알바 꼬임에 대마초 5천명분 밀수입…20대들 적발", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "비트코인, 4개월만에 6만달러선 붕괴…AI주 투매發 위험회피(상보)", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "빅4 회계기업 \"AI로 돈 번다\"", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "빅히트 뮤직, 온·오프라인 글로벌 오디션 개최", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "빙그레 '클린라벨' 출시…고급 아이스크림 공략", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "사교육비 1조7000억 줄었다는데…우리 집만 늘었나? [아통진]", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "산업부, 기업 자율준수 역량 강화 모색…수출 안전판 강화", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "산업부, 반도체·로봇·방산 중심 지역 외국인투자 유치 강화", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "산업부, 베트남과 미래 성장 방안 논의…30년 1500억불 교역 목표", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "산업부, 우루과이와 한-메르코수르 무역협정 재개 논의", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "산업부, 지역 성장엔진에 외국인투자유치 집중 지원", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "산업장관 \"메가특구법 제정에 혼신의 힘…이제는 R&D 전쟁\"(종합)", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "산업장관 \"석유최고가격제 손실보상, 큰 규모 아닐 것…늦지 않게 잘 정리\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "산업장관 \"수출 1조弗은 새 출발선…경제 전반으로 온기 확산\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "산업장관 \"수출 온기 확산하고 새로운 동력 발굴해야\"(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "산업장관, 경제6단체와 간담회…수출 질적성장 위한 협력 강조", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "산업장관, 수출 1조弗 달성 \"교역국과 함께 성장해야…온기, 지역으로 확산\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "삼성 메모리 수장 황상준…모바일은 최원준", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "삼성, 역대급 실적 반도체서만 사장 3명 승진", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "삼성SDI, 美 ESS 생산 확대에 실적 개선 기대…이수페타시스, 동종업체 주가 하락에 목표가 32%↓ [株토피아]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "삼성전자, 메모리 반도체 빅사이클 호재…목표가 31%↑-한화", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "삼성전자, 메모리·갤럭시에 새 사령탑…황상준·최원준 전면에(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "삼성전자, 전영현·노태문 체제 재신임", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "삼일PwC \"공공·비영리 사업비, 사후 정산에서 AI 기반 상시 점검으로\"", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "삼전 中에 칩 출하 중단? 7% 급락…하이닉스도 5.9%↓(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "삼전닉스 'PER 2배' 극단적 저평가…1000조 벌어도 못 믿는다", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "삼전닉스 '와르르'…코스피·코스닥 5%대 급락에 개미들 '비명'", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "삼전닉스 주주 1100만명…절반 이상이 '손실'", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "삼표그룹, 창립 74주년 맞아 이동약자·시각장애아동 지원", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "상장 3개월 만에 주가 2배↑·시총 1조↑…투자자 몰린 바이오주", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "상장 첫날부터 '따블'…KT·롯데카드 뚫리자 상한가 뚫는 보안주", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "서울시 \"세운4 보존방안 부결은 폭력적 행정…'몽니' 중단해야\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "세종시, 하반기 최우수 적극행정에 '삼성전기 투자유치'", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "소방관 월급 92%는 지방 몫…국비 전환 땐 연 7조 부담", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "손대는 곳마다 '초토화'…中 '필승 공식' 또 통했다", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "송동춘 풍전비철 회장, 금탑산업훈장…갈바륨 국산화", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "송미령 농식품장관, 농촌 사회연대경제 활성화 간담회", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "수억 부담금에 '술렁'…조합들 소송 불사·절감책 찾기 분주[재초환 후폭풍③]", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "수원 매탄1구역, 한국토지신탁 사업시행자 지정…488가구로 탈바꿈", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "수출 1조달러 시대…벌어들인 달러는 얼마나 서울환시로 돌아올까", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "스타벅스, '부드러운 생크림 카스텔라' 11년 만에 700원 인상", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "스톡옵션 13억→881억원…앤트로픽 상장에 직원 절반 이상 '백만장자'", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "스페이스X 코딩 플랫폼 '커서', 중국 AI 모델 사용 중단 검토", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "스페이스X 통신망 깔면 누가 돈 버나…국내 수혜주 찾아보니", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "시니어 채용 나선 GS리테일...'더 라이프 스타일 박람회'서 채용 설명", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "식품업계, 연말 맞아 김장 후원·취약계층 기부 등 나눔 활동", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "신라면세점 인천공항 '담배·주류 사업권' 반납..롯데 다시 입성할까?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "신용카드학회 \"금리 인상기 연체율 상승…선제 관리해야\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "아델, 코스닥 상장 결국 철회…수요예측 문턱 못 넘었다", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "아모레퍼시픽, 산업부 '2026 굿디자인 어워드'서 4건 수상", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "앤트로픽 상장 속에 日증시 급락…AI·반도체주 매도세 확대", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "앤트로픽 상장 열풍, 코인 시장으로…공모주도 토큰으로 산다", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "앤트로픽 상장 흥행에도 '와르르'…코스피 4%대 급락[fn오전시황]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "앤트로픽 상장에도 美 기술주 급락..삼성전자 5%·SK하이닉스 6%대 '휘청'[종목NOW]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "앤트로픽 상장에도 꺼진 AI 기대…소프트뱅크 장중 16% 폭락", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "앤트로픽 상장은 '마지막 불꽃놀이'...FT의 경고 [월가 업&다운]", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "앤트로픽 역대 최대 IPO에도 AI주 약세…투자자 희비", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "앤트로픽, 공개 이틀째 첫 개장전 거래서 6% ↓", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "앤트로픽, 역대 최대 IPO 새 역사…상장 첫날 17% 급등", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "앤트로픽, 총 조달액 935억 달러 기록…스페이스X 제치고 사상 최대", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "앤트로픽, 프리마켓서 9% ↓…기술주 투심 위축", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "앤트로픽은 17% 뛰었는데…AI주는 '울상' 왜", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "약 1조8000억 쏟아부었다…현대모비스, '미래차' 혁신 이끈다", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "양종희 회장의 마지막 부탁…&quot;고객이 가장 먼저 찾는 KB 돼 달라&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "양호한 기상여건에 올해 고추 생산량 3.1% 증가…참깨·고랭지감자도 늘어", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "어린 자녀 둔 엄마 고용률 60% 넘었지만…취업시간은 줄었다", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "에스투더블유, 상장 첫날 '따블' 성공", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "엔비디아 때문에 이럴 줄이야…中 돌변에 삼전닉스 '날벼락'", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "엔비디아 스캔들 후폭풍…中 AI 굴기에 '직격탄', 딥시크·알리바바 비상", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "엔비디아 이어 AMD까지…\"AI서버 중국으로 넘어가\" 공매도 보고서 발칵", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "엔비디아 이어 AMD도 '中 리스크'…삼전닉스 또 '와르르'", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "엔비디아 이어 AMD도 '中 스캔들'…수출 규제 위반 의혹에 주가 7.7%↓", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "엔비디아, AI 테마 투매에 '와르르'…알파벳에 밀려 시총 4위로", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "엔화, 美 금리인상 확실에 1달러=159엔대 후반 출발", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "연준의 극과 극 금리 전망에 혼란…그래도 비둘기파가 다수[오미주]", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "영국 10월 소매판매 전년비 2.3%↑…예상치 1.7%↑ 상회(상보)", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "오늘의 프리미엄9 콘텐츠 다이제스트(11월 20일)", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "오세훈 세운4구역 '고의 지연' 주장에 국가유산위 \"깊은 유감\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "온라인서 자신감 얻은 소상공인 60곳, 코엑스서 소비자 만난다", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "올해 고추 재배면적 역대 최소에도 생산량은 3.1%↑…기상 양호", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "외교1차관, 우루과이에 메르코수르 무역협정 재개 협조 당부", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "외국인 유학생 30만명 시대…\"핵심은 비자 아닌 단절 없는 경로\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "외국환시세(11월20일·15:30 기준가)", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "요금은 묶이고, 빚은 쌓이고…한계 몰린 한전·가스公, 사장들까지 나섰다", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "우리운용 \"미국 단기채 공모주 펀드, 앤트로픽 IPO 물량 배정\"", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "우리운용, 앤트로픽 공모주 확보…올해 해외 IPO 27건 투자", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "울고 있는 1100만 삼전닉스 주주… 10명 중 6~7명이 손실중", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "울산 5개 구·군, 29년째 동결된 공영주차장 요금 인상 건의키로", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "울주군, 지방세 성실납세자 경품 추첨…660명 온누리상품권", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "웃돈 주고 샀는데 가짜?…애플·BMW 의심에 기업들 '초비상' [김리안의 에네르기파WAR]", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "원빈, 12년 전 21억에 산 성수동 건물 지금은…\"그래도 영화 좀 찍자\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "원전 고급관리자 자격 넓힌다…운영허가 전 경력도 인정", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "원주 미용의료기기 기업 5곳, 홍콩서 165만 달러 수출 상담", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "유럽 스마트폰 시장 13년 만에 최악…삼성 점유율 1위", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "유보통합 본궤도에 사학연금도 가세…\"교직원 복지 점검\"", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "유아 자연체험공간 '제주꿈새미', 제주건축문화대상 수상", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "은평구, 25일 청년 주거 지원 '전월세 안심 아카데미'", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "응원봉까지 등장…콘서트 방불케 한 '중견기업인의 날'", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "이승돈 농진청장, 제주 농업명인 만나 \"숙련 기술에 스마트농업 접목\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "이엠앤아이, '경기도 제조로봇 이니셔티브' 도입실증 과제 주관기관 선정", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "이재근 KB금융 회장 선임안 주총 통과…다음 주 취임", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "이재용의 원픽…\"될 사람이 됐다\" 엔비디아 뚫은 30년 삼성맨 [강경주의 테크X]", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "인텔, 1.8나노급 파운드리 수주 [한경 프리미엄9 TODAY]", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "일본 10월 소비자물가 2.2%↑…\"AI發 반도체 가격 급등\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "자문사·운용사 경영진 3명 중 2명 \"내년 코스피 7000 넘는다\"", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "재건축 운명 가른 2017년…반포124 '0원' vs 트리니원 '3.5억'[재초환 후폭풍②]", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "재초환 20년만에 현실화…산정·배분 기준 놓고 갈등 불씨[재초환 후폭풍①]", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "전국 단풍 절정 막바지…서울→강릉 3시간20분[주말·휴일 고속도로]", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "전기 도매가격 두 달 새 26% '뚝'…연료비 부담에 발전5사 이중고", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "정부, 노동시장 양극화 개선 착수…불공정 거래 관행 살핀다", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "정부, 노동시장 이중구조 개선 착수…산업구조까지 들여다본다", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "정부, 테슬라 FSD 특례 신청 반려…승인 장기화 전망", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "제17회 건설기능인의 날…26년 배관공 박천수씨 철탑산업훈장", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "제주반도체 \"종속회사 H에 260억원 출자\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "조선업 특별법 제안…\"숙련인력 양성·임금 개선 근거 담아야\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "조세심판원 \"전입신고 지연돼도 실거주 확인시 취득세 감면\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "종묘 앞 세운4구역 재개발 당장 어렵다…보존 방안 심의 '부결'", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "종묘앞 세운4구역 '사업지연' 주장에…국가유산위 \"사실과 달라\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "주 4.5일제 시동 걸자 \"불기둥\"…로봇주 들썩이자 나온 '경고'", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "주가 폭락에도 1.5조 담았다…삼전닉스 또 베팅한 개미들", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "주민번호·계좌까지 유출…컬리도 뚫린 유통업계", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "주병기 \"플랫폼사업자 시장력, 흉기될수도…후진적 법 개정해야\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "주병기 \"플랫폼이 소상공인에 부당하게 행사하는 시장력은 흉기\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "주유소 기름값 27주째 하락…서울 휘발유 평균도 1천800원대로", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "중국 AI의 미래가 여기에?…연초 대비 58% 뛴 14억명의 플랫폼", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "중국차에 매출 다 뺐겼는데 대주주가 중국차...?", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "중기중앙회, 부산서 청년 취업 지원 행사…AI로 강소기업 탐색", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "중장기전략위 \"제조업 경쟁력 높일 적기…노동 유연성 개선 시급\"", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "중진공, 재도전응원본부 IR 데모데이…\"투자유치 기회 확대\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "증시 '검은 금요일'에도 한미약품은 상승…국산 비만약 '에페' 기대감[종목NOW]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "증시 급락에 위험회피…국고채 금리 일제히 하락(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "지난달 카드론 잔액 42조6천701억원…4개월 만에 증가", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "지방세 체납관리단 인건비, 교부세 산정에 전액 반영", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "지속가능성 공시, 투자자 목소리 키운다…회계기준원 자문위 12명으로 확대", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "지스타 참가한 인도네시아 \"게이머 1억9천만명…국가 역점산업\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "지씨지놈, 췌장암 조기진단 검사 美 진출 추진", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "지엔코, 30억원 제3자배정 유상증자", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "지원금 늘면 산후조리원 이용료도 오를라…정부, 공개체계 개선", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "지퍼백 하나로 끝내는 김장…1인가구 홀린 샘표 레시피", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "집값 상승세 꺾이나…서울 7개구 하락·매물 8만건 돌파", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "창립 55주년 한샘 '쌤페스타'..\"전국 매장서 최대 85% 할인\"", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "창원산 파프리카 3t 일본으로…올해 첫 수출", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "첨단전략산업 육성에 15조 채권 발행…기업 대출금리 영향은?", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "초고수들, 美 기술주 약세 틈타 삼전닉스 쓸어담아…엔터주 차익실현 매도", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "초고수들, 나스닥 데뷔 성공 앤트로픽 대규모 매수… SK하닉 ADR은 차익실현", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "춘천바이오산업진흥원, '칩 위의 실험실' 산업화 생산기반 확충", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "춘천시, 외국인주민 지원 경진대회 장려상…'LINK 모델' 발표", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "충남교육청, 28일 교사임용시험 스마트안경 부정행위 집중 단속", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "취약계층 돌봄·주거·교육 힘쓴 '올해의 사회적기업' 12곳 선정", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "카르나AI아시아, AI 건강관리 기술로 산업보건 분야 공략", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "컬리, 1만701명 개인정보 유출…일부 주민번호 포함", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "코레일, 철도노조 준법투쟁 앞두고 비상수송대책본부 가동", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "코레일유통물류 임직원 김장 나눔 봉사…장애인복지관 후원", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "코스피 10개월 만에 저점…하나운용, '위기냐 기회냐' 긴급 웹세미나", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "코스피 15% 하락했는데…AI 무장한 GS건설 주가, 상대적 '선방'", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "코스피 5%대 급락…증권가 \"이 지표 보고 저점매수해야\"", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "코스피 급락에도 금융지주 선방…고금리·주주환원 기대", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "코스피 이어 코스닥도 매도 사이드카…삼성전자·하이닉스 6%대 급락", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "코스피 이어 코스닥도 매도 사이드카…삼전닉스 6%대 급락(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "코스피 장중 최고치 경신하고 숨고르기…외국인·기관 매도", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "코스피 추락 어디까지…앤트로픽 역대급 IPO에도 투심 회복 실패(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "코스피 폭등에 돈 쓸어담더니…'70% 하락' 비명 터진 종목", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "코스피, 4%대 급락…매도 사이드카 발동", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "코스피, 4%대 급락에 5,000선 밑으로…삼전닉스, 5~6%↓", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "코스피, 4%대 급락에 매도 사이드카 발동", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "코인거래소 고팍스, 이준행 전 대표에 1심 승소…비트코인 60개 반환 판결", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "쿠팡, 국내 계열사간 거래액 첫 5위…CJ는 매출 절반이 상표권 수입", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "큐로셀 \"CAR-T 치료제 림카토에 내달부터 건강보험 적용\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "크라우드웍스, 불성실공시법인 지정 예고에 23.34% 급락", "source": "한국경제·증권"}
-{"date": "2026-11-21", "title": "크레버스, 퓨리오사AI와 교육AI 인프라 통합 업무협약 체결", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "키움증권, '키움 콥데이' 행사 성료…국내 주요 기관투자자 초청", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "태백 관광객·철도 여객 늘었지만 인구·산업지표는 감소", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "태백시 \"2조원대 미래산업 추진…일자리 1천800개 기대\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "태영건설, 27일 '고창 데시앙' 견본주택 개관…본격 분양", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "통상본부장, 우루과이와 메르코수르 무역협정 재개 논의", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "트럼프 &quot;美 아닌 다른 나라에 데이터센터 지으면 엄청난 세금 부과&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "트럼프 &quot;금리 너무 높아…매우 정치적인 연준 때문&quot;(상보)", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "트럼프 &quot;젠슨 황, 사과하고 엔비디아에 복귀하길…두 번째 기회 줘야&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "파생 시장에서 포착된 신호 대상승장 조짐이 보입니다", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "평택시, 반도체 세수 증가에 2027년 본예산안 첫 4조원대 편성", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "푸본현대생명, 100세까지 암케어보험 출시…암 전조단계도 보장", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "프랭클린템플턴 \"연준 고용시장 둔화 우려…향후 경제지표 따라 대응할 듯\"", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "하나에어로, 코스닥 상장 첫날 70%대 급등[종목NOW]", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "하림펫푸드, 고양이 습식 사료 '더리얼 캣 파테' 4종 출시", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "한·베트남, 2030년 교역액 1500억달러 달성 방안 논의", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "한국 배터리주는 아직인데…최고가 새로 쓴 CATL의 이유[차이나는 중국]", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "한국공항공사, 트립닷컴그룹 선정 '올해의 우수 파트너상'", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "한국공항공사, 한국정책학회 주관 공공정책 발전공헌 4관왕", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "한국소비자중심기업協, 제20회 임원협의회 개최", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "한국예탁결제원 '2025년 실기주과실 찾아주기 캠페인' 개최", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "한솔홈데코, '톤맞춤 인테리어'로 집안 전체를 하나로 통일", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "한수원, 대우건설과 체코 두코바니 원전 시공 협약 공식 종료", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "한수원, 대우건설과 체코 원전 시공 협력협약 종료 공식화", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "한신평 \"롯데카드, 개인정보유출로 중장기 신용도 타격\"", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "한전KDN, 청탁금지법 10년 맞아 전 보직자 청렴 특강", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "한전KPS, 6년 연속 인권경영시스템 인증", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "한진칼 우선주까지 상한가…증권가 &quot;단기간 경영권 이전 가능성↓&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "한투 '청년 창업가' 육성에 앞장선다…멘토링부터 판로 지원까지", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "한파보다 추운 11월 증시…외인·기관 던진 '검은 금요일'", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "한한령 풀리면 K엔터가 직접 수혜 볼까…\"中 한류 팬 1억 명, 세계 1위\"", "source": "파이낸셜·증권"}
-{"date": "2026-11-21", "title": "한화 건설부문, 하수처리시설 현대화사업 확대", "source": "뉴시스·경제"}
-{"date": "2026-11-21", "title": "한화證 &quot;대형주 쉬어도 반도체 소부장 간다…초대형 팹 4개 수주 기대&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "해양교통안전공단, 내년 5월부터 항만보안 전문인력 교육 맡는다", "source": "파이낸셜뉴스"}
-{"date": "2026-11-21", "title": "행안부 평가는 최고, 시 감사서는 무더기 지적 '전주시설공단'", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "행안부, 지방세 체납관리단 3만명 채용 추진…확대 방안 논의", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "현대百, 한부모가족 생활시설 개선 지원", "source": "한국경제·경제"}
-{"date": "2026-11-21", "title": "현실화율 동결에도…서울 고가 단지 '세 부담 확대' 전망", "source": "연합인포맥스"}
-{"date": "2026-11-21", "title": "호텔신라, 인천공항 면세점 철수에…면세주 강세", "source": "머니투데이·증권"}
-{"date": "2026-11-21", "title": "환율, 강달러·주가 급락에 6.2원 오른 1,336.2원", "source": "연합뉴스·경제"}
-{"date": "2026-11-21", "title": "휠체어타고 기저귀차며 인지장애 위장…보험금 15억원 챙겨", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "\"10년만에 절호의 기회 왔다\"…한주만에 대박난 '이 ETF' 정체", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "\"18억인데 싸게 느껴져\"…쿼드러플 역세권에 집 앞 백화점 '해링턴 플레이스 문래'[르포]", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"1만피 되면 매도하려고 했는데 결혼도 미룰 판\"…전 국민 '비명'", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "\"1억 넣었는데 1800만 원 된다고?\"… '7만전자·20만닉스' 섬뜩한 폭락 경고의 실체", "source": "파이낸셜·증권"}
-{"date": "2026-11-22", "title": "\"1인 가구 최저주거면적 14㎡→최대 21㎡로 확대해야\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "\"20억 스타보다 5000만원 인플루언서\"…모델이 달라진다 [김소연의 얼굴전략]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"2억7000만원이 1억 됐다\"…버티다 지친 삼전닉스 개미들", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "\"30대가 무슨 돈으로 12억을…\" 고가주택 보유자 70% 급증", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"4인 가족 모임에 100만원\"…연말 앞두고 초고가 뷔페 '불티' [권용훈의 트렌드워치]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"6월 꿈같다, 구조대 오긴 하나요\"…5000선 또 무너진 코스피에 '한숨' [개미의 세계]", "source": "파이낸셜·증권"}
-{"date": "2026-11-22", "title": "\"8만전자 찍는데 우리는\" 개미 속 태우는 현대차…증권가 엇갈린 시선", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"AI가 일자리 뺏으면 집값 반토막?\"…'30년 주담대'의 섬뜩한 경고", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"Open AI와 제휴로 카카오 레벨업 기대\"…장 초반 3%대 강세", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"SK하닉 통째로 산다\"…AI 노린 손정의 '1350조 계획' 폭로", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"美 주식, 다음주엔 팔고 10월에 사라\"…계절적 약세 맞을까[오미주]", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"갈 곳이 없습니다\"…불탄 구룡마을을 떠나지 못하는 사람들[출동!인턴]", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"강남 집값 조정, 서울 외곽 확산 제한적…중저가 실수요는 탄탄\"", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"결혼식장 64%, 계약 이후 최소보증인원 낮출 수 없어\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "\"공급 위축\"vs\"집값 안정\"…재초환 폐지·개편 논란 재점화[재초환 후폭풍④]", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"기름값 2~3주 지나야 1원 정도 싸져\"...27주간 하락에도 1800원대", "source": "파이낸셜뉴스"}
-{"date": "2026-11-22", "title": "\"내 수강생은 5억에 샀는데\"…전민기, 27억 찍은 '마래푸' 놓치고 후회 막심", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"다섯 중 하나는 혼자 산다\"…1인 가구 집주인 최고치", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"대전 1억·대구 6천\"…과천·광명·수원도 억대 부담금 예고", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "\"돈 싸들고 줄 서더니\"…4개월 만에 75% 증발 '줄도산 공포' [차이나 워치]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"로봇 수술 늘수록 의사 실력 저하\"…과학자가 말하는 AI 시대 생존법", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"마통 1억 되죠?\" 회계사 합격증 내밀어도…2000만원도 못 받고 당혹", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"망하면 그건 비상사태가 아냐\"…이광수, 정부·국회 증시 대응에 쓴소리", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"매매도 전세도 막히면 어디로 가나\"…향후 부동산 시장 판단 기준은", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"명품이랑 똑같네\" 입소문 나더니…2030 꽂힌 'OO맛' 쇼핑", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"물탈 돈이 없다, 일주일 만에 10조 증발\"…개미들 떠나는 증시, 월요일이 너무 무서운 이유 [머니 시그널]", "source": "파이낸셜·증권"}
-{"date": "2026-11-22", "title": "\"믿었던 AI마저\"…기술주 투매에 나스닥 5% 급락 [뉴욕증시 브리핑]", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "\"믿을 건 金뿐이라더니\" 와르르…최악의 상황에 '비명'", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"반도체 꺾이면 동탄도 흔들\"…전문가가 짚은 경기 남부 집값의 위험 변수", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"반도체 살 돈도 빚 갚는 데 쓸 수도\"…AI 기업 상장의 역설", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"반도체 호황에도 파급 미미…10억원당 취업유발 2.4명\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "\"배당 9%에도 모멘텀 없다\"…증권사 증권업 '중립' 하향", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "\"배보다 배꼽이 더 클 판\"…서학개미 200만원 벌고 '날벼락' [고정삼의 절세GPT]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"부채 72억·임금체불까지\"…전주 부실 시내버스 업체 도마 위", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "\"불안과 조급함이 문제\"…파산 전문 변호사가 지적한 '빚더미'의 원인", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"빚 갚아\" 지인 협박…가족 공무원연금 통장서 1억6천만원 뜯어", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "\"사상 최대 IPO가 쏘아 올린 유동성 발작\"…앤트로픽 쇼크와 AI 거품론의 진실", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "\"삼성역 연결 언제?\"…국민연금, GTX-A 인프라투자 '발동동'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"삼성전자 SK하이닉스 내년에도 웃는다\"…무디스가 전망한 이유", "source": "파이낸셜뉴스"}
-{"date": "2026-11-22", "title": "\"삼전 나만 없어\" 포모에 울상이라면…\"덜 오른 이것 사라\" 전문가 조언", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"서울 무주택자, 결국 경기도로 쫓겨날 것\"…부동산 전문가의 경고", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"설악산 호텔 손님 절반이 외국인\"…한국 여행 지도가 바뀐다 [권용훈의 트렌드워치]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"술에서 바다 맛이?\"…한국서 유독 잘 팔린다는 '이 술' [현장+]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"쉬면 죄책감, 안 쉬면 스트레스\"…여유 잃은 30대 자영업자 '한숨'", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"스톤테리어 감성을 그대로\"..KCC글라스 홈씨씨 '숲 강마루 스톤'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"스페이스X 5G 기지국, 삼전 공급망 수혜 기대\"", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "\"승강기 교체만 10억\"…2030년 초고층 아파트 '유지보수 대란' 경고", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"씹고 뜯고 맛보고~ '이가탄' 상장\"...꽁꽁 언 IPO 시장 녹일까", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"아침밥·간식으로 초코파이\"…슈퍼마켓 먼지 닦으며 쌓은 정, 통했다[르포]", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"안주하면 바로 적자…포드·닛산 실패에서 배워라\"", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"어제 샀으면 14% 벌었네\"…중국발 호재에 대박 난 ETF 뭐길래", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "\"오늘도?\" 최고치 찍더니 '숨 고르기'…외인 '팔자'에 코스피 하락 마감", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"우리 애가 좋아해\" 한국 과자 쇼핑…'K간식 열풍' 앓는 베트남", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"월요일엔 또 무슨 악몽이\"…삼전닉스 개미들 멘탈도 '바닥' [분석+]", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "\"이자 1000만원에 세금만 154만원\"…은퇴자들 한숨", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"인구 감소 지역 공공시설 유지비, 서울의 20배\"…국가 재정 흔드는 '빈집 리스크'", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"일본 가서 샀으면 큰일 날 뻔\"…명품 30만원 싸게 산 비결 [박수림의 요즘 여기]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"일본·북한과 차원이 다르다!\" 현무-5 뒤 숨겨둔 진짜무기", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "\"일주일 만에 1년 수익 모두 증발\"…엔비디아 14% 폭락, 월가 초토화 'AI 대공포' [머니 시그널]", "source": "파이낸셜·증권"}
-{"date": "2026-11-22", "title": "\"재고 언제 풀리나\" 대기만 무려…난리 난 다이소 '5000원템'", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"전투기 뜰 때까지 버팁니다\"…밤새 불침번 서는 공무원 정체", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "\"정부안으론 못막는다\"…주가누르기 방지법, '하위 25%' 대신 'PBR 0.8배'로 가닥", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "\"주말마다 먹어요\"…백종원 '홍콩반점' 제친 '뜻밖의 식당' [권용훈의 트렌드워치]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"중국 자동차 수출 급증에 선박 부족\"… 현대글로비스, 내년 역대 최대 실적 전망", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "\"트럼프보다 시진핑\"…삼전닉스 물린 개미들 반색한 이유", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "\"한강벨트 꺾였는데 우리 동네는 왜 오르지\"…전월세난에 '풍선효과'", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "\"한국서 미중 정상 만난다\" 또 훈풍…미 증시 최고치 랠리[뉴욕마감]", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"현대차, CEO 인베스터 데이…신성장 계획 無, 관세 부담은 여전\"- 메리츠", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"호텔신라, DF1 영업 중단…면세 영업실적 개선 전망\"-교보", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"호텔신라, 인천공항 면세점 철수…영업익 개선될 것\"-대신증권", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "\"호황이어도 한푼이 아쉽네\"…대기업 절반 이상 기부금 삭감", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "\"흔들리는 삼성·하이닉스, 팔아야 할까?…내년 실적 '역대급 반전' 예고한 결정적 이유", "source": "파이낸셜뉴스"}
-{"date": "2026-11-22", "title": "&quot;듀레이션보다는 커브&quot;…노무라, 2·10년 스티프너 전략 제시", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "&quot;앤트로픽 '메가 IPO' 조정은 매수 기회…삼전닉스 팔 때 아니다&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "&quot;올해 국내 ESG채권 발행 16% 증가…내년엔 일반기업 참여 확대가 관건&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "'10월 인상 주장' 리사 쿡 &quot;인플레 용납 못할 수준…인내할 사치 없어&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "'10주년' 트와이스, 日 돔 40만 관객 동원…'에너미' 앨범 골드 인증 겹경사", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "'29만전자 vs 69만전자'… 목표주가 엇갈리는 이유", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "'5천피' 무너지고 美증시 급락…'AI 투매' 추가 충격오나", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "'AI 커닝' 비상, 경기도 중등 교사 임용시험에 전파탐지기 투입", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "'AI 테마' 한국·대만 증시 떠나더니…외국인 큰 손들 대신 몰려 '반전'", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "'AI병목 발생 인프라기업 투자 액티브' 등 ETF 2종 신규상장", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "'Who and what comes next': Analysts expect Nvidia investor uncertainty despite earnings beat", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "'거버넌스·회계·감사'로 주주 잡은 KT&G..사상 첫 6조클럽 눈앞", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "'구원투수'에서 '폭락 주범'으로…앤트로픽 시총 1090억 달러 증발에 월가 '네 탓 공방'", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "'새 성장축' 서비스 수출 15.5% 늘었지만…26년째 적자에 경쟁력 숙제", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "'수출 1조달러' 한국, 세계 4위 전망…반도체 빼면 세계 8위", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "'역대급'으로 커진 공포…\"AI 투자 축소, 반도체 주문 취소 이어질 수도\"", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "'의료용 기기 제조업' 엠비디, 코스닥 신규상장…24일 첫 거래", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "'폭락했으니 물타기할 타이밍?', 고수와 하수는 여기서 갈린다[인치범의 주식투자 부트캠프]", "source": "파이낸셜·증권"}
-{"date": "2026-11-22", "title": "'폭설·한파 대비' 익산시, 대형 민간 건축공사장 안전점검", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "'핫한 산업' 부품은 다 만든다…올해 주가 네배 넘게 뛴 '이 종목'", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "'해킹 피해' 디센트, 가상자산 앱 지갑 서비스 종료 수순", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "100년 이어진 美 달러 패권의 비밀…정권 초월한 '조직'의 실체는", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "15년 만에 필리핀서 '무상원조 특권' 구체화…현장 어려움 해소", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "1만원이면 천국이 따로 없다…2030 홀린 뜻밖의 명소 [권 기자의 내돈내산]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "1인가구 주택소유비중 역대 최고…5집 중 1집 '나 혼자 산다'", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "1인가구 주택소유율 역대 최고…주택 보유 55%는 1·2인 가구", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "27만원 vs 1만원대…'중간' 사라진 연말 뷔페 시장", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "29만전자 vs 69만전자…160만닉스 vs 470만닉스", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "3분기 신규 주담대 평균 2억1천451만원…622만원 늘어", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "42% 올랐던 증시, 결국 수익률 '마이너스'…코스피200 동일가중 음전", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "4년 만에 대중 무역흑자 돌아섰지만…반도체 빼면 적자 확대", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "4년 만의 대중 무역흑자에도 '경고'...반도체 빼면 '적자'", "source": "파이낸셜뉴스"}
-{"date": "2026-11-22", "title": "5%대 급락 '검은 금요일'…사흘만에 '5천피' 밑으로", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "5%대 급락 '검은 금요일'…코스피 4,800대로 후퇴, 10개월만 최저(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "50대 투자자 \"주식 평가액 55억원…대주주 양도세 피하려면\"[세무 재테크 Q&A]", "source": "파이낸셜·증권"}
-{"date": "2026-11-22", "title": "7주 만에 '3800조' 증발…'CEO 불륜' 쇼크에 섬뜩한 경고 [분석+]", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "[2027 대전망] 무너진 오천피…\"내가 산 가격 잊어라\" 2조 큰손의 조언", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "[AI돋보기] 해킹에 커닝까지…AI의 역습에 한국 사회 비상", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[AI픽] 시각장애인 돕는 AI 로봇까지…애플 아카데미 5년의 성과", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[게시판] NH농협은행, 기후금융·포용금융 강화 위한 ESG추진위원회", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[게시판] 교보증권, 창립 77주년 기념식·나눔 활동 진행", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[게시판] 기획처·중장기전략委, AI 확산 영향 논의", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[게시판] 대한주택관리사협회 신임 회장에 박병남 서울시회장", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[게시판] 미래에셋, '금융상품 지식 AI 검색' 서비스 개시", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[게시판] 신협, '신협자산관리회사' 창립…부실자산 관리 강화", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[게시판] 우리은행 발달장애 작가와 '원(WON) 아르떼 갤러리' 전시", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[게시판] 하나금융, 취약계층 어르신 1천명에 안전용품·보행기", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[게시판] 하나운용, 엔비디아·AI 반도체 전망 웹세미나", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[고래사냥] 'LG전자, PS일렉트로닉스, 코리아써키트, 휴네시온!' 오늘 장 궁금종목 분석", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[고래사냥] '블루엠텍, 아이씨티케이, 주성엔지니어링, 한컴위드!' 오늘 장 궁금종목 분석", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[금주핫템] 일리윤 '멀티베리어 페이셜'·템퍼 '어고 프로 스마트 베이스'", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[급등수사본부] 10월 APEC 통한 한한령 해제 수혜 기대 vs 10월 황금연휴·中 국경절 등 여행수요 급증 전망", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[김도형의 럭키7] 끝나지 않은 로봇주 '씨메스' 재공략 타이밍이 왔다, 목표가는?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[뉴욕 금가격] 증시 급락발 포지션 처분에 4%↓…3천500달러선 위태", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "[뉴욕마켓워치] 나스닥, 코로나 이후 최악의 한주…증시 패닉 속 채권↑달러↓", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "[뉴욕유가] 이란 불확실성에 WTI 사흘만에 상승…WTI, 0.93%↑", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "[뉴욕증시-1보] '시계 제로' 반도체주 패닉 장세…필리 10.7%↓", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "[뉴욕증시-주간전망] AI 투매에 흔들린 월가…PCE 물가 분수령", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "[뉴욕증시] '시계 제로' AI 테마 패닉 장세…필리 10.7%↓", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "[뉴욕채권] 단기물 주도 초강세…美 기술주 패닉에 '내달 동결' 고개", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "[뉴욕환시] 달러 소폭↓…기술주 투매에 급락 후 보합권 반등", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "[다음주 경제] 숨 고르기 한 기준금리, 인상할까…한은 성장률 전망은", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[다음주 재정경제부 등 경제부처 일정]", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "[다음주 한국은행 및 금융위·금감원 일정]", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "[단독] 국산 전기차 250만원 稅감면", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "[단독] 발전5사 '정부 공사'로 통합 땐 출자 61조…기후부도 난색", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "[단독] 한국 안방 노리는 中…정부 '250만원 카드' 꺼냈다", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "[더벨]'해킹 보안 강화' 나선 폴라리스오피스 \"2차피해 차단\"", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[더벨][이지트로닉스 줌인]2022년 상장 후 최대 손실 \"내년 BEP 목표\"", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[더벨][이지트로닉스 줌인]SKT 해킹사태 여파, 통신 매출 '뚝'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[더벨][이지트로닉스 줌인]인도·중국 해외사업 성과 '관건'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[더벨]네온테크, 150억 BW 덕에 성장·안정 '두 마리 토끼'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[더벨]다이나믹디자인, 광주 마이스터고 학생에 격려금 전달", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[더벨]원영식 희망기금, 수동휠체어 전달식", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[더벨]큐브엔터 아이들 우기, 신곡 'M.O.' \"자신감·두려움 없는 본성 담아\"", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[더벨]크레버스-퓨리오사AI, AI 기술 활용한 사업화 공동추진 MOU 체결", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[동포의 창] 동포청, 한상 네트워크 활용해 AI 스타트업 美 진출 지원", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[마감시황]코스피 4869 마감…외국인 1조2682억원 순매도, 양 시장 매도 사이드카", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "[무안소식] 전남농협, 계절근로자에 구급함 등 지원", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[문제적 섹터] 정책주로 부상한 로봇주…본격 담을 때?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[민선9기 서울] 서준오 노원구청장 \"베드타운 벗고 기업집중 경제도시로\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[바이오사이언스] 바이오의약품 임상 승인 203건…분기마다 증가", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[바이오스냅] GC녹십자, 차세대 RNA·LNP 기술 발표", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[박소운의 종가 공략] 반도체부터 에너지까지 지금 당장 알아야 할 예쁜 종목 '미코'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[박진섭의 황금선] 농심에 비해 지주사 주가 저평가 '농심홀딩스'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[부고] 이병상(삼성중공업 커뮤니케이션미디어그룹 프로)씨 별세", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "[부고] 이병상(삼성중공업 커뮤니케이션미디어그룹 프로)씨 본인상", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "[부고] 이창봉(삼성증권 이사)씨 장모상", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[부고]전우진(하나증권 유성금융센터장)씨 장인상", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[부동산캘린더] 내주 서울 경희궁 에피트 등 전국서 6천295가구 분양", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[성장의 온도차①] 수출 1조弗 축포 터졌는데…식당 '80만' 선 무너졌다", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "[성장의 온도차②]3% 후반 성장 전망에도 청년은 4년째 '취업 한파'", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "[성장의 온도차③]반도체 있어도 갈렸다…충북 29.8% 늘 때 충남 4.5% 줄어", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "[소셜＋] \"여전히 4개에 1천원?\"…SNS 타고 입소문 난 '초저가' 붕어빵집", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[속보] 급락장에 코스피 이어 코스닥서도 매도 사이드카", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "[속보] 또 '검은 금요일'…코스피·코스닥 5%대 급락 마감", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "[속보] 코스피, 4%대 급락에 매도 사이드카 발동", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[속보]국토부, 철도사고 재난 위기경보 '주의' 발령…수습 만전", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "[속보]소정리역서 화물열차 탈선…경부선 천안~소정리역 구간 운행 중지", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "[수익 내비게이터] 국책과제 정부출연금 증가 추세…AI 반도체 기술력 입증 '에이직랜드' VS 글로벌 시장 프리미엄 가전 브랜드로 경쟁력 강화 'LG전자'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[스팟]코스닥 0.97포인트(0.11%) 오른 858.08 출발", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[스팟]코스닥 6.00포인트(0.70%) 오른 863.11 마감", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[스팟]코스피 0.07포인트(0.00%) 내린 3461.23 출발", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[스팟]코스피 16.06포인트(0.46%) 내린 3445.24 마감", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[스페셜리스트] 금리인하 했지만 시장 여전히 불안, 주식+금 같이 들고 가자?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[신상잇슈] 동서식품 '겨울한정 카누캡슐'·팔도 '팔도비빔면 윈터에디션'", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[여의도 클라쓰] '제이엔비, 칩스앤미디어, 농심홀딩스' 클라쓰 올릴 종목은?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[여의도는 지금] 전화→PC→스마트폰…주식 주문, 다음은 AI 안경?", "source": "파이낸셜·증권"}
-{"date": "2026-11-22", "title": "[연합뉴스 이 시각 헤드라인] - 10:30", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[연합뉴스 이 시각 헤드라인] - 14:30", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[연합뉴스 이 시각 헤드라인] - 18:00", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[오늘의 테마] '뉴로모픽 반도체' VS '로봇'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[오후 시황] 코스피 5.4% 급락…코스피·코스닥 매도 사이드카 잇달아 발동", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "[올댓차이나] 中, 10월 일본에 희토류 자석 214.6t 수출…2개월 만에 200t 회복", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "[올댓차이나] 中, 바이두에 독금법 위반으로 벌금 처분", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "[외환] 美 기술주 투매에 1,340원대로 급등", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "[외환] 원/달러 환율 6.2원 오른 1,336.2원(15:30 기준가)", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[울산소식] 보이스피싱 피해 막은 새마을금고 직원에 경찰 감사장", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[웰컴 2천만] ② 관광도 '서울공화국'…지방 살려야 3천만 시대 온다", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[이달해 달달한10분] 정부가 칼빼든 해킹 사태! 케이사인, 보안주 탑픽?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[이재상의 하프타임 빅매치] 미투온 돌아온 상승 모멘텀! 美 따라가는 韓스테이블코인주", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[이창대의 잠금해제] 피지컬 AI 주도하는 MLCC 삼성전기 신고가부터가 진짜 기회", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[이항영의 월가이드] 뉴욕증시, 금리인하+기술주 투자에 사상최고치…시장 평가는?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[인사] 해양수산부", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[적중! 대박 예감] '농심, 티엑스알로보틱스, 다이버시파이드 에너지 컴퍼니' 예감 좋은 대박 종목은?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[종목상담소 주식민원처리반 1부] '미투온 vs 아이시티케이' ... 다음주 승자는?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[주식민원처리반 2부] 스마트레이더시스템 vs 파크시스템스, 매매 포인트는?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[주식민원처리반 3부] '녹십자, 실리콘투' 월요일에 선택할 이 종목은?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[집중분석] 하루 만에 바뀐 시장 분위기…9월 계절적 약세에도 강세장 지속?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[충북소식] '제20회 기업인의 날' 행사 개최", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[투자 알고리즘]덜 오른 핵심 섹터 찾기! 화장품주 지금 사면 하반기 수익률 극대화?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[투자 핫플레이스] 비만·당뇨·MASH·ADC 파이프라인 보유 '동아에스티'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[투자원정대 동행] 로체시스템즈 vs 클래시스 vs 엠디바이스, 공략법은?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[특징주] 이수페타시스, 목표가 하향속 16% 폭락 마감(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[팩트체크] 지점에서 현금 취급 안한다고?…'현금 없는 은행' 현황은", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "[포토] 반도체주 급락…코스피 4800선 마감", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "[포토] 제17회 '대한민국을 세운 손끝, 더 큰 내일을 짓다' 기념식", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "[포토] 현대차, LA오토쇼서 G80 하이브리드 공개", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "[필승매매 승부사] '삼현 '추천 한달만에 +111% 급등! 기세 이어갈 로봇주는? '에브리봇'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "[현장에서] 사이버 객장에서 만난 '삼전 20층' 개미", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "AI 랠리 변곡점 왔나…월가 &quot;버블 터졌다&quot; vs &quot;반등 여지 충분&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "AI 불확실성 vs 美 블랙프라이데이 기대…코스피 변동성 장세 [주간전망]", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "AI 투자 공포 확산…연말 랠리 가능할까 [월가 백브리핑]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "AI 투자금 55%가 생태계 내부에서 돈다…AI '빚잔치' 경고음", "source": "파이낸셜·증권"}
-{"date": "2026-11-22", "title": "AI로 내게 맞는 중소기업 찾는다…부산서 '청년 공감 잡 페스타'", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "America is definitely rich enough to fix Social Security and Medicare. Here’s how.", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "BNK금융 임직원, 부울경서 해양생태계 보전 '사회공헌의 날'", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "BTS 진, 96억원대 한남동 빌딩 매입…'지니빌딩' 이름 붙여", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "CU, 프리미엄 쌀 '수향미' 적용 간편식 130만개 판매", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "DGP, 유증·CB로 180억 조달…최대주주 변경·신사업 추진 '투트랙'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "ECB 정책위원 &quot;인플레 압력 여전히 상당&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show", "source": "CNBC·Finance"}
-{"date": "2026-11-22", "title": "Fed’s Waller says central bank may need to ‘shock people’ with half-point rate hike", "source": "CNBC·Finance"}
-{"date": "2026-11-22", "title": "Gap names new Athleta CEO, says Old Navy turnaround is seeing signs of progress", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "GS리테일 \"베트남서 중소 협력사 26억원 규모 수출상담 성과\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "GS리테일, 3Q 소비쿠폰 수혜…성장세 돌아설 것-IBK", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "HD현대 조선소 찾은 美해사청…함정 수주 탄력 받나", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "HEM파마 \"나이스헬스디바이스코퍼레이션 주식 22억에 추가취득\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "Here’s what’s been proven to help GLP-1 users from losing too much muscle from the drug", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "Home Depot names Richard McPhail as new CEO, beats earnings expectations", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "How a brutal week for stocks almost wiped out their gains for the entire year", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "How China is using summits to expand its global influence", "source": "CNBC·Finance"}
-{"date": "2026-11-22", "title": "HUG, 하나자산신탁과 전월세 안심신탁 양해각서…850가구 접수", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "I watched Trump, Xi and Putin gather in China. Here are my top takeaways", "source": "CNBC·Finance"}
-{"date": "2026-11-22", "title": "IBK자산운용, 첫 VC 콘테스트 열었다…지역 투자에 100억 배정", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "iH, '이주비 대출이자 대납에 95억 과세' 취소소송 승소", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "Is Social Security a Ponzi scheme? No. Don’t get carried away with 1930s-era prophecies of doom.", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "I’m in my 40s. Should I accept a lower pension in exchange for naming my husband or child as a beneficiary?", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "Japan core inflation soars to highest this year as energy subsidy expiry pushes up consumer prices", "source": "CNBC·Economy"}
-{"date": "2026-11-22", "title": "Japan exports in October surge 20.5%, beating estimates on robust chip shipments", "source": "CNBC·Economy"}
-{"date": "2026-11-22", "title": "JPMorgan is working on AI agent transactions that don’t involve humans", "source": "CNBC·Finance"}
-{"date": "2026-11-22", "title": "K-베이커리 페스티벌 사흘간 37만명 찾아…\"내년엔 세계 축제로\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "KB금융 떠나는 양종희 회장 \"어디에 있든 KB 맨\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "KB금융 신임 회장에 이재근, 자본시장 경쟁력 강화 나선다", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "KB금융, 인니 지주사 설립 속도…은행·증권·카드 모두 주주된다", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "KT 소액결제 사태 확대에…보안주 '불기둥'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "LG디스플레이, 3분기 영업익 시장 기대치 넘어설듯-키움증권", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "LG유플러스, 'AI 역량 강화' 초점 조직개편 단행", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "Lowe's posts strong online sales, raises outlook despite slow housing market", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "MBK, 롯데카드 '보안투자 소홀' 억울 \"71억→128억, 꾸준히 확대\"", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "Micron and Sandisk stocks might look like bargains, but analysts say that’s actually a red flag", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "My husband is happily retired at 64 and thinks I should keep working. Is he being fair?", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "My wife is bankrolling her family’s trips to New York and it’s draining our savings. Should I ask her to stop?", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "NDF, 1,345.20/ 1,345.60원…10.10원↑", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "Nvidia takes positive step forward with stronger sales outlook. Here’s our thoughts on the stock", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "Nvidia's Colette Kress tells Cramer: Employees and customers are not going anywhere", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "Off-price retailer TJX keeps its promise and the stock soars. We’re satisfied, for now", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "One thing Thanksgiving travelers can be thankful for: Gas prices are down 75 cents from this year’s peak", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "Palo Alto inks $4.5 billion deal for AI startup Applied Compute, shares pop 7% on earnings", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "Palo Alto stock jumps on earnings beat and company's big bet on securing open-weight models", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "Palo Alto stock surges as all signs point to how important cybersecurity is in the AI age", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "Peterson: Nvidia’s leadership crisis tests the chipmaker’s role as the ‘central bank of AI’", "source": "CNBC·Economy"}
-{"date": "2026-11-22", "title": "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means", "source": "CNBC·Economy"}
-{"date": "2026-11-22", "title": "Prediction markets outlook for stocks in 2026 dims amid AI sell-off", "source": "CNBC·Finance"}
-{"date": "2026-11-22", "title": "Putin says EU is losing industry, falling behind competition, ahead of meeting with Trump and Xi", "source": "CNBC·Finance"}
-{"date": "2026-11-22", "title": "Record diesel prices drive UK inflation to 1-year high of 3.6%", "source": "CNBC·Economy"}
-{"date": "2026-11-22", "title": "SK하이닉스, 日키옥시아 전환사채 주식으로 전환", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "SLL중앙, 추가청약으로 회사채 증액발행…최종 350억 모집", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "Southeast Asia’s data center boom leaned on Chinese demand. New U.S. rules put that pipeline at risk", "source": "CNBC·Economy"}
-{"date": "2026-11-22", "title": "Target shares rise 7% as retailer posts best sales growth in five years, hikes guidance", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "Tech outages are causing people to panic-buy. Costco is benefiting, Mizuho says", "source": "CNBC·Finance"}
-{"date": "2026-11-22", "title": "Tech outages are fueling a new doomsday economy", "source": "CNBC·Economy"}
-{"date": "2026-11-22", "title": "The bull market has a new problem. The 'smart money' is selling", "source": "CNBC·Finance"}
-{"date": "2026-11-22", "title": "Three things to watch as Trump, Xi and Putin meet in China", "source": "CNBC·Finance"}
-{"date": "2026-11-22", "title": "Trump praises ‘great relationship’ with Putin after meeting, as Ukraine war takes center stage", "source": "CNBC·Finance"}
-{"date": "2026-11-22", "title": "U.S.-China trade, Taiwan and tech tensions remain unresolved as Trump returns from Asia", "source": "CNBC·Finance"}
-{"date": "2026-11-22", "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "Warsh wants Fed officials to talk less. Instead, they’re talking more", "source": "CNBC·Finance"}
-{"date": "2026-11-22", "title": "Why Home Depot shares are falling despite an earnings beat — and how to proceed", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "With Jensen Huang gone, Colette Kress shows Nvidia is still at the center of AI", "source": "CNBC·Markets"}
-{"date": "2026-11-22", "title": "‘Buyers are out for blood’: With home sales at a record low, buyers are calling the shots", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "‘It’s downright dirty’: My brother moved in with our ailing mother and closed her bank account. What can I do?", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "‘I’m sick of flying’: I paid for priority boarding, but the overhead bins were full. Was I duped?", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "‘Never too late to start’: Practical investing advice from some of the top women in finance", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "‘Nvidia’s turmoil has me spooked’: Is it time to sell my stocks?", "source": "MarketWatch"}
-{"date": "2026-11-22", "title": "㈜코오롱 대표에 현대차 출신 한용빈", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "弗 약해질수록, 뜨거워지는 金", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "李대통령 &quot;5천500억 공익환수가 배임이면 일반 개발허가는 뭔가&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "李대통령 &quot;AI 데이터센터가 산업화시대 경부고속도로…인력·전력 지원&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "李대통령 &quot;수능 부정행위 포상금 1건당 최소 1억원…가담자 수만큼 가산&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "李대통령, 울산 전통시장 깜짝 방문…&quot;서민경제 내년엔 더 좋아질 것&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "美 국채가, 안전 선호 쏠림에 강세 지속…10년물 6bp↓", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "美 나이런 매그네틱스, 앨라배마에 18억＄투입 영구자석 공장 건설", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "美 해사청 대표단, HD현대 방문…“군수지원함·항만 현대화 협력”", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "美재무, '빅스텝' 월러 연준 이사 겨냥 &quot;다소 종잡을 수 없는 행보&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "韓 ESG채권 발행 16% 늘었지만…공공기관·은행 쏠림 심화", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "가입 즉시 받을까, 매달 받을까…정기예금 이자도 입맛대로", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "가자지구 35만 가구 집 잃어…주택 41만채 파손·붕괴", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "강남은 떨어지고 외곽은 올랐다…서울 집값 상승률 6개월 만에 최저", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "강원 의료기기 11개사, 독일서 726만달러 수출계약 성과", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "강원대 대학원에 국방반도체학과 신설…한화시스템 취업 연계", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "강원도, 글로벌 웰니스데이와 관광 협력…7개 기관 업무협약", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "같은 4,800선인데도…코스피 '1조클럽', 1월보다 11% 줄었다", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "같은 단지 아파트 실거래가로 매겨 증여세 1500만원↑…法 \"문제 없어\"", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "개미들 덮친 170조 폭탄…패닉셀 부른 '숨은 리스크' 있었다", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "개미들 피눈물 쏟아지는데…무디스가 본 '삼전닉스의 미래'", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "개점 5개월 만에…신세계百 '카테고릭' 아태 100대 커피숍 13위", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "거래소, 코스닥150 위클리옵션 상장…파생상품시장 개장 15분 앞당겨", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "건설경영협회 우수 건설기술 시상식…AI 활용 기술 등 선정", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "검은 금요일 맞은 亞증시…韓·日·대만, 일제히 4∼6%대 급락", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "경기도, 지역상생발전기금 4천억 미편성…시도 배분 차질 우려", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "경남신용보증재단 이사장 후보 재공모 끝 선정…인사청문 예정", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "경부선 소정리역서 화물열차 탈선…새마을·무궁화호 운행 중지(종합)", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "경부선 소정리역서 화물열차 탈선…일반열차 운행 중지", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "경부선 일반열차 정상 운행…화물열차 궤도이탈 복구 완료", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "경부선 화물열차 5량 탈선…국토부, 철도사고 위기경보 '주의' 발령", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "고려아연, ESG 평가 최고등급 'AAA'…지배구조도 한 단계 상승", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "고양시, 내달 14일 투자설명회…개발 현장도 방문", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "골드만삭스 \"공포 지수 9점 육박…다음 주 추가 투매 나올수도\"", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "공정위, 한화솔루션 등 현장조사…태양광 발전 패널 담합 의혹", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "공정위, 한화솔루션 등 현장조사…태양광 패널 담합 의혹(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "광주-일본 시코쿠 세무사회, 30년간 우호 교류", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "광주도시공사, 도심융합특구 예비사업시행자 지정", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "광주은행, 창립 58주년…\"지역 대표은행 새롭게 도약\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "국가기술자격 540종목 대대적 정비…수요 적은 시험부터 손본다", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "국가시험 AI 커닝 대비 182억 증액..실효성 확보는 미지수", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "국고채 금리 일제히 하락…3년물 연 3.642%", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "국고채 금리 일제히 하락…3년물 장중 연 3.669%", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "국민주의 배신…'불신의 늪' 빠진 삼전닉스, 반등 모멘텀은?", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "국제 금값, 14개월만에 최저…달러는 19개월 최고 수준", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "국제 유가 3주 연속 주간 하락세", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "국채선물, 美 기술주 투매에 상승…10년물 57틱↑", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "국토 2차관 \"화물열차 탈선 사고 엄중 인식…재발방지 대책 강구\"", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "국토부, 테슬라 '중국산 FSD' 보완 요구", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "금감원, 'AI 커닝' 세무사 수석 고소…회계사 시험서도 부정행위", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "급락장에 IPO시장 '꽁꽁'…잇단 상장철회에 공모청약 미달도", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "급락장에서도 로봇주는 약진…반도체 장비주 시총 제치기도", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "급성장에 주가 급등한 네오클라우드, AI 버블의 핵일까", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "기술 설명 '고작 2쪽'…테슬라, 중국산 FSD 허용 요청 제동", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "꽁치값 30% 뛰어도…'겨울 별미' 과메기 대박 이유 있었다 [프라이스&]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "나스닥 5% 폭락…시험대 오른 국내 증시, 반등 열쇠는 [다음주 주요 변수 미리보기]", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "나신평, SK이터닉스 전단채 'A3+' 평가…따라올 신평사 어디?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "내년 공동주택 공시가격 현실화율 69% 유지…5년째 동결", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "내년 회계사시험 'AI 부정' 대책 골몰…인원축소 전망", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "내달 강남권 첫 재초환 부담금…서울 52개 단지 1억1천만원씩", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "내달 철도망 발표 앞두고 '들썩'…\"교통 호재만 보고 사면 물려\" 경고도", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "냉랭한 증시에도 앤트로픽 담았다…액티브 ETF, 상장 첫날부터 매수", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "네이버, 글로벌 AI 업체 공세에도 국내 성과 거둘것-NH투자증권", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "노동부, 청주·전주서 '고용정책 팝업스토어'…청년에 직접 소개", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "노동장관, 'AI 커닝' 사태 속 첫 국가자격시험 현장 점검", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "노동장관, 건설현장 불시 점검…한파쉼터 없고 추락방지 부실", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "노후자금 몰빵했는데 어쩌나…25% 추락한 ETF 정체 [김연지의 연금빌드업]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "농식품부, 김치의 날 기념행사 개최…김장 체험·김치 홍보", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "뉴온, 추석맞이 99특가 프로모션…인기 건강기능식품 4종 특별 혜택가", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "뉴욕증시 급락, 앤트로픽 상장 상승 반납", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "뉴욕증시, 기술주 투심 위축 속 혼조 출발", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "다 깐 북한 vs 다 숨긴 한국 남북한 진짜 군사력 차이", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "달러-원, 뉴욕장서 1,340원 초반대 거래", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "달러-원, 야간 거래서 1,346원으로 급등…기술주 투매發 위험자산 회피", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "대구시, 내년부터 미취업 청년 시험 응시료 연 최대 12만원 지원", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "대만은 공매도 빗장 걸었는데…개미들 \"우리 당국은 뭐하나\"", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "덩치는 코끼리, 속도는 슈퍼카…'괴물 SUV'의 등장 [신차털기]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "디앤디파마텍, \"결과 속단 일러…하반기 비만치료제 기대감도\"-하나", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "디지털자산 시장 전면 규율…기본법 정부안 이번 주 공개", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "또 '한일 경제 동맹' 강조한 최태원…\"韓日 AI 플랫폼 만들자\"", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "로봇이 사람보다 낫다...퇴직연금 수익률 최대 44%", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "류재철 LG전자 사장 &quot;한계 뛰어넘는 제조 혁신 지속&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "마오타이 안 팔리자 위스키에 꽂힌 中…칭다오맥주까지 가세한 '위스키 전쟁'", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "머니투데이 오프라인 헤드라인-19일", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "메쎄이상 \"한산마케팅연구원 주식 74억원에 취득…지분율 100%\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "무안 국가산단 지정 연내 신청…앵커기업 확보가 '관건'", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "미 달러화, 낙폭 축소…AI 거품 우려에 안전자산 선호", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "미시간대 11월 소비자심리지수 51.5…1년 기대 인플레 '4.7→3.7%' 급락", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "반도체 소재 승부수 던진 미쓰이화학…주가 회복할수 있을까", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "반토막 났는데 \"주가 더 빠진다\"…하이닉스 결국 터졌다 [종목+]", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "배보다 큰 배꼽…계열사 상표권 없으면 사실상 적자 회사 13곳", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "배홍용 HL만도 수석부사장, 한국자동차공학회 '기술상'", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "베트남에 녹아든 오리온..\"브랜드 자체로 아우라, 꾸준히 사랑받길\"", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "병목구간 만난 SKT의 AIDC 수요 선점전략, 민관협력으로 돌파구 찾나", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "부실기업 퇴출 중단에 관리종목만 쌓여…\"제도 재정비\" 요구도", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "불법 고액알바 꼬임에 대마초 5천명분 밀수입…20대들 적발", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "불확실성의 시대…이사회는 무엇을 해야 하는가? [강진구의 회사법 뜨락]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "비트코인, 4개월만에 6만달러선 붕괴…AI주 투매發 위험회피(상보)", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "빅4 회계기업 \"AI로 돈 번다\"", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "빅히트 뮤직, 온·오프라인 글로벌 오디션 개최", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "빙그레 '클린라벨' 출시…고급 아이스크림 공략", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "뿌링클도 제친 옛날 맛?…3주 만에 30만개 팔린 치킨 [권용훈의 트렌드워치]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "사교육비 1조7000억 줄었다는데…우리 집만 늘었나? [아통진]", "source": "파이낸셜뉴스"}
-{"date": "2026-11-22", "title": "산업장관 \"수출 온기 확산하고 새로운 동력 발굴해야\"(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "산업장관, 경제6단체와 간담회…수출 질적성장 위한 협력 강조", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "산으로 간 러닝 열풍…아웃도어 새 먹거리로", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "삼성 메모리 수장 황상준…모바일은 최원준", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "삼성, 역대급 실적 반도체서만 사장 3명 승진", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "삼성전자, 메모리 반도체 빅사이클 호재…목표가 31%↑-한화", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "삼성전자, 전영현·노태문 체제 재신임", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "삼전 中에 칩 출하 중단? 7% 급락…하이닉스도 5.9%↓(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "삼전닉스 'PER 2배' 극단적 저평가…1000조 벌어도 못 믿는다", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "삼전닉스 '와르르'…코스피·코스닥 5%대 급락에 개미들 '비명'", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "삼전닉스 주주 1100만명…절반 이상이 '손실'", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "상장 3개월 만에 주가 2배↑·시총 1조↑…투자자 몰린 바이오주", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "상장 첫날부터 '따블'…KT·롯데카드 뚫리자 상한가 뚫는 보안주", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "서울 집값 상승에도 내집마련 기간 14→12년…왜 줄었나", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "서울시 \"세운4 보존방안 부결은 폭력적 행정…'몽니' 중단해야\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "세액공제 한도만 채우면 끝? IRP, 운용이 더 중요", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "세종시, 하반기 최우수 적극행정에 '삼성전기 투자유치'", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "손대는 곳마다 '초토화'…中 '필승 공식' 또 통했다", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "송동춘 풍전비철 회장, 금탑산업훈장…갈바륨 국산화", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "송미령 농식품장관, 농촌 사회연대경제 활성화 간담회", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "수억 부담금에 '술렁'…조합들 소송 불사·절감책 찾기 분주[재초환 후폭풍③]", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "수출 1조달러 시대…벌어들인 달러는 얼마나 서울환시로 돌아올까", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "스타벅스, '부드러운 생크림 카스텔라' 11년 만에 700원 인상", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "스페이스X 코딩 플랫폼 '커서', 중국 AI 모델 사용 중단 검토", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "스페이스X 통신망 깔면 누가 돈 버나…국내 수혜주 찾아보니", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "시니어 채용 나선 GS리테일...'더 라이프 스타일 박람회'서 채용 설명", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "시련의 '빚투'…40대 마통 연체액 올해 들어 82% 증가", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "시장 급락 초래한 엔비디아 'SEC 조사'...\"AI 순환 금융도 주시\"", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "신라면세점 인천공항 '담배·주류 사업권' 반납..롯데 다시 입성할까?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "신용카드학회 \"금리 인상기 연체율 상승…선제 관리해야\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "실업률 2.2% 그대로인데…일자리 못 구한 청년 비중은 커졌다[세쓸통]", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "아모레퍼시픽, 산업부 '2026 굿디자인 어워드'서 4건 수상", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "아파트 옆동 실거래가로 증여세 부과…법원 \"문제 없어\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "앤트로픽 상장 열풍, 코인 시장으로…공모주도 토큰으로 산다", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "앤트로픽 상장에도 꺼진 AI 기대…소프트뱅크 장중 16% 폭락", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "앤트로픽 상장은 '마지막 불꽃놀이'...FT의 경고 [월가 업&다운]", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "앤트로픽, 총 조달액 935억 달러 기록…스페이스X 제치고 사상 최대", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "앤트로픽, 프리마켓서 9% ↓…기술주 투심 위축", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "약 1조8000억 쏟아부었다…현대모비스, '미래차' 혁신 이끈다", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "에스투더블유, 상장 첫날 '따블' 성공", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "엔비디아 흔들릴 때 판을 뒤집을 기회 10년 전부터 준비한 진짜 대항마가 온다", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "엔비디아, AI 테마 투매에 '와르르'…알파벳에 밀려 시총 4위로", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "연준의 극과 극 금리 전망에 혼란…그래도 비둘기파가 다수[오미주]", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "오늘의 프리미엄9 콘텐츠 다이제스트(11월 20일)", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "오버 매칭된 듀레이션 갭에 보험사 스트립 채권 관심도 '뚝'", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "오픈런 찹쌀떡 몸값 3천억…'올해 전망'이냐 '작년 성적'이냐", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "온라인서 자신감 얻은 소상공인 60곳, 코엑스서 소비자 만난다", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "올해 고추 재배면적 역대 최소에도 생산량은 3.1%↑…기상 양호", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "외교1차관, 우루과이에 메르코수르 무역협정 재개 협조 당부", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "외국인 유학생 30만명 시대…\"핵심은 비자 아닌 단절 없는 경로\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "외국환시세(11월20일·15:30 기준가)", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "외인매도에 5,000선도 깨진 코스피…호재에도 '받아줄 돈이 없다'", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "요금은 묶이고, 빚은 쌓이고…한계 몰린 한전·가스公, 사장들까지 나섰다", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "우대금리 축소 이달까지 자체점검…10년 고정금리 논의 곧 착수", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "우리운용 \"미국 단기채 공모주 펀드, 앤트로픽 IPO 물량 배정\"", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "울고 있는 1100만 삼전닉스 주주… 10명 중 6~7명이 손실중", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "울산 5개 구·군, 29년째 동결된 공영주차장 요금 인상 건의키로", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "울주군, 지방세 성실납세자 경품 추첨…660명 온누리상품권", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "웃돈 주고 샀는데 가짜?…애플·BMW 의심에 기업들 '초비상' [김리안의 에네르기파WAR]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "원빈, 12년 전 21억에 산 성수동 건물 지금은…\"그래도 영화 좀 찍자\"", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "원주 미용의료기기 기업 5곳, 홍콩서 165만 달러 수출 상담", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "유럽 스마트폰 시장 13년 만에 최악…삼성 점유율 1위", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "유아 자연체험공간 '제주꿈새미', 제주건축문화대상 수상", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "은평구, 25일 청년 주거 지원 '전월세 안심 아카데미'", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "이엠앤아이, '경기도 제조로봇 이니셔티브' 도입실증 과제 주관기관 선정", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "이재용의 원픽…\"될 사람이 됐다\" 엔비디아 뚫은 30년 삼성맨 [강경주의 테크X]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "이형일, 오늘 '긴급 F4회의' 소집…AI 투매發 증시 급락 점검", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "인텔, 1.8나노급 파운드리 수주 [한경 프리미엄9 TODAY]", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "작년 '시세 17억원' 주택자산 보유 30대 1만8천명…1년새 70%↑", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "잠실 '엘리트'도 집값 하락 본격화…30억 붕괴 초읽기", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "재건축 운명 가른 2017년…반포124 '0원' vs 트리니원 '3.5억'[재초환 후폭풍②]", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "재초환 20년만에 현실화…산정·배분 기준 놓고 갈등 불씨[재초환 후폭풍①]", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "전력망 막혀 늦어졌던 '농촌 태양광'…ESS로 활로 뚫는다", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "정점식 \"정부, 블랙먼데이 가능성 대비 긴급조치 준비해야\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "제17회 건설기능인의 날…26년 배관공 박천수씨 철탑산업훈장", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "제주반도체 \"종속회사 H에 260억원 출자\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "젠슨 황 사임 뒤 잇단 폭로…이사회엔 거짓 해명, 직원들엔 폭언", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "종로 '경희궁 에피트'·영등포 '해링턴 문래' 등 이번주 6295가구 청약", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "종묘 앞 세운4구역 재개발 당장 어렵다…보존 방안 심의 '부결'", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "주 4.5일제 시동 걸자 \"불기둥\"…로봇주 들썩이자 나온 '경고'", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "주가 폭락에도 1.5조 담았다…삼전닉스 또 베팅한 개미들", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "주민번호·계좌까지 유출…컬리도 뚫린 유통업계", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "주병기 \"플랫폼사업자 시장력, 흉기될수도…후진적 법 개정해야\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "주유소 기름값 27주째 하락…서울 휘발유 평균도 1천800원대로", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "중·미 넘어 유럽·중남미까지…K-라면 연간 수출 20억달러 육박", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "중국 AI의 미래가 여기에?…연초 대비 58% 뛴 14억명의 플랫폼", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "중국차에 매출 다 뺐겼는데 대주주가 중국차...?", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "중기중앙회, 부산서 청년 취업 지원 행사…AI로 강소기업 탐색", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "중진공, 재도전응원본부 IR 데모데이…\"투자유치 기회 확대\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "증권주 목표가, 증권사가 줄줄이 내렸다", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "증시 급락에 위험회피…국고채 금리 일제히 하락(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "지난달 카드론 잔액 42조6천701억원…4개월 만에 증가", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "지드래곤 청담동 빌딩, 9년 만에 2배…173억원 육박", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "지스타 참가한 인도네시아 \"게이머 1억9천만명…국가 역점산업\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "지엔코, 30억원 제3자배정 유상증자", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "지원금 늘면 산후조리원 이용료도 오를라…정부, 공개체계 개선", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "지지선 붕괴된 엔비디아…\"100달러 밑으로 갈수도\"", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "집값 10% 넘게 오른 서울 외곽…아직 전고점 못 넘은 곳들도", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "창립 55주년 한샘 '쌤페스타'..\"전국 매장서 최대 85% 할인\"", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "창원산 파프리카 3t 일본으로…올해 첫 수출", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "철도노조도 내일부터 준법투쟁…열차 운행 차질 빚나", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "첨단전략산업 육성에 15조 채권 발행…기업 대출금리 영향은?", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "청주서 주말부부 하지만…내 집 마련은 무조건 '이곳'으로", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "초고수들, 나스닥 데뷔 성공 앤트로픽 대규모 매수… SK하닉 ADR은 차익실현", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "최태원 &quot;韓·日 기업·대학, 함께 AI 인재 육성하자&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "춘천바이오산업진흥원, '칩 위의 실험실' 산업화 생산기반 확충", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "춘천시, 외국인주민 지원 경진대회 장려상…'LINK 모델' 발표", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "취약계층 돌봄·주거·교육 힘쓴 '올해의 사회적기업' 12곳 선정", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "카르나AI아시아, AI 건강관리 기술로 산업보건 분야 공략", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "카지노에 외국인 몰려오는데…혼자 웃은 파라다이스 [류은혁의 유통기한]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "코스피 15% 하락했는데…AI 무장한 GS건설 주가, 상대적 '선방'", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "코스피 5%대 급락…증권가 \"이 지표 보고 저점매수해야\"", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "코스피 급락 속 '코스닥 활성화'?…대만은 규제 강화, '검은 월요일' 또 손 놓나 [증시는 왜]", "source": "파이낸셜·증권"}
-{"date": "2026-11-22", "title": "코스피 급락에도 금융지주 선방…고금리·주주환원 기대", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "코스피 이어 코스닥도 매도 사이드카…삼성전자·하이닉스 6%대 급락", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "코스피 이어 코스닥도 매도 사이드카…삼전닉스 6%대 급락(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "코스피 장중 최고치 경신하고 숨고르기…외국인·기관 매도", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "코스피 추락 어디까지…앤트로픽 역대급 IPO에도 투심 회복 실패(종합)", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "코스피 희망이 보인다 9,000p 시대 다시 옵니다", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "코스피, 4%대 급락…매도 사이드카 발동", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "코스피, 4%대 급락에 5,000선 밑으로…삼전닉스, 5~6%↓", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "코스피와 따로 가는 달러-원…하반기 들어 역상관 약화", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "큐로셀 \"CAR-T 치료제 림카토에 내달부터 건강보험 적용\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "크레버스, 퓨리오사AI와 교육AI 인프라 통합 업무협약 체결", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "키움증권, '키움 콥데이' 행사 성료…국내 주요 기관투자자 초청", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "태백 관광객·철도 여객 늘었지만 인구·산업지표는 감소", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "태백시 \"2조원대 미래산업 추진…일자리 1천800개 기대\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "테슬라 돌풍에 對중국 자동차 무역적자 6조원 역대 최대", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "통상본부장, 우루과이와 메르코수르 무역협정 재개 논의", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "트럼프 &quot;美 아닌 다른 나라에 데이터센터 지으면 엄청난 세금 부과&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "트럼프 &quot;금리 너무 높아…매우 정치적인 연준 때문&quot;(상보)", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "트럼프 &quot;젠슨 황, 사과하고 엔비디아에 복귀하길…두 번째 기회 줘야&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "트럼프, 민주당과 협력 신용카드 금리 10% 상한 추진", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "파생 시장에서 포착된 신호 대상승장 조짐이 보입니다", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "평택시, 반도체 세수 증가에 2027년 본예산안 첫 4조원대 편성", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "푸본현대생명, 100세까지 암케어보험 출시…암 전조단계도 보장", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "프랭클린템플턴 \"연준 고용시장 둔화 우려…향후 경제지표 따라 대응할 듯\"", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "하림펫푸드, 고양이 습식 사료 '더리얼 캣 파테' 4종 출시", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "학원도 아닌데 초등생들 우르르…방학 풍경 확 달라졌다 [차이나 워치]", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "한국 배터리주는 아직인데…최고가 새로 쓴 CATL의 이유[차이나는 중국]", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "한국소비자중심기업協, 제20회 임원협의회 개최", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "한국예탁결제원 '2025년 실기주과실 찾아주기 캠페인' 개최", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "한솔홈데코, '톤맞춤 인테리어'로 집안 전체를 하나로 통일", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "한신평 \"롯데카드, 개인정보유출로 중장기 신용도 타격\"", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "한은 올해 성장 눈높이 3%대 후반 전망…\"내년 더 올릴 수도\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "한은, 석 달 만에 금리 인상 재개 전망…\"내년까지 긴축\"", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "한진칼 우선주까지 상한가…증권가 &quot;단기간 경영권 이전 가능성↓&quot;", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "한한령 해제 기대에 K콘텐츠주 '들썩'…분산 투자 전략은 [이수의 ETF줌인]", "source": "한국경제·증권"}
-{"date": "2026-11-22", "title": "행안부 평가는 최고, 시 감사서는 무더기 지적 '전주시설공단'", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "현대百, 한부모가족 생활시설 개선 지원", "source": "한국경제·경제"}
-{"date": "2026-11-22", "title": "현실화율 동결에도…서울 고가 단지 '세 부담 확대' 전망", "source": "연합인포맥스"}
-{"date": "2026-11-22", "title": "호르무즈 해협 인근 오만 해역서 유조선 잇따라 피격…이란 \"기뢰 폭발\"", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "호텔신라, 인천공항 면세점 철수에…면세주 강세", "source": "머니투데이·증권"}
-{"date": "2026-11-22", "title": "혼다·도요타, 다카타 에어백 파열 위험에 160만대 리콜", "source": "뉴시스·경제"}
-{"date": "2026-11-22", "title": "환율, 강달러·주가 급락에 6.2원 오른 1,336.2원", "source": "연합뉴스·경제"}
-{"date": "2026-11-22", "title": "휠체어타고 기저귀차며 인지장애 위장…보험금 15억원 챙겨", "source": "연합뉴스·경제"}
 {"date": "2026-11-23", "title": "\"10년만에 절호의 기회 왔다\"…한주만에 대박난 '이 ETF' 정체", "source": "한국경제·증권"}
 {"date": "2026-11-23", "title": "\"18억인데 싸게 느껴져\"…쿼드러플 역세권에 집 앞 백화점 '해링턴 플레이스 문래'[르포]", "source": "뉴시스·경제"}
 {"date": "2026-11-23", "title": "\"1만피 되면 매도하려고 했는데 결혼도 미룰 판\"…전 국민 '비명'", "source": "한국경제·증권"}
@@ -21733,3 +20534,686 @@
 {"date": "2026-12-20", "title": "李대통령, 방미 중 강금실 국정원장·홍익표 통일장관 임명 재가", "source": "연합인포맥스"}
 {"date": "2026-12-20", "title": "李대통령, 북미대화 추진 강조…트럼프, 北 대화 의지 재확인", "source": "연합인포맥스"}
 {"date": "2026-12-20", "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "\"16년 버텼더니 4배 껑충\"...이승엽, 성수동 빌딩 1167억 대박", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "\"20억 낮춰도 안 팔려\"…고가주택 떨어지고 중저가 아파트 오르는 이유", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "\"8만전자 찍는데 우리는\" 개미 속 태우는 현대차…증권가 엇갈린 시선", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"AI로 소비자 반응 예측\"…달파, 470억원 규모 시리즈 A 투자 유치", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "\"AI에 개인정보 입력 주의\"…삼정KPMG, 중학생 570명 보안교육", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "\"Open AI와 제휴로 카카오 레벨업 기대\"…장 초반 3%대 강세", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"SK, 에코플랜트 완전 자회사 편입에 주주환원 확대 기대\"", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "\"中企 AI 전환 2~3년 지원…대기업은 상생 실적 따라 차등화\"", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "\"美 주식, 다음주엔 팔고 10월에 사라\"…계절적 약세 맞을까[오미주]", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"강남 아직 바닥 아니다\"…전문가가 전망한 내년 상반기 집값", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "\"거래대금 줄어도 잘 버틴다\"…NH증권 목표가 '3만5000원'", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "\"귀찮게 뭘 일일이 찾아봐, 제일 싼 걸로 사줘\"…AI 비서 열풍에 위태로워진 돈줄 [주末머니]", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "\"다시 18만전자·120만닉스 되려면 30년?\"…반도체 전문가 섬뜩 경고", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "\"돈놀이 투자하면 고수익\" 온라인 모임서 43억 가로챈 40대 실형", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "\"두산에너빌리티, 가스·증기터빈 수주 가능성\"...4거래일 연속 상승 마감", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "\"마통 1억 되죠?\" 회계사 합격증 내밀어도…2000만원도 못 받고 당혹", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"맥도날드 22년 납품\"…스틱인베, 육가공업체에 700억 투자", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "\"맥주도 소주도 덜 팔렸는데 돈을 더 벌었다고?\"…손익계산서 속 188억원의 비밀 [주末머니]", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "\"모든 가전 구독·렌탈 총비용 표시해야\"…소비자정책위 권고", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "\"미세먼지 예보로 응급의료비 연 1000억원 절감\"…KEI 분석", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "\"반도체 공급과잉 아직 이르다\" 빅테크, 2028년 메모리까지 선점 경쟁[주末머니]", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "\"산타랠리 20번 중 17번 코스닥이 이겼다…변수는 美 연기금\"", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "\"삼성역 연결 언제?\"…국민연금, GTX-A 인프라투자 '발동동'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"삼전 나만 없어\" 포모에 울상이라면…\"덜 오른 이것 사라\" 전문가 조언", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"세금 안 내면 못 나간다\"…전주시, 141명 출국금지 추진", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "\"스톤테리어 감성을 그대로\"..KCC글라스 홈씨씨 '숲 강마루 스톤'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"승강기 교체에만 95억\"…명품 아파트가 '노후의 짐' 되는 이유", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "\"씹고 뜯고 맛보고~ '이가탄' 상장\"...꽁꽁 언 IPO 시장 녹일까", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"아침밥·간식으로 초코파이\"…슈퍼마켓 먼지 닦으며 쌓은 정, 통했다[르포]", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"연금저축도 맡기세요\" 한투證 MP랩 출시", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "\"오늘도?\" 최고치 찍더니 '숨 고르기'…외인 '팔자'에 코스피 하락 마감", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"오락가락 증시에 테마형 '부담'\"…'지수형+초과수익' ETF 출시 '봇물'", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "\"우리 애가 좋아해\" 한국 과자 쇼핑…'K간식 열풍' 앓는 베트남", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"원자재 공동구매로 원가 절감\"…한국주물공업협동조합, 중기협동조합 종합대상", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "\"월급의 힘을 믿었다\"...2500만 원 반지하서 '50억 자산가' 된 교수", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "\"전기차 생산라인이 ESS로…\" 엠플러스, 100억 규모 설비 전환 수주", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "\"전문·생활 체육 균형발전\"…화성시-한국스포츠과학원 업무협약", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "\"정부 지원에 무임승차\"…與, 전략수출기금 강행", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "\"쿠팡 와우멤버십·이츠 무료배달 결합, 끼워팔기 단정 어려워\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "\"쿠팡만 하는 게 아닌데\"…무료배달 '끼워팔기' 재심사 쟁점은 [권용훈의 트렌드워치]", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "\"한국서 미중 정상 만난다\" 또 훈풍…미 증시 최고치 랠리[뉴욕마감]", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"현대차, CEO 인베스터 데이…신성장 계획 無, 관세 부담은 여전\"- 메리츠", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"현대차가 돌아왔다\"…이재용 GV90·아틀라스 쌍끌이 주가 폭발 [분석+]", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "\"호텔신라, DF1 영업 중단…면세 영업실적 개선 전망\"-교보", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "\"호텔신라, 인천공항 면세점 철수…영업익 개선될 것\"-대신증권", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "'10주년' 트와이스, 日 돔 40만 관객 동원…'에너미' 앨범 골드 인증 겹경사", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "'TIGER 코리아배당다우존스·은행고배당플러스TOP10 ETF', 12월 정기변경 실시", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "'거버넌스·회계·감사'로 주주 잡은 KT&G..사상 첫 6조클럽 눈앞", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "'놀텍' 적응증 확대 기대감…일양약품 17%대 급등[종목NOW]", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "'대출 옥죄기' 계속…이찬진 금감원장 \"내년에도 가계대출 총량규제 유효\"", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "'돈 불려줘 'AI에 맡겼다가…2주 만에 '대참사' 벌어졌다", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "'두더지 굴'파는 美사모대출 문제…사모펀드, 생보사 인수해 대출에 활용", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "'딥시크 돌풍'은 옛말…중국이 美 AI 거품 붕괴 바라는 이유", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "'루닛·수아랩' 발굴한 정지우…SBVA 부사장 승진", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "'리딩방'으로 변모하는 MTS 커뮤니티…금감원, 디지털 플랫폼 가이드 마련", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "'밥만 먹고 가시게요?' 역발상 통했다…연매출 1위 '초대박' [트렌드+]", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "'삼성전자, 딱 7일 남았다'…개미들이 달력 확인하는 이유 [분석+]", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "'어벤져스: 둠스데이', 북미 개봉 흥행 역대 1위…혹평에 월가 우려", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "'역대급 실적' 냈는데 외면받는 이 업종[주末머니]", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "'영종 바이오특화단지' 개발계획안 통과…187개사 입주 희망", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "'요원한 미래 기술'의 반란…해킹 공포가 앞당긴 양자컴퓨팅 투자 열풍", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "'장기투자 세제' 띄운 금융당국…배당소득 분리과세 확대할까", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "'중국車 규제' 훈풍… 현대차그룹주 일제히 상승", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "'지주사 상속세' 셈법 바뀐다…내년 시행령에 촉각", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "'킹 달러' 언제까지 계속될까…내년초 환율 1200원대 전망하는 이유[주末머니]", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "'퇴근길 주식거래' 하루 1조씩 오가지만… 공시 공백은 숙제", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "'특징주 기사 선행매매' 12억 챙긴 前 기자 1심 징역형", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "1.8조 마천1구역, 조건 완화한 3차 현설에 '현대건설' 참석", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "12월 수출 789억달러로 역대 최대", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor", "source": "MarketWatch"}
+{"date": "2026-12-22", "title": "1기 신도시 내년 특별정비구역 물량 9.9만가구로 확대…일산 3.1만", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "1조원 찍고 상승분 반납…엔키화이트햇, 4분기 실적이 시험대", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "2027년 통합재정사업성과평가 시작…2700여개 재정사업 검증", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "3300억원 규모 해외 황제사택·7800억원대 역외 비자금 세무조사 나선다", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "364일 계약·수당 차별…공공부문 10곳 중 8곳 노동법 위반", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "3천조원 굴리는 세계최대국부펀드…\"美투자 대폭 줄여야\"", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "40만원 코앞서 미끄러진 안랩…오후 들어 보안주 줄줄이 상승분 반납[종목NOW]", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "4800원 햄버거 세트 속 장난감 뭐길래…4개에 6만원 부른다", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "5대 은행 기업 정기예금, 작년보다 132조원 늘었다", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "[30분 주총 바꾸자]①\"3일간 1700곳 우르르 개최…'30분짜리 통과의례' 변해야 할 때\"", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "[30분 주총 바꾸자]②전 OECD 기업거버넌스 헤드 “韓 전자주총 도입은 진전…모범지침 마련해야”", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "[PE는 지금] \"버티면 더 준다\"…공개매수 학습효과에 골머리 앓는 PEF", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "[亞증시-종합] 일제히 상승…美 반도체 규제 우려에도 정책 기대", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "[게시판] CJ제일제당, 스타트업 육성 프로그램 '프론티어랩스' 6기 시연회", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[게시판] 한투증권, 보건복지부 먹거리 지원사업 '우수 후원기업' 선정", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[경제스냅] 금융위원장, '사람 살리는 금융' 캠페인 참여", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[경제스냅] 서금원, 맞춤형 금융 상담 'AI 대국민 서비스' 공개", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[경제스냅] 우리금융, 청소년 극단과 창작 금융 뮤지컬 공연", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[경제스냅] 우리카드-교보SBI저축 전략적 제휴…체크카드 출시", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[경제스냅] 중소기업기술마켓 연간 구매액 1조원 달성 기념행사", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[고래사냥] 'LG전자, PS일렉트로닉스, 코리아써키트, 휴네시온!' 오늘 장 궁금종목 분석", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[고래사냥] '블루엠텍, 아이씨티케이, 주성엔지니어링, 한컴위드!' 오늘 장 궁금종목 분석", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[굿모닝 증시]코스피 산타랠리 시험대…11일째 떠난 외국인 돌아올까", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "[급등수사본부] 10월 APEC 통한 한한령 해제 수혜 기대 vs 10월 황금연휴·中 국경절 등 여행수요 급증 전망", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[김도형의 럭키7] 끝나지 않은 로봇주 '씨메스' 재공략 타이밍이 왔다, 목표가는?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[단독] \"메모리 수요 여전히 강하다\"…삼성, AI 불확실성에도 HBM 증산", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "[단독] HBM에 20조+α…삼성, 물량 총공세", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "[단독]정부, 업종 바꾼 기업 '가업상속공제' 미리 심사한다…내년 시행령 반영", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[더벨]'해킹 보안 강화' 나선 폴라리스오피스 \"2차피해 차단\"", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[더벨][이지트로닉스 줌인]2022년 상장 후 최대 손실 \"내년 BEP 목표\"", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[더벨][이지트로닉스 줌인]SKT 해킹사태 여파, 통신 매출 '뚝'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[더벨][이지트로닉스 줌인]인도·중국 해외사업 성과 '관건'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[더벨]네온테크, 150억 BW 덕에 성장·안정 '두 마리 토끼'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[더벨]다이나믹디자인, 광주 마이스터고 학생에 격려금 전달", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[더벨]원영식 희망기금, 수동휠체어 전달식", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[더벨]큐브엔터 아이들 우기, 신곡 'M.O.' \"자신감·두려움 없는 본성 담아\"", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[더벨]크레버스-퓨리오사AI, AI 기술 활용한 사업화 공동추진 MOU 체결", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[도쿄증시-마감] 닛케이, 61,000선 회복…반도체 종목 희비 엇갈려", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "[도쿄환시] 달러-엔, 개입 경계감 속 소폭 하락", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "[마감시황]현대차 15% 급등·삼성전기 100만원 탈환…기관 1.3조 매수에 코스피 5290선", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "[문제적 섹터] 정책주로 부상한 로봇주…본격 담을 때?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[박소운의 종가 공략] 반도체부터 에너지까지 지금 당장 알아야 할 예쁜 종목 '미코'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[박진섭의 황금선] 농심에 비해 지주사 주가 저평가 '농심홀딩스'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[반려동물] 사료 선택·예방 검진…일상 건강관리로 진화하는 펫업계", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[부고]전우진(하나증권 유성금융센터장)씨 장인상", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[부고]최은상(요진건설산업 회장)씨 모친상", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[속보] 中, 기준금리 1년물 LPR 3.0% 5년물 3.5%…19개월 연속 동결", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[속보] 코스피, 2.7% 급등한 5,290 마감…코스닥 1.6%↑", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[속보] 코스피, 62.46p(1.21%) 오른 5212.94 출발…코스닥 1.33%↑", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "[속보]내년 1분기 전기요금 동결…연료비 조정단가 kWh당 5원 유지", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "[속보]한전, 연료비조정단가 ㎾h당 +5원 적용…19분기째 최대치 유지", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[수익 내비게이터] 국책과제 정부출연금 증가 추세…AI 반도체 기술력 입증 '에이직랜드' VS 글로벌 시장 프리미엄 가전 브랜드로 경쟁력 강화 'LG전자'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[스팟]코스닥 0.97포인트(0.11%) 오른 858.08 출발", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[스팟]코스닥 6.00포인트(0.70%) 오른 863.11 마감", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[스팟]코스피 0.07포인트(0.00%) 내린 3461.23 출발", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[스팟]코스피 16.06포인트(0.46%) 내린 3445.24 마감", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[스페셜리스트] 금리인하 했지만 시장 여전히 불안, 주식+금 같이 들고 가자?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[여의도 클라쓰] '제이엔비, 칩스앤미디어, 농심홀딩스' 클라쓰 올릴 종목은?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[연합뉴스 이 시각 헤드라인] - 14:30", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[연합뉴스 이 시각 헤드라인] - 18:00", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[오늘의 테마] '뉴로모픽 반도체' VS '로봇'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[오전시황] 현대차 10% 급등에 30만원 탈환…안랩 19% 뛰고 유전체株 줄상한가", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "[오후시황] 현대차 14% 급등에 삼전닉스도 반등…코스피 장중 5300선 탈환", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "[올댓차이나] 11월 대만 IT매출 116.8조원·54%↑…\"AI 서버 산업기기로 확산\"", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[올댓차이나] 中 증시, 경기 부양책 기대에 상승세 마감…창업판 1.15%↑", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[올댓차이나] 中 증시, 혼조 개장 후 매수세에 상승…창업판 0.79%↑", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[올댓차이나] 中 첨단기업 4곳 홍콩 IPO 동시 진행…최대 3645억원 조달", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[올댓차이나] 中, 기준금리 1년물 LPR 3.0%·5년물 3.5%…19개월째 유지", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[올댓차이나] 대만 증시, 美 증시 강세에 나흘째 상승 마감…2.82%↑", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[올댓차이나] 위안화 기준치 1달러=6.7083위안…0.034% 절하", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[올댓차이나] 홍콩 증시, 주말 美 기술주 강세에 상승 마감…H주 1.18%↑", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[올댓차이나] 홍콩 증시, 주말 美 기술주 강세에 상승 지속…H주 1.0%↑", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[외환-마감] 코스피 상승·네고에 외인 선물 '팔자'…1,330원 초반대로", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "[외환] 원/달러 환율 5.7원 내린 1,332.4원(15:30 기준가)", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[월가 톡톡] BTS 싱가포르 공연, 1억6천500만달러 경제 효과", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "[이달해 달달한10분] 정부가 칼빼든 해킹 사태! 케이사인, 보안주 탑픽?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[이재상의 하프타임 빅매치] 미투온 돌아온 상승 모멘텀! 美 따라가는 韓스테이블코인주", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[이창대의 잠금해제] 피지컬 AI 주도하는 MLCC 삼성전기 신고가부터가 진짜 기회", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[이항영의 월가이드] 뉴욕증시, 금리인하+기술주 투자에 사상최고치…시장 평가는?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[인사] NH투자증권", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "[인사] 국세청", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[인사] 신용회복위원회", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "[인사] 지식재산처", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[일문일답] 이찬진 \"삼전닉스 착시효과 분명…가계대출 총량관리 유효\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[적중! 대박 예감] '농심, 티엑스알로보틱스, 다이버시파이드 에너지 컴퍼니' 예감 좋은 대박 종목은?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[종목상담소 주식민원처리반 1부] '미투온 vs 아이시티케이' ... 다음주 승자는?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[주末머니]\"손보사 배당 재개 기대 커진다...'톱픽'은 현대해상\"", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "[주末머니]\"주가 급락한 ○○주 저점 매수 기회\"", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "[주末머니]실적 바닥 찍고 신사업 날개…주목받는 자동차 중소형주", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "[주간 뉴욕증시] 산타 랠리 기대 속 물가지표·대중 반도체 규제 변수", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "[주식민원처리반 2부] 스마트레이더시스템 vs 파크시스템스, 매매 포인트는?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[주식민원처리반 3부] '녹십자, 실리콘투' 월요일에 선택할 이 종목은?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[중국증시-마감] 美 대중 반도체 규제 우려에도 상승…정책 기대", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "[증시-마감] 코스피, 2.7% 상승…외인은 12거래일째 '팔자'", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "[집중분석] 하루 만에 바뀐 시장 분위기…9월 계절적 약세에도 강세장 지속?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[채권-마감] 중단기 금리 강보합…위험선호보다 강한 크레디트물 매수세", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "[클릭 e종목]\"한국주강, 1000억 잉곳 공급계약에 실적 도약\"", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "[투자 알고리즘]덜 오른 핵심 섹터 찾기! 화장품주 지금 사면 하반기 수익률 극대화?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[투자 핫플레이스] 비만·당뇨·MASH·ADC 파이프라인 보유 '동아에스티'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[투자원정대 동행] 로체시스템즈 vs 클래시스 vs 엠디바이스, 공략법은?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "[특징주] 인터엑스, 코스닥 입성 첫날 58% 급등 마감(종합)", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[특징주] 일양약품, 항궤양제 '놀텍' 적응증 확대 가능성에 급등", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[특징주] 일양약품, 항궤양제 '놀텍' 적응증 확대 가능성에 상한가(종합)", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[특징주] 철강주 약세 마감…알래스카 LNG 불확실성에 中 가격 하락(종합)", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "[포토] 삼성전자 4.21% 급등…코스피 5300선 턱밑 마감", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "[포토] 수출 대한민국, 12월도 역대 최대", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "[포토] 하나금융, 대전에 포용금융 거점", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "[필승매매 승부사] '삼현 '추천 한달만에 +111% 급등! 기세 이어갈 로봇주는? '에브리봇'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "AI 에이전트 매출 비중 50% 돌파…\"와이즈넛, 올해 누적 흑자 전환\" [클릭 e종목]", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "AI 에이전트 활용해 주식거래…로빈후드, 챗GPT·뮤즈·그록 연동 허용", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "AI 혁명에 유럽 세수 '비상'…로봇세·토큰세 대안으로 거론", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "AI로 기장 자동화…삼일PwC·크몽 맞손", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "AI로 행정서류 자동 작성·영농일지 기록…농관원, 업무혁신 속도", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "AI에 주식 맡겼다가 3분의 1 증발…손실 87%는 '이것'에서 나왔다", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "AI해킹 공포의 역설…오픈AI·앤스로픽 돈 벌고, 반도체 수요 확대[주末머니]", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches", "source": "MarketWatch"}
+{"date": "2026-12-22", "title": "Arm·오픈AI에 자산 75% 몰빵…휘청거리는 '손정의 제국'", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers", "source": "MarketWatch"}
+{"date": "2026-12-22", "title": "BIS &quot;올해 원화 변동, 펀더멘털보다 리스크 프리미엄이 주도&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "BNK경남은행, 지방은행 첫 전입세대정보 온라인 연계서비스", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "Capital One to buy Cars.com for about $993 million", "source": "CNBC·Finance"}
+{"date": "2026-12-22", "title": "Christmas tree indicator points to cautious consumer spending", "source": "CNBC·Finance"}
+{"date": "2026-12-22", "title": "CJ푸드빌·농식품부 \"미국 뚜레쥬르 K-포도 한정 메뉴 3종 완판\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound", "source": "CNBC·Markets"}
+{"date": "2026-12-22", "title": "DGP, 유증·CB로 180억 조달…최대주주 변경·신사업 추진 '투트랙'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "DI동일, 로봇 위탁생산 시장 진출", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "DI동일, 로봇 제조 법인 'DI로보틱스' 설립…피지컬 AI 진출", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "DL이앤씨 노조, 청와대에 사내갑질 개입 촉구 탄원서 제출", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "E8, 강원 GPU 팜 운영플랫폼 구축사업 수주", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "EU, '숨은 무역장벽' 찾는다…모든 FTA 재검토에 한국도 영향권", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "EY한영, 대학생 사업계획 경연대회 '그로스 투 프로페셔널' 개최", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks", "source": "CNBC·Markets"}
+{"date": "2026-12-22", "title": "FX스와프, 연말 달러수요에 대체로 하락…바이셀 우위", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "GS건설, 도시정비 수주 11조 돌파…창사 이래 최대 실적", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "GS리테일, 3Q 소비쿠폰 수혜…성장세 돌아설 것-IBK", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "GTX 삼성역, 재시공 대신 기둥 보강…내년 상반기 무정차 통과", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "GTX-A 삼성역 내년 5~6월 무정차 통과 추진…철근 누락 기둥 80개 보강", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "HLB제넥스, 서비푸드와 업무협약…단백질 식품 소재로 사업 확대", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "HUG, 국토부 공직복무관리 우수기관 선정…부패 방지·내부통제 강화", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "HUG, 사장 공백 속 임단협 체결…24년 연속 무분규", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "ING &quot;BOJ 매파적 금리 인상에도 엔화 강세 제한적…164~165엔 가능성&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "IPARK현대산업, 숙대입구역세권 재개발 수주…올해 누적 6.7조원 돌파", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주… 5596억 규모", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "IPARK현산, 5천600억원 숙대입구역세권 도시정비형 재개발 수주", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "IRS 금리 소폭 하락…연말 한산한 분위기 속 소극적 움직임", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "Is it fair to ask a family member for a loan right before Christmas?", "source": "MarketWatch"}
+{"date": "2026-12-22", "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year", "source": "CNBC·Economy"}
+{"date": "2026-12-22", "title": "JW중외제약 GLP-1 신약 '보팡글루타이드', 국내 임상 3상 승인", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "KB증권 '스마트앱어워드 2026' 아이어워즈 특별대상 수상", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "KIC, 뉴욕서 AI 시대 투자전략 논의…\"분산투자 필요성 ↑\"", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "KODEX ETF 분배금 더 빨리 받는다…지급 시기 하루 단축", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "KODEX ETF 분배금 하루 당겨 받는다", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "KODEX ETF, 내년 분배금 지급 하루 빨라진다", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "KT 소액결제 사태 확대에…보안주 '불기둥'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "K배터리株 열풍, 3년만에 악몽으로", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "K자본시장포럼 \"내년 과세체계 합리화·인프라 선진화 등 논의\"", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "LG디스플레이, 3분기 영업익 시장 기대치 넘어설듯-키움증권", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "LG생활건강, 내년 세포라 입점 기반 북미 소비자 접점 확대", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "LG화학, 보육원에 성탄 선물 전달", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "LH, 3기신도시 야간경관 개선…보행·생태 고려한 조명 기준 마련", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "LS전선, 美 희토류 영구자석 공장 내년 착공", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "LX, 중기부 장관 표창 수상…공간정보 창업·시장 안착 지원", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "MBK, 롯데카드 '보안투자 소홀' 억울 \"71억→128억, 꾸준히 확대\"", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?", "source": "MarketWatch"}
+{"date": "2026-12-22", "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops", "source": "CNBC·Markets"}
+{"date": "2026-12-22", "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand", "source": "CNBC·Markets"}
+{"date": "2026-12-22", "title": "More Epstein files may be released in days. Here’s how it could hit stocks.", "source": "MarketWatch"}
+{"date": "2026-12-22", "title": "MS CEO \"AI 발전할수록 보안 비용 늘어…방치하면 '영구적 세금'\"", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?", "source": "MarketWatch"}
+{"date": "2026-12-22", "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.", "source": "MarketWatch"}
+{"date": "2026-12-22", "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates", "source": "CNBC·Finance"}
+{"date": "2026-12-22", "title": "NH-Amundi운용, 연말연시 맞아 '명동밥집' 배식 봉사활동", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "NH아문디운용, 연말 맞아 취약계층에 따뜻한 한 끼", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "NH투자증권, AX본부장에 카카오 출신 이형주 상무 선임", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "Nike misses earnings and revenue estimates as sales drop in all key markets", "source": "CNBC·Markets"}
+{"date": "2026-12-22", "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing", "source": "CNBC·Finance"}
+{"date": "2026-12-22", "title": "RPS 체제 마지막 육상풍력 입찰…300MW 공고, 공공트랙 첫 도입", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "SBVA, 신임 부사장으로 정지우 전무 선임", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "SH, 힐스테이트마포더퍼스트 등 장기전세주택 1천582세대 모집", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "SLL중앙, 추가청약으로 회사채 증액발행…최종 350억 모집", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "SM그룹 삼환기업, 한파 대비 건설현장 안전점검", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "That pre-Christmas bump isn’t a ‘Santa Claus rally’ — here’s why the difference matters for your money", "source": "MarketWatch"}
+{"date": "2026-12-22", "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?", "source": "CNBC·Finance"}
+{"date": "2026-12-22", "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid", "source": "CNBC·Finance"}
+{"date": "2026-12-22", "title": "VIP운용 \"법원, 대원산업 장부 열람 가처분 일부 인용\"", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "YG엔터 지분 '텐센트뮤직엔터'로 이동…전략적 협력 강화", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement", "source": "MarketWatch"}
+{"date": "2026-12-22", "title": "中, 3년5개월 만에 '반도체 핵심소재' 갈륨 미국 수출…11월 505㎏", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "中에 밀리고 CB에 치이고…2차전지社 '생존 기로'", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "對美 투자 이어 무역 불균형 압박까지…'트럼프 청구서'에 바빠진 당국", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "弗 약해질수록, 뜨거워지는 金", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "日, 내년 추경·본예산 150조엔 이상 검토…방위비 13조엔 돌파", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "美 PCE에 달린 글로벌 증시…\"고금리 우려 해소되면 랠리 재개\"", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "美 S&P500 초과수익 노린다…삼성액티브운용, ETF 신규 상장", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "美 반도체 수출통제법 상원 통과…中 뚫은 K소부장 타격 받나", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "美배터리 시장 2년만에 반등…\"내년 K배터리 투자 분기점\"", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "與, 금융사 사외이사 연임 금지도 만지작", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "車 줄고 신재생 증가…바뀐 군산 산업지도", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "靑 \"한은 이전과 국가신인도 관련없어…집단행동 적절한지 의문\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "靑 &quot;한은 집단행동 부적절…국가 시책 흔드는 시도&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "韓·대만이 반도체 팔아 번 달러, 美 증시로 돌아갈까…월가 '칩달러' 논쟁", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "가상자산 2029년 과세 준비 본격화…민관합동 워킹그룹 출범", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "가전 렌탈 총비용 표시 확대 추진…중고 전기차 보증기준 마련", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "강원도, 폐광지역 실직근로자 재취업에 1인 최대 200만원", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "개인정보 규제 강화에 돈 몰리는 보안시장…MDS테크 사업 확장", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "거래소, 코스닥150 위클리옵션 상장…파생상품시장 개장 15분 앞당겨", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "건강기능식품협회, 초록우산과 한부모가정 등에 14억 지원", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "건설기업노조, DL이앤씨 노동청 고발…&quot;야간 12시간·7일 연속 근무&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "건설주 LNG 5조 수주·SOC 투자 겹호재…\"톱픽은 GS건설·계룡건설\"", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "겨울철 전기요금 묶였다", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "경기 하이브리드차 채권매입 의무화 반년…800억 기금 재원 확보", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "경남기록원, 겨울방학 고교생·학부모 대상 진로탐색 프로그램", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "고객에서 AI 동맹으로 달라진 신년 메시지", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "공공부문 비정규직 퇴직금 회피용 '364일 계약' 345건 적발", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "공정위, 해약환급금 안 준 상조업체 조흥에 과태료 500만원", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "공제회노조 \"지방이전 결사반대…회원 노후 망칠 수도 있다\"", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "관행적 농지 임대차·휴경 행정처분 3년간 중지…농지 특별법 법사위 통과", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "관행적 농지 임대차·휴경, 내년 4월부터 3년간 처분 유예", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "광군제서 가능성 확인한 '마르디'…中서 승부수 띄운다 [주末머니]", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "광해광업공단, 설계경제성 검토로 광해방지사업비 282억원 절감", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "광화문·남산…스타벅스, 다시 '공간'을 판다", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "교보證, 기관용 사모펀드 진출…내년 1000억 규모", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "교보증권, 기관전용 사모펀드 GP 등록…IB 사업 영역 확대", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "교보증권, 기관전용 사모펀드 시장 진출…내년 1000억원 펀드 조성 추진", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "교보증권, 기관전용 사모펀드 운용한다…IB 사업 영역 확대", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "구광모 \"AI는 반드시 잡아야 할 기회\"", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "국고채 금리 대체로 하락…3년물 장중 연 3.541%", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "국고채 금리 일제히 하락…3년물 연 3.528%", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "국내 상장사 영구채 발행액 40% 늘어", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "국내 상주 외국인 180만명 돌파…취업자도 118만명 '역대 최대'", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "국내 상주 외국인 180만명 첫 돌파…취업자도 118만명 '역대 최대'", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "국립해양조사원, '2027년 조류표' 간행…예보 지점 217곳으로 확대", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "국세청, 역외탈세 정조준…법인 35곳·개인 11명 조사", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "국토부 \"GTX-A 개통 차질, 구상금 청구 규모 서울시와 협의\"", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "국토안전관리원, 내진 전문가 양성 지원…1월19일까지 선착순", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "국토안전원, 초등학생 대상 그린리모델링 교육 실시", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "국힘 &quot;한은, 李정권 ATM 아냐…경제 안전판 희생시키지 말라&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "군산항, 해상풍력 기자재 수송 기지로…1천200억원 민간 투자", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "금요일엔 27만원, 월요일엔 31만원…현대차에 무슨 일이", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "금투협, K-자본시장포럼 8차례 개최…자본시장 미래 전략 논의", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "급성장에 주가 급등한 네오클라우드, AI 버블의 핵일까", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "기업 4곳 중 3곳 \"내년 노사관계 더 불안\"…최근 10년간 최고", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "기후부, 환경관리 우수 지자체 6곳 선정…대통령상은 예천군", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "나라살림 한눈에 보고 AI로 분석…'모두의 재정' 공개", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "나신평 &quot;SK인천석유화학, 신용등급 하향검토 대상&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "나신평, SK이터닉스 전단채 'A3+' 평가…따라올 신평사 어디?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "남동발전, 400MW 해남 태양광 PF 5819억원 약정…태양광 첫 국민성장펀드 유치", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "남부발전, 연료 수송선을 '바다 위 테스트베드'로…조선기자재 실증 지원", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "내년 1기 신도시 특별정비구역 지정 가능 물량 9만9천가구", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "내년 1기 신도시 특별정비구역 지정 물량 9.9만호…기본계획 대비 4배", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "내년 1분기 전기요금 동결…연료비 조정단가 '+5원' 유지", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "내년 1분기 전기요금 동결…연료비 조정단가 19분기째 '+5원' 유지", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "내년 1월 전국 아파트 입주 1만가구…올해 1월의 반토막", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "내년 금융권 'AI 해킹' 우려…홍콩 금융사, 보안 예산 늘린다", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "내년 농식품바우처 지원금 25% 인상…수산물도 구매 가능", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "네이버, 글로벌 AI 업체 공세에도 국내 성과 거둘것-NH투자증권", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "네타냐후 사라지니 기름값 떨어지네…내년엔 물가 안정될까[주末머니]", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "농관원 \"중국산 쌀 국산 둔갑? 사실 아냐\"…법적 대응", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "농식품부 혁신정책실장, 수도권 첫 영농형태양광 준공지 시찰", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "눈 맞으며 거리로 나선 한은 직원들…&quot;응급실이 환자 떠나면 안 돼&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "뉴온, 추석맞이 99특가 프로모션…인기 건강기능식품 4종 특별 혜택가", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "뉴욕증시, 기술주 강세에 상승 출발", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "니프코코리아, 현대차와 개발한 차량용 액세서리로 신기술 인증", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "단일종목 레버리지 ETF 상폐 논의부터 비트코인 급락까지 이시각 주요뉴스", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "달러-원, 뉴욕장서 1,330원 초반대 거래", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "대구시 노동감독과 신설 추진…민주노총 \"노동계 참여 보장해야\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "대구참여연대 \"한은 지방 이전 반대, 자체 연구 결과마저 부정\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "대동 자회사 대동기어도 법정관리 위기", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "대만 가권지수, 금융안정기금 확대 기대에 상승…장중 3%↑", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "대봉엘에스, 차세대 피부 전달 기술로 소재 경쟁력 높인다", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "대신증권, 숏폼 동영상 플랫폼에 IR채널 개설…\"다양한 투자 정보 제공\"", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "대우건설, GTX 금정역 재개발 수주…도시정비 수주 8조 돌파", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "대우건설, 올해 도시정비 수주 8조1천374억원…창사 이래 최대", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "대우건설, 올해 도시정비 수주액 8조 돌파…창사 이래 최대", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "대전교도소 이전 속도…LH 위탁개발, 예타 대상 선정", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "대체투자 전성시대, 여섯 자산군 담은 개론서 출간", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "대출 거절된 취약계층에 복지서비스 안내…금융사 95곳 참여", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "도쿄증시, 美 기술주 훈풍에 상승 출발…AI·반도체주 강세", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "도쿄증시, 상승세 지속…닛케이지수 6만1400선 회복", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "돌묵상어·붉은갯도요 등 해양보호생물 4종 신규 지정", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "돌묵상어·붉은어깨도요 등 4종 해양보호생물 지정…총 95종", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "두산에너빌리티 들썩…美 텍사스 발전소 수혜 기대감", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "디앤디파마텍, \"결과 속단 일러…하반기 비만치료제 기대감도\"-하나", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "램프 사업 떼어내고 로봇에 힘 싣는 현대모비스…목표가 58만원으로 상향", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "러트닉의 젠슨 황 옹호·마이크론 호실적…AI 공포 줄자 반도체주 반등", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "로보틱스·피지컬 AI 기대감 폭발…현대차그룹주·협력사 일제히 '강세'", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "로봇이 사람보다 낫다...퇴직연금 수익률 최대 44%", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "롯데월드 부산, 'Night of wonder, 별빛정원' 야간 콘텐츠 선봬", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "마이크론 '어닝 서프라이즈'…SOL 채권혼합형 주목", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "맵스리얼티, 주당 150원 배당 결정…당초 목표 웃돌아", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "머니투데이 오프라인 헤드라인-19일", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "멀미나는 AI주 대신 '배당성장주' 담아볼까", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "문익환 목사 '통일의 집', 국가유산 된다", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "미 국채가 하락…증시 산타 랠리 기대감에 10년물 5%대 재진입", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "미 달러화 약세…산타랠리 기대감 속 위험선호 확산", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "미래대응기금, 주식·채권 뺀 자금 전부 MMF에…'9조 실탄' 어디로", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "미래에셋운용, 신한은행 퇴직연금 RA 일임서비스 제공", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "미래에셋운용, 신한은행 퇴직연금 로보어드바이저 일임서비스 제공", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "미래운용, '글로벌 메모리 완제품 제조사 10곳 투자' 첫 ETF 상장", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "믿었던 비상금마저 초비상…'이 통장' 가진 직장인들 난리", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "바닷물 흐름 방향·세기 한눈에…'2027년 조류표' 간행", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "박남춘 인천공항 사장 \"국내선 신규 취항 손실, 지자체도 분담해야\"(종합)", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "박순철 울산경제일자리진흥원장 후보 인사청문회…전문성 검증", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "박완수 경남지사 \"공공일자리 사업 맡을 주식회사 설립하자\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "박홍근 \"2045 국가발전전략, 정책·예산 통해 실현되도록 최선\"", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "박홍근 &quot;재정 여력 커진 지금이 경제 체질 개선 적기&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "반도체 호황 이후는…정부, 한국 경제 새 성장 동력 모색", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "배경훈 \"2030년 피지컬AI 1강…외국산 플랫폼 국산화 서둘러야\"(종합)", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "배경훈 &quot;피지컬 AI 승부처는 데이터…내년 실증랩 집중 투자&quot;(종합)", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "배당주 변수된 '해킹·주가누르기 방지법'", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "배우자 업체와 서류로만 사고팔아 52% 차익…보조금 부정수급 34건 적발", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "배우자 업체와 허위거래…보조금 부정수급 적발해 15억 환수", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "벅셔가 다시 항공주 사들이는 이유 [한경 프리미엄9 TODAY]", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "베트남에 녹아든 오리온..\"브랜드 자체로 아우라, 꾸준히 사랑받길\"", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "보령시-수소연료전지산업협회-대우건설, 신재생에너지 육성 협약", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "복지부, 제3기 보건의료 통상자문단 민간위원 10명 위촉", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "부산 시민단체·상공계, 가덕신공항 특별법 조속 입법 촉구", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "부산연구원 \"지역 상장사 종합주가지수, 경제지표로 활용해야\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "부산진해경자청, 건축인허가 활기", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "부산진해경자청, 올해 건축인허가 실적 46.5% 증가", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "부산항만공사, 日 선사 ONE와 환적 물동량 확대 협력", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "부실 신협, 경영개선명령 안 따르면 영업정지·인가취소", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "불법사금융 피해 신고하면 경찰에 곧바로 수사 의뢰", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "블루포인트, 인바디라이크 1기 성과 공개…제품 출시·기기탑재 연결", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "비대면진료 6년 만에 제도화…플랫폼 너머 '의료 AI·진단기기' 주목", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "비트맥스, 460억원 제3자배정 유상증자", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "비트코인 '양자컴퓨터 대비' 어쩌나…개발자들도 입장 갈렸다 [크립트브리핑]", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "비트코인 2.5%↓·이더리움 5.7%↑... 보안 위협 신속 대응 기대감 반영", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "비트코인보다 잘 버틴 이더리움…\"양자 위협 대응 기대감 갈렸다\" [크립토브리핑]", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "빅4 회계기업 \"AI로 돈 번다\"", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "빅히트 뮤직, 온·오프라인 글로벌 오디션 개최", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "산업부, 역대 최대 949억원 수출바우처 지원…기업당 최대 2억원", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "산업부·과기부, 사이버 기술유출 차단…반도체·자동차 보안 집중점검", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "삼성디스플레이 OLED '퀀텀 크로마' 검증 통과", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "삼성물산, 주당배당금 3배 뛴다…반도체 공사 수주도 역대 최대 전망", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "삼성액티브운용, 'KoAct 미국S&P500액티브' 22일 상장", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "삼성액티브운용, 'KoAct 미국S&P500액티브' 신규 상장", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "삼성운용, 'KODEX 코스닥150커버드콜액티브' 22일 상장", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "삼성운용, 내년 'KODEX ETF' 분배금 지급 하루 당긴다", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "삼성전자, 내년 HBM 출하량 SK하이닉스 제치고 1위 전망", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "삼성전자, 메모리 반도체 빅사이클 호재…목표가 31%↑-한화", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑(종합)", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "삼성증권, 발행어음형 CMA 고객에 현금 지급 이벤트", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "삼일PwC, AI에 기장 맡긴다…크몽과 '회계 자동화' 시장 공략", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "삼전닉스 반등에 코스피 2%대 상승", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "삼전닉스 장비 '中 반입 재승인' 여부 촉각", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "삼전닉스 지금 사야 하나…과거 폭락장서 평균 수익률 101% 나온 업종은[주末머니]", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "삼정KPMG, 중학생 대상 'KPMG 글로벌 사이버 데이' 성료", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "삼표시멘트, 삼척 취약계층 어르신 도시락 배달 차량 2대 지원", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "상장 3개월 만에 주가 2배↑·시총 1조↑…투자자 몰린 바이오주", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "상장 첫날부터 '따블'…KT·롯데카드 뚫리자 상한가 뚫는 보안주", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "상장기업 영구채 발행 40% 급증…'숨겨진 빚' 주의보", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "상장사협의회, 창립 53주년 기념 CI 새단장", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "상장협, 창립 53주년 맞아 새로운 '금빛 CI' 공개", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "상조 해약환급금 안 준 조흥…공정위, 지급명령·과태료 500만원", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "상호금융 구조개편 TF 출범…부실 조합 기준 강화한다", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "상호금융 구조개편 본격 추진…부실조합 관리도 강화", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "새마을금고, 상시감시 악성앱 탐지 시스템 도입…상호금융 최초", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "서민금융에 주거복지까지…월 50만원 신용카드도 추진", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "서부발전, '체인지메이커' 3명 시상…상금 2000만원으로 확대", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "서울 올라갔으면 인생 달라졌을까…8년째 '소득 0원' 눈물", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "서울 집값 결국 마이너스…공공·민간 통계 모두 하락", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "서장훈, 양재 이어 홍대 빌딩도 매각 추진…2채 매도 희망가 650억", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "서학 초고수들, 반도체 상승 베팅하며 엔비디아 집어…6% 내린 마이크론도 담아", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "석화·철강에 메스 댄 정부, 2차전지엔 미온적", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "성탄절 카드 대신 날아든 청구서 폭탄…'K배터리' 줄도산 공포", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "세계 화교 경제인 3000명 서울로…세계화상대회 24년 만에 유치", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "소재 양산·수요예측까지…공급망 지키는 中企", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "속초시, 유휴 어린이집 증축해 농공단지 근로자 기숙사로", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "수산자원공단, 안산 풍도 해역에 전복 12만8000여마리 방류", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "순천대 의대 예정 부지, 개발행위 제한지역 지정", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "숨만 쉬어도 하루에 115억 줄줄…'210조 빚더미' 한전 어쩌나", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "스마트레이더시스템, '2026년 방산혁신기업' 선정", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "스트래티지, 비트코인 8주 연속 매입…평가손실 260억弗", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "스페이스X, 스타십 발사 연기에도 주가 상승…이달 12% 올라", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "시니어 채용 나선 GS리테일...'더 라이프 스타일 박람회'서 채용 설명", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "신라면세점 인천공항 '담배·주류 사업권' 반납..롯데 다시 입성할까?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "신라면세점은 왜 아이돌 아닌 '말많은 배우' 김남길을 내세웠을까", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "신세계까사, 아동용 침실 가구 시리즈 '헤이븐' 출시", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "신청 넘치는 AI 데이터센터...사업은 왜 지지부진할까 [fn 인사이트]", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "신한은행, '신한 슈퍼SOL' 퇴직연금 로보어드바이저 일임서비스", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "실적·주주환원 정보도 숏폼으로…대신증권, IR 채널 개설", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "싱가포르 당국, 엔비디아 고객사 메가스피드 추가 제재 검토", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "싱가포르, 엔비디아 칩 中 우회 공급 의혹 메가스피드 추가 조치 예고", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "씨티즌스, 알파벳 클래스A 목표주가 515달러로 상향", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "아이엘, 자동차부품 공장서 휴머노이드 작업 영상 공개…피지컬AI 사업 확대", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "아이텍, 넥스플렉스 인수 위해 900억 유증…\"25% 할인으로 주주와 과실 공유\"", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "아파트 4채 중 1채는 30년 초과…원도심 신축 희소성 커져", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "애드쿠아, '웹어워드코리아 2026' 2개 부문 대상 수상", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "앤스로픽 주가 뛰자 ETF 수익률도 달린다", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "앤트로픽, 나스닥 100 지수 편입…지수 비중 2% 안팎 예상", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "앱튼, 117억원 유상증자…비트맥스㈜에 제3자배정", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "양 시장 상승 출발… 외국인 매수세 귀환은 아직", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "양대노총 \"초광역특구 노동특례 폐기\"…특위 가동에 반발", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "양대노총 국회 '초광역특구 특위' 가동에 반발…\"입법 중단하라\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "양자컴ETF '뜀박질'…\"금융사 PQC 도입 속도\"", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "양자컴퓨터發 금융보안 위협…핑거, '차세대 암호기술' 검증", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "어린이 자전거 타는 법 가르쳤더니…동네 가게 매출 3배로", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "어촌어항공단, 22~23일 '수산물 자조금 어울림장터'…김·광어·굴 등 6개 품목", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "에너지정보문화재단, 교사연구회 성과공유회…20개 연구회 에너지 교육자료 공유", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "에스투더블유, 상장 첫날 '따블' 성공", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "에이비엘바이오 \"담도암 치료제 후보 임상기술료 80억원 수령\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "에이치케이, 반도체 클러스터 1차 협력사에 대형 레이저 절단기 공급", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "에코글로우, 로봇·3D스캐너 신사업 투자…거래재개·실적 개선 '투트랙'", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "엔화, 美 금리인상 전망에 1달러=161엔대 후반 하락 출발", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "엘-에리언 &quot;연준 인사들, 1월 금리 인상 기대 강화…정책 딜레마 심화&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "연말 똑똑한 배당주 투자하려면…\"정보 유출 기업 피하고 '이 곳' 주목해야\"", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "연준의 극과 극 금리 전망에 혼란…그래도 비둘기파가 다수[오미주]", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 21일)", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "오브젠, 전배문 대표 과기부총리 표창 수상…에이전틱 AI 기술력 인정", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "오세훈, 한은 세종이전에 \"경제수도 서울이라며 중앙은행 빼나\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "올리브영, 美에 3호점 열어…내년 상반기 7곳으로 확대", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "올해 북한 식량작물 생산량 485만8000t…가뭄에 전년比 0.9%↓", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "올해 중소기업협동조합 대상에 한국주물공업협동조합", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "외국인 취업자 118만명…임금근로자 절반 월 200만∼300만원", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "외국환시세(12월21일·15:30 기준가)", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "우리은행 AI 에이전트 250개 도입한다…대출 심사기간 40% 단축", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "우리은행, AI 에이전트 250여개 도입한다", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "우리은행장 \"AX로 고객 금융혜택 확대\"…해킹에는 거듭 사과", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "우상호 강원지사 \"성과 많았던 6개월…내년은 정주 여건 개선\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "우진엔텍, 원자력발전소 해체용 방사선 동시측정 영상장치 개발", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "원·달러 환율, 5.7원 내린 1332.4원 (오후 3시30분)", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "원·달러 환율, 6.7원 내린 1338.1원(오후 3시30분)", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "월가 \"산타 랠리 이미 시작됐을 수도\"…크리스마스 앞두고 낙관론 확산", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "월수입 890만원→400만원 반토막 위기…주담대 2.6억 안고 버틸 수 있을까", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "위고비·마운자로가 결제·대출까지 바꾼다…슬리밍 이코노미 부상[주末머니]", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "위기 때마다 살아난 '불사조'…이번에는", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "유·무상 원조 연계해 기업 해외진출 지원…재경부, 후보사업 24개 선정", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "유진홈센터, 몽골에 건자재·공구 첫 수출", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "유진홈센터, 몽골에 자체 브랜드 첫 수출…건자재 463종 공급", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "유해화학물질 온라인 불법유통, 민관이 함께 감시", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "응원봉 등 K-굿즈 해외로…산업부, 신흥시장 수출지원 설명회", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "응원봉 하나에도 인증 제각각…K-굿즈 신흥국 진출 돕는다", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "의약품 부작용 피해구제 진료비 상한액 5천만원으로 상향", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "이규호 코오롱 회장, '오너 4세 경영' 개막", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "이녹스첨단소재, 자사주 32만주 소각 결정", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "이렘, 中 색조화장품 '플라워노즈' 유통사와 뷰티사업 협력 모색", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "이렘, 플라워노즈 한국 독점 총판 죠원인터내셔널과 사업협력 논의", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "이억원 \"국민성장펀드, 바이오산업 1조원 투융자…성장 마중물\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "이억원 '사람 살리는 금융' 캠페인 참여", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "이엠앤아이, '경기도 제조로봇 이니셔티브' 도입실증 과제 주관기관 선정", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "이익금 출연에 지방 이전 움직임까지…한은 노조 반발 확산(종합)", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "이지스운용, 예원학교 학생들과 센터필드 겨울 음악회 성료", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "이찬진 \"금감원 지방이전, 기존 입장대로 정부에 말씀드려\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "이찬진 \"단일종목 레버리지 ETF 도입 후회…일부 상폐 논의\"(종합)", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "이찬진 \"디지털자산법 지분규제, 고육지책…'스페이스X 0주' 내년 1분기 제재\"", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "이찬진 \"주식 장기투자 稅혜택 F4서 검토\"", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "이찬진 \"증안펀드 관여하지 않아…자본시장에서 금감원은 '수탁업체'\"", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "이찬진 &quot;단일종목 레버리지 ETF 일부는 상폐 검토&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "이찬진, 농협금융 회장 관여설에 &quot;소설 같은 얘기…엄격한 검증 이뤄질 것&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "이찬진, 농협금융 회장 인선 관여설에 \"소설 같은 이야기\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "이코노미스트 \"韓, 올해 경제 성적 2위\"…삼성·SK하이닉스 덕", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "인천공항, 올해 역대 최다 여객 7911만명 전망…세계 2위", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "인천공항공사 사장 \"글로벌 리딩공항 도약하려면 인프라 분절 해소해야\"", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "인터엑스, 코스닥 상장 첫날 160% 급등 [종목 NOW]", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "자동으로 하수처리 공정 관리…경주시, 특허 취득", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "자사주 소각 의무·'PBR 0.8배' 잣대…시험대 오른 내년 주총 [주末머니]", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "자이에스앤디, 용인 처인구 원도심에 '용인리버블자이르네' 1월 분양", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "장기투자 배당소득 분리과세 확대하나", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "장기투자 활성화…정부, 세제 지원책 마련한다", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "재경부, EDCF AI·문화 분야 지원 확대…기업 해외 진출 뒷받침", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "재경차관 &quot;가상자산 과세 차질없이 준비…필요한 사항 미리 보완&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "재정사업 2천700개 성과 따진다…2028년 예산에 반영", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "전기안전공사, 교육부와 직업계고 전기안전 인재 양성 협약", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "전주시정연구원 \"중국인 관광객 체류·소비 전략 시급\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "전체 사업장 22%만 정년제… 연장 논의도 '그들만의 리그' [정년연장 딜레마 (중)]", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "정부, 2029년 가상자산 과세 앞두고 거래별 과세기준·손실공제 절차 마련", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "정부, 유무상 연계 원조 후보 24개 선정…참여기업 고충 청취", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "정부, 육상풍력 300㎿ 규모 경쟁입찰…공공트랙 신설", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "정부, 중앙·지방·교육 재정정보 통합한 '모두의 재정' 공개", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "정부, 통폐합 공공기관 직원에 2년간 480만원 특별수당", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "정부, 통폐합 공공기관 직원에 2년간 480만원 특별수당 지급", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "정부, 한은 이익금 서민금융 지원요구 논란", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "정용화, 153억에 산 상수동 빌딩…얼마나 오를까", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "제이엔비, 삼성전자 평택 공장에 반도체 진공펌프용 스태커 공급", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "제주 경제단체, 제2공항 조속 추진 촉구…\"성장 위한 핵심 사업\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "졸업전 경력 쌓기…서울시 대학생 일경험 내년 3천명으로 확대", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "좁은 청년 소득 사다리…저소득층 5명 중 1명 8년째 제자리", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "주 4.5일제 시동 걸자 \"불기둥\"…로봇주 들썩이자 나온 '경고'", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "주가조정을 내심 반기는 연준", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "주금공 &quot;주택연금 가입 후 月수입 41% 증가&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "중국 AI의 미래가 여기에?…연초 대비 58% 뛴 14억명의 플랫폼", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "중국산 밤 수입 늘고 소비는 부진…산업부, 밤 가공품 수출 지원 모색", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "중기중앙회, 노란우산 출범 20주년 앞두고 캐릭터 조형물 설치", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "중흥장학회, 전남·광주 고교생에 장학금 1억8300만원 전달", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "증시 상승에도 국고채 금리 일제히 하락…3년물 연 3.528%(종합)", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "지방에 남은 청년, 고소득층 진입도 취업 탈출도 더 어려웠다", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "지씨지놈, 유전자 검사로 성장판 확대…日 진출·美 액체생검 주목", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "집 있어도 부족한 노후 준비…38% 주택연금 가입 의향", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "집 판 돈으로 ETF 산 이찬진 \"같이 몰락\"…삼전닉스 레버리지 도입 후회", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "집값·주가 하락에 지갑 닫는다…롯데쇼핑 목표가 27%↓", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "창립 55주년 한샘 '쌤페스타'..\"전국 매장서 최대 85% 할인\"", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "창원상의 정영식 회장 취임…\"제조업 부활로 지역경제 재도약\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "천안 동천안산단, 충남경제자유구역 지정…2029년 준공 목표", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "천안·아산·서산·당진 8.36㎢, 경제자유구역 됐다", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "천안·아산·서산·당진 일대, 충남경제자유구역으로 지정", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "첨단전략산업 육성에 15조 채권 발행…기업 대출금리 영향은?", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "청년 저소득층 5명 중 1명 8년째 제자리…고소득층은 절반 유지", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "초고수들, 현대차그룹주 엇갈린 선택…모비스 사고, 현대차·오토에버 팔고", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "최고성능AI 따로 있었다…오픈AI·앤스로픽,수억달러 판매 추진", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "춘천시 공공형 배달앱 '땡겨요' 가입자 2년새 6배 증가", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "충남, 10번째 경제자유구역 된다…천안·아산 등 8.36㎢ 지정", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "충남, 10번째 경제자유구역 지정…32조원 생산유발·3만5000개 일자리 기대", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "충북도, 농산물값 널뛰기 막는다…수급관리에 62억원 투입", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "카드론 두 달째 증가…연말 자금 수요에 42.9조원", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "카카오, 데이터센터 자회사 주식 636억원 처분…유상감자 목적", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "커피 원두처럼 쌀도 블렌딩한다", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "코람코, 'PF 마중물 개발앵커리츠' 첫 투자 확정…마포 상수동에 300억 투입", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "코스닥, 12.27P 오른 759.19 마감(1.64%↑)", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "코스닥, 3.46P 오른 746.92 마감(0.47%↑)", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "코스닥, 4.10P 오른 747.56 출발(0.55%↑)", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "코스닥, 9.87P 오른 756.89 출발(1.33%↑)", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "코스피 2.72% 상승…외국인은 12일째 '팔자'", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "코스피 장중 최고치 경신하고 숨고르기…외국인·기관 매도", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "코스피 하락전환…외국인·개미 '팔자'", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "코스피, 139.86P 오른 5290.34 마감(2.72%↑)", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "코스피, 2.72% 상승한 5,290.34 마감", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "코스피, 3% 가까이 급등해 5300선 턱밑 마감…코스닥도 상승", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "코스피, 3.18P 내린 5150.48 마감(0.06%↓)", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "코스피, 5200선 출발 후 상승폭 둔화…외인 12거래일째 '팔자'[fn오전시황]", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "코스피, 62.46P 오른 5212.94 출발(1.21%↑)", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "코스피, 8.09P 내린 5145.57 출발(0.16%↓)", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "코스피, 기관 매수세에 2%대 강세…5280선 회복[fn오후시황]", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "코스피, 기관 매수세에 5300선 턱밑 마감…코스닥은 1%대 상승[fn마감시황]", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "코스피, 상승폭 반납하고 약보합 마감…코스닥은↑", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "코스피, 약보합 출발 후 상승 전환…5100선", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "코어라인소프트, 13억500만원 제3자배정 유상증자", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "코오롱그룹, 이규호 회장 체제로…이사회서 선임 결의", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "크레버스, 퓨리오사AI와 교육AI 인프라 통합 업무협약 체결", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "크리스마스이브가 분수령…연내 주식형펀드 현금화하려면?", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "키움증권, '키움 콥데이' 행사 성료…국내 주요 기관투자자 초청", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "키움증권, 대학생 앰버서더 1기 모집…50명 선발", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "키움증권, 대학생 앰버서더 1기 뽑는다…50명 선발", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "타임X AI, 혈액 진단 기술에 AI 접목…치매 예방 플랫폼 사업 검토", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "토스뱅크, 장외파생상품 투자매매업 인가 획득…인뱅 최초", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "토스증권, 굿윌스토어에 2000만원 기부", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "토큰화 첫발도 못 뗀 韓… 크립토-월가 '합종연횡' 하는 美", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "통영시, 중국 단저우시와 자매결연…\"수산·관광·문화 등 교류\"", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "트럼프 &quot;이란, 합의하길 간절히 원해…민주당 방해에도 승리할 것&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "티사이언티픽, 공급망 보안체계 '스코프' 구축…기업 대상 컨설팅 사업 추진", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "팔아놓은 장비 수리도 허가…美매치법 '두 얼굴'", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "폐플라스틱 열분해유·폐섬유 규제특례…기후부, 참여기업 모집", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "포천시, 국토부 ‘제6차 국도·국지도 건설계획’ 3개 사업 선정", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "폴라리스오피스, 글로벌 AI 영상 플랫폼 힉스필드와 협력…기업 시장 공략", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "풍문에 주가 올라도 다음날 공시…안전망 없는 퇴근길 증시", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "프랭클린템플턴 \"연준 고용시장 둔화 우려…향후 경제지표 따라 대응할 듯\"", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "프리티 관계사 APUS, 블록체인 네트워크 계약 6건 체결…6개 산업 공략", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "프린시펄자산운용, 투자 전략 다변화로 한국 시장 공략", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "피치 &quot;佛, 예산안 통과로 불확실성 줄었지만 재정 과제 커져&quot;", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "하루 150만명 쓰는 '피클' 이길 수 있다는 'AI비서' 나왔다고? [주末머니]", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "한 조각에 1만원 넘는데…백화점 '오픈런' 대란 난 디저트", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "한강변 대어 '잠실 장미' 현설에 현대·롯데·포스코 참석", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "한국 배터리주는 아직인데…최고가 새로 쓴 CATL의 이유[차이나는 중국]", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "한국거래소 차기 이사장 인선 시동…민간 출신 인사 하마평", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "한국거래소 차기 이사장 인선 시동…이르면 이번주 후보추천위", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "한국공항공사, 해군 함정용 전술항법장비 교체사업 연속 수주", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "한국노총 “정년연장, 청년 일자리와 연계 안 돼”…與에 당론 채택 촉구", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "한국부동산원, 독립유공자 겨울나기 지원…김장김치 1000kg 나눔", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "한국상장회사협의회, 창립 53주년 맞아 금빛 'KLCA' 새 CI 선포", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "한국소비자원, 'AI 윤리 준수기관 마크' 획득", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "한국예탁결제원 '2025년 실기주과실 찾아주기 캠페인' 개최", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "한국주강, 군북공장 매각익 118억…'관리종목 우려 완화'에 강세 [종목NOW]", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "한국주강, 조선·발전 소재 공급자 우위 수혜…'대형 주강 공급망' 희소성 부각", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "한국청과, 분당서울대병원에 2.5억원 기탁 \"저소득층 치료비 지원\"", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "한국투자공사, 재난재해 구호금 1억원 사전 기탁", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "한국투자증권, 연금저축도 맡겨서 운용…MP랩 출시", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "한국회계학회 동계학술대회 개최…AI 시대 재무보고의 미래 모색", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "한소희가 52억 투자한 아치울마을…강남·한남 아닌 선택 이유는", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "한솔홈데코, '톤맞춤 인테리어'로 집안 전체를 하나로 통일", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상…정보시스템 재난 대응 인정", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "한신평 \"롯데카드, 개인정보유출로 중장기 신용도 타격\"", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "한은 노조 \"이전 시 총파업\" vs 靑 \"예외 없다\"", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "한은 이익금, 서민금융에 쓰자는 정부 구상에..한은 \"통화정책 대상 아냐\"", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "한은 지방이전 갈등 격화..\"명단 포함땐 총파업 불사\"", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "한은, 위조지폐 4천여장 유통 막은 구미경찰서 포상", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "한전, 동서울변환소 증설 내년 상반기 내 인허가 추진", "source": "연합인포맥스"}
+{"date": "2026-12-22", "title": "한전, 동서울변환소 증설 사업 절차 착수…상반기 인허가 확보 목표", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "한전KDN, 데이터투에너지와 연구소기업 설립…태양광 마이크로인버터 국산화", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "한전KPS, 대국민 윤리·인권 공모전 'Interesting KPS'…31일까지 접수", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "한전원자력연료, 8년 연속 '공정채용 우수기관' 인증", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "한투 '그냥드림' 우수 후원기업 선정…복지부 장관상 수상", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "한화자산운용, 유럽서 방산·전략제조 ETF 상장", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "해수부, 2028 부산 유엔해양총회 기본계획 마련 위해 유관기관장 간담회", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "해수부, 2028 유엔 해양총회 세부 일정 등 기본계획 논의", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "해외 황제사택·비자금에, 배우·가수까지…2.8조 역외탈세 세무조사", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "헥토월렛원, 가상자산이전업 등록…\"외국인 의료시장 선점\"", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "현대건설 에코델타시티 현장 교량 전도, 중대재해로 뒤늦게 판정", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "현대모비스, 1.6조 매수청구가 주주환원 호재로…YG, 텐센트 지분 매각에도 中 협력 강화 기대 [株토피아]", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "현대모비스, 1.6조원 매수청구 감수하고 램프 매각 강행…구조 재편 의지 확인", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "현대차, 국내 최초 수소전기 광역버스 출시", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "현대차그룹, CES서 신형 물류 로봇 내놓는다", "source": "한국경제·경제"}
+{"date": "2026-12-22", "title": "현대차그룹株 '불기둥' 현대차 8%↑…中 재건·조직 대수술 미래 전략 재평가[종목NOW]", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "현대차증권도 고객 1만9225명 정보 '해킹'…ID·이름·전화번호·주소 등", "source": "파이낸셜·증권"}
+{"date": "2026-12-22", "title": "현대차증권도 해킹 당해…1.9만명 고객 정보 유출", "source": "아시아경제"}
+{"date": "2026-12-22", "title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "협력사 해킹이 핵심기술 유출로…산업부, 기술유출 TF 출범", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "호남권반도체산단 토허제 94% 축소…부동산거래 숨통 트이나", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "호르무즈 봉쇄 후 22번째 한국 선박 수에즈운하로 원유 운송", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "호텔신라, 인천공항 면세점 철수에…면세주 강세", "source": "머니투데이·증권"}
+{"date": "2026-12-22", "title": "홍지선 국토부 장관 \"새벽배송 제한 검토한 바 없어\"", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "화학물질안전원, 온라인 유해화학물질 불법유통 막는다…민관 협력 강화", "source": "뉴시스·경제"}
+{"date": "2026-12-22", "title": "환경관리 우수 '그린시티'에 예천군…김해시 총리상", "source": "파이낸셜뉴스"}
+{"date": "2026-12-22", "title": "회계학회, 'KAA-한경 언론상'에 권수영·김진욱·박성진·이준일·임욱빈 교수 선정", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "회사채 이어 CP 금리까지 치솟아", "source": "한국경제·증권"}
+{"date": "2026-12-22", "title": "회삿돈으로 해외 '황제 사택'…2.8조원 역외탈세 혐의 조사", "source": "연합뉴스·경제"}
+{"date": "2026-12-22", "title": "휴톰, 마이크로포트 메드봇과 전략적 업무협약…글로벌 로봇수술 시장 공략", "source": "아시아경제"}

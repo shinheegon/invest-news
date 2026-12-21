@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-20T10:30:00+09:00",
+ "updatedAt": "2026-12-22T05:00:00+09:00",
  "session": "AM",
- "note": "12/20(일) AM — 주말이라 한국 지표는 12/18(금) 마감값. 美 지수는 12/17(목) 현지 종가(12/18 금요일 종가 수치는 미확인, 뉴시스는 '상승 마감·주간/연간 상승 전환'만 보도). stale 표시 항목은 이번 회차에 새 값을 확인하지 못해 직전값 유지 — 해석 근거로 쓰지 않음. 투자권유 아님.",
- "stock_fng": { "value": 29, "label": "Fear", "observedAt": "2026-12-17", "stale": true, "staleReason": "CNN 공식 최신값 확인 못 함(검색 결과 22~24 보고가 있으나 날짜·출처 불명확)", "source": "https://byul.ai/tools/market-indices/fear-greed" },
+ "note": "한국은 12/21 마감값. 美 지수는 12/18 종가(12/21 정규장은 작성 시점에 진행 중), 美 금리·달러·금은 12/21 장중값. stale 항목은 해석에 쓰지 않음. 투자권유 아님.",
+ "stock_fng": { "value": 29, "label": "Fear", "observedAt": "2026-12-17", "stale": true, "staleReason": "CNN 최신값 확인 못 함", "source": "https://byul.ai/tools/market-indices/fear-greed" },
  "indices": [
-  { "name": "코스피", "value": "5,150.48", "change": "-0.06%(12/18 마감)", "observedAt": "2026-12-18", "source": "https://view.asiae.co.kr/article/2026121815375410062" },
-  { "name": "코스닥", "value": "746.92", "change": "+0.47%(12/18 마감)", "observedAt": "2026-12-18", "source": "https://view.asiae.co.kr/article/2026121815375410062" },
-  { "name": "나스닥", "value": "24,420.18", "change": "+4.1%(12/17 현지 마감)", "observedAt": "2026-12-17", "source": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/" },
-  { "name": "S&P 500", "value": "7,196.60", "change": "+3.2%(12/17 현지 마감)", "observedAt": "2026-12-17", "source": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/" },
-  { "name": "다우존스", "value": "48,973.79", "change": "+2.2%(12/17 현지 마감)", "observedAt": "2026-12-17", "source": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/" },
-  { "name": "VIX", "value": "20.73", "change": "", "observedAt": "2026-12-10", "stale": true, "staleReason": "오늘 새 값 확인 못 함", "source": "https://www.hankyung.com/article/2026121005247" },
-  { "name": "美 10년물", "value": "4.97%", "change": "", "observedAt": "2026-12-10", "stale": true, "staleReason": "오늘 새 값 확인 못 함", "source": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449743" },
-  { "name": "국고채 3년물", "value": "3.543%", "change": "상승(12/18)", "observedAt": "2026-12-18", "source": "https://www.yna.co.kr/view/AKR20261218142500008" },
-  { "name": "달러인덱스(DXY)", "value": "106", "change": "", "observedAt": "2026-12-15", "stale": true, "staleReason": "오늘 새 값 확인 못 함", "source": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449739" },
-  { "name": "원/달러", "value": "1,338.1", "change": "-6.7(12/18 15:30 기준가)", "observedAt": "2026-12-18", "source": "https://www.yna.co.kr/view/AKR20261218132100002" },
+  { "name": "코스피", "value": "5,290.34", "change": "+2.72%", "observedAt": "2026-12-21", "source": "https://www.hankyung.com/article/202612213387i" },
+  { "name": "코스닥", "value": "759.19", "change": "+1.64%", "observedAt": "2026-12-21", "source": "https://www.hankyung.com/article/202612213387i" },
+  { "name": "나스닥", "value": "24,888.18", "change": "+1.92%", "observedAt": "2026-12-18", "source": "https://kbthink.com/news-list/view.html?newsId=20261219063229716" },
+  { "name": "S&P 500", "value": "7,301.33", "change": "+1.46%", "observedAt": "2026-12-18", "source": "https://kbthink.com/news-list/view.html?newsId=20261219063229716" },
+  { "name": "다우존스", "value": "49,574.63", "change": "+1.23%", "observedAt": "2026-12-18", "source": "https://kbthink.com/news-list/view.html?newsId=20261219063229716" },
+  { "name": "VIX", "value": "17.39", "change": "-14.67%", "observedAt": "2026-12-18", "source": "https://kbthink.com/news-list/view.html?newsId=20261219063229716" },
+  { "name": "美 10년물", "value": "5.00%", "change": "장중", "observedAt": "2026-12-21", "source": "http://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce" },
+  { "name": "국고채 3년물", "value": "3.528%", "change": "하락", "observedAt": "2026-12-21", "source": "https://www.yna.co.kr/view/AKR20261221139300008" },
+  { "name": "달러인덱스(DXY)", "value": "106.30", "change": "장중", "observedAt": "2026-12-21", "source": "http://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce" },
+  { "name": "원/달러", "value": "1,332.4", "change": "-5.7", "observedAt": "2026-12-21", "source": "https://www.yna.co.kr/view/AKR20261221130000002" },
   { "name": "美 기준금리", "value": "4.00~4.25%", "change": "0", "observedAt": "2026-12-10", "releasedAt": "2026-12-10", "source": "https://www.newsis.com/view/NISX20261210_0003902801" },
   { "name": "한국 기준금리", "value": "3.25%", "change": "0", "observedAt": "2026-12-10", "source": "https://www.fnnews.com/news/202612101600405532" },
   { "name": "美 CPI", "value": "3.7%", "change": "11월 전년비", "period": "11월", "releasedAt": "2026-12-10", "observedAt": "2026-12-10", "source": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html" },
   { "name": "韓 CPI", "value": "2.7%", "change": "변동 없음", "period": "11월", "releasedAt": "2026-12-02", "observedAt": "2026-12-02", "source": "https://www.newspim.com/news/view/20261202000035" },
-  { "name": "금(Gold)", "value": "3,713", "change": "", "observedAt": "2026-12-10", "stale": true, "staleReason": "오늘 새 값 확인 못 함", "source": "https://industrywired.com/business/gold-price-today-dec-10-gold-slips-after-us-fed-rate-hike-silver-falls-34-12882724" }
+  { "name": "금(Gold)", "value": "3,640", "change": "-0.45%", "observedAt": "2026-12-21", "source": "http://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce" }
  ]
 }
