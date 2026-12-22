@@ -172,9 +172,9 @@
     "institution": 13015
    },
    "2026-12-22": {
-    "individual": 7926,
-    "foreign": -7015,
-    "institution": -1627
+    "individual": 10009,
+    "foreign": -11294,
+    "institution": 61
    }
   },
   "KOSDAQ": {
@@ -349,13 +349,13 @@
     "institution": 1287
    },
    "2026-12-22": {
-    "individual": 2194,
-    "foreign": -1484,
-    "institution": -556
+    "individual": 3131,
+    "foreign": -1463,
+    "institution": -1492
    }
   }
  },
- "updatedAt": "2026-12-22T12:13:22+09:00",
+ "updatedAt": "2026-12-23T02:30:41+09:00",
  "unit": "억원(지수) · 주(종목)",
  "source": "https://m.stock.naver.com/domestic/index/KOSPI/total",
  "sourceName": "네이버 증권 투자자별 매매동향(한국거래소 집계)",
@@ -364,45 +364,45 @@
   "KOSPI": {
    "observedAt": "2026-12-22",
    "latest": {
-    "individual": 7926,
-    "foreign": -7015,
-    "institution": -1627
+    "individual": 10009,
+    "foreign": -11294,
+    "institution": 61
    },
    "foreignStreak": {
     "direction": "순매도",
     "days": 13,
-    "sum": -133608
+    "sum": -137887
    },
    "institutionStreak": {
-    "direction": "순매도",
-    "days": 1,
-    "sum": -1627
+    "direction": "순매수",
+    "days": 7,
+    "sum": 35291
    },
-   "foreign5d": -28022,
-   "institution5d": 26552,
-   "foreign20d": -85120,
+   "foreign5d": -32301,
+   "institution5d": 28240,
+   "foreign20d": -89399,
    "days": 35
   },
   "KOSDAQ": {
    "observedAt": "2026-12-22",
    "latest": {
-    "individual": 2194,
-    "foreign": -1484,
-    "institution": -556
+    "individual": 3131,
+    "foreign": -1463,
+    "institution": -1492
    },
    "foreignStreak": {
     "direction": "순매도",
     "days": 2,
-    "sum": -2588
+    "sum": -2567
    },
    "institutionStreak": {
     "direction": "순매도",
     "days": 1,
-    "sum": -556
+    "sum": -1492
    },
-   "foreign5d": -4583,
-   "institution5d": 2132,
-   "foreign20d": -2030,
+   "foreign5d": -4562,
+   "institution5d": 1196,
+   "foreign20d": -2009,
    "days": 35
   }
  },
@@ -410,6 +410,13 @@
   "440110": {
    "name": "파두",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": 15277,
+     "institution": -31717,
+     "individual": -1248,
+     "close": 32500
+    },
     {
      "date": "2026-12-21",
      "foreign": 24568,
@@ -437,21 +444,21 @@
      "institution": 47576,
      "individual": -57578,
      "close": 30800
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": 47558,
-     "institution": -25780,
-     "individual": -17564,
-     "close": 29850
     }
    ],
-   "foreign5d": 136332,
-   "institution5d": 94500
+   "foreign5d": 104051,
+   "institution5d": 88563
   },
   "389020": {
    "name": "자람테크놀로지",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": -46881,
+     "institution": 60,
+     "individual": 45722,
+     "close": 13640
+    },
     {
      "date": "2026-12-21",
      "foreign": -39681,
@@ -479,21 +486,21 @@
      "institution": -26,
      "individual": 2190,
      "close": 11410
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": -1254,
-     "institution": 132,
-     "individual": 1122,
-     "close": 11590
     }
    ],
-   "foreign5d": -56507,
-   "institution5d": 244
+   "foreign5d": -102134,
+   "institution5d": 172
   },
   "008830": {
    "name": "대동기어",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": 184949,
+     "institution": 2,
+     "individual": -189032,
+     "close": 2580
+    },
     {
      "date": "2026-12-21",
      "foreign": 293300,
@@ -521,21 +528,21 @@
      "institution": 0,
      "individual": 79550,
      "close": 3905
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": -16433,
-     "institution": 1,
-     "individual": 16332,
-     "close": 4120
     }
    ],
-   "foreign5d": 735139,
-   "institution5d": -44997
+   "foreign5d": 936521,
+   "institution5d": -44996
   },
   "490470": {
    "name": "세미파이브",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": 209597,
+     "institution": -164027,
+     "individual": -43580,
+     "close": 16580
+    },
     {
      "date": "2026-12-21",
      "foreign": -15643,
@@ -563,21 +570,21 @@
      "institution": 178899,
      "individual": 49290,
      "close": 16920
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": 62981,
-     "institution": 24603,
-     "individual": -84179,
-     "close": 15370
     }
    ],
-   "foreign5d": -244241,
-   "institution5d": 492406
+   "foreign5d": -97625,
+   "institution5d": 303776
   },
   "475400": {
    "name": "씨메스로보틱스",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": 8208,
+     "institution": -1790,
+     "individual": -6418,
+     "close": 24100
+    },
     {
      "date": "2026-12-21",
      "foreign": 30135,
@@ -605,21 +612,21 @@
      "institution": -13812,
      "individual": 28194,
      "close": 25650
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": 7419,
-     "institution": -2007,
-     "individual": -5371,
-     "close": 28000
     }
    ],
-   "foreign5d": 39247,
-   "institution5d": -87467
+   "foreign5d": 40036,
+   "institution5d": -87250
   },
   "200710": {
    "name": "에이디테크놀로지",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": 5542,
+     "institution": -4346,
+     "individual": -890,
+     "close": 16900
+    },
     {
      "date": "2026-12-21",
      "foreign": 14180,
@@ -647,21 +654,21 @@
      "institution": -23846,
      "individual": -8984,
      "close": 18240
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": 45019,
-     "institution": -8627,
-     "individual": -32478,
-     "close": 18380
     }
    ],
-   "foreign5d": 84158,
-   "institution5d": -36072
+   "foreign5d": 44681,
+   "institution5d": -31791
   },
   "399720": {
    "name": "가온칩스",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": -1136,
+     "institution": -241,
+     "individual": 1194,
+     "close": 34950
+    },
     {
      "date": "2026-12-21",
      "foreign": -7954,
@@ -689,21 +696,21 @@
      "institution": -5675,
      "individual": -1368,
      "close": 37500
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": -3610,
-     "institution": -8408,
-     "individual": 12273,
-     "close": 36500
     }
    ],
-   "foreign5d": -43824,
-   "institution5d": -14290
+   "foreign5d": -41350,
+   "institution5d": -6123
   },
   "307180": {
    "name": "아이엘",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": -35412,
+     "institution": -7234,
+     "individual": 42646,
+     "close": 3855
+    },
     {
      "date": "2026-12-21",
      "foreign": -13266,
@@ -731,21 +738,21 @@
      "institution": -489,
      "individual": 45365,
      "close": 3960
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": 43317,
-     "institution": 2311,
-     "individual": -45628,
-     "close": 4080
     }
    ],
-   "foreign5d": 5731,
-   "institution5d": 21759
+   "foreign5d": -72998,
+   "institution5d": 12214
   },
   "368600": {
    "name": "아이씨에이치",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": 7944,
+     "institution": 0,
+     "individual": -7944,
+     "close": 4030
+    },
     {
      "date": "2026-12-21",
      "foreign": 4072,
@@ -773,21 +780,21 @@
      "institution": 0,
      "individual": -321,
      "close": 3780
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": -30031,
-     "institution": 203,
-     "individual": 29828,
-     "close": 3905
     }
    ],
-   "foreign5d": -17690,
-   "institution5d": 0
+   "foreign5d": 20285,
+   "institution5d": -203
   },
   "094360": {
    "name": "칩스앤미디어",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": 11434,
+     "institution": 3983,
+     "individual": -15260,
+     "close": 11820
+    },
     {
      "date": "2026-12-21",
      "foreign": 42172,
@@ -815,21 +822,21 @@
      "institution": -61,
      "individual": 8510,
      "close": 12040
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": 10507,
-     "institution": -838,
-     "individual": -9403,
-     "close": 11520
     }
    ],
-   "foreign5d": 50494,
-   "institution5d": -875
+   "foreign5d": 51421,
+   "institution5d": 3946
   },
   "101170": {
    "name": "우림피티에스",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": 2500,
+     "institution": 1,
+     "individual": -2447,
+     "close": 9750
+    },
     {
      "date": "2026-12-21",
      "foreign": -19471,
@@ -857,21 +864,21 @@
      "institution": -2585,
      "individual": 28492,
      "close": 9530
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": 6215,
-     "institution": 1,
-     "individual": -6216,
-     "close": 10160
     }
    ],
-   "foreign5d": -11941,
+   "foreign5d": -15656,
    "institution5d": -2964
   },
   "056080": {
    "name": "유진로봇",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": -129711,
+     "institution": -60267,
+     "individual": 189758,
+     "close": 8100
+    },
     {
      "date": "2026-12-21",
      "foreign": -2807,
@@ -899,21 +906,21 @@
      "institution": -2244,
      "individual": 253886,
      "close": 8650
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": -154832,
-     "institution": -19912,
-     "individual": 175744,
-     "close": 9210
     }
    ],
-   "foreign5d": -500675,
-   "institution5d": -139079
+   "foreign5d": -475554,
+   "institution5d": -179434
   },
   "373170": {
    "name": "세미파이브",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": 32,
+     "institution": 0,
+     "individual": -32,
+     "close": 1442
+    },
     {
      "date": "2026-12-21",
      "foreign": 1072,
@@ -941,21 +948,21 @@
      "institution": -347,
      "individual": 1642,
      "close": 1411
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": 3952,
-     "institution": 0,
-     "individual": -3952,
-     "close": 1404
     }
    ],
-   "foreign5d": 4306,
+   "foreign5d": 386,
    "institution5d": -347
   },
   "204620": {
    "name": "글로벌텍스프리",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": 259318,
+     "institution": -317841,
+     "individual": 59154,
+     "close": 6300
+    },
     {
      "date": "2026-12-21",
      "foreign": 194308,
@@ -983,21 +990,21 @@
      "institution": -142894,
      "individual": 41737,
      "close": 6160
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": 61242,
-     "institution": -119196,
-     "individual": 41079,
-     "close": 6420
     }
    ],
-   "foreign5d": 940508,
-   "institution5d": -861568
+   "foreign5d": 1138584,
+   "institution5d": -1060213
   },
   "488900": {
    "name": "비츠로넥스텍",
    "days": [
+    {
+     "date": "2026-12-22",
+     "foreign": 1496,
+     "institution": 0,
+     "individual": -1496,
+     "close": 10010
+    },
     {
      "date": "2026-12-21",
      "foreign": 27460,
@@ -1025,17 +1032,10 @@
      "institution": 0,
      "individual": -1154,
      "close": 9460
-    },
-    {
-     "date": "2026-12-15",
-     "foreign": -1061,
-     "institution": -832,
-     "individual": 1895,
-     "close": 9600
     }
    ],
-   "foreign5d": 34550,
-   "institution5d": -833
+   "foreign5d": 37107,
+   "institution5d": -1
   }
  }
 }

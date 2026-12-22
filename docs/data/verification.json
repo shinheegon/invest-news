@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:18:31+09:00",
+ "updatedAt": "2026-12-23T02:35:59+09:00",
  "cases": [
   {
    "name": "제이엔비(452160)",
@@ -80245,6 +80245,57 @@
    "theme": "AI전력/데이터센터",
    "status": "pending",
    "checks": []
+  },
+  {
+   "name": "제이티(089790)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-23",
+   "signals": [
+    "대형공급계약",
+    "구체촉발재"
+   ],
+   "theme": "반도체소재/장비",
+   "status": "pending",
+   "checks": [],
+   "priceLog": [
+    {
+     "date": "2026-12-22",
+     "price": 4115.0
+    }
+   ],
+   "convScore": -1,
+   "convTier": "low",
+   "convSignals": [
+    "구체촉발재",
+    "⚠️열세테마"
+   ],
+   "convStampedAt": "2026-12-23"
+  },
+  {
+   "name": "와이즈넛(096250)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-23",
+   "signals": [
+    "흑자전환",
+    "구체촉발재"
+   ],
+   "theme": "AI 에이전트",
+   "status": "pending",
+   "checks": [],
+   "priceLog": [
+    {
+     "date": "2026-12-22",
+     "price": 8270.0
+    }
+   ],
+   "convScore": 2,
+   "convTier": "low",
+   "convSignals": [
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-23"
   }
  ],
  "stats": {
@@ -80254,8 +80305,8 @@
   "miss": 251,
   "hitRate": 22.9,
   "avgD3ChangePct": -0.12,
-  "pending": 310,
-  "total": 883,
+  "pending": 312,
+  "total": 885,
   "byType": {
    "leading": {
     "verified": 229,
