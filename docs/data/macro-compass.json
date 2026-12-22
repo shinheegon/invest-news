@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-22T04:52:08+09:00",
+ "updatedAt": "2026-12-22T12:18:21+09:00",
  "note": "금리·인플레이션·달러환율 3대 축의 수준·추세와 통합 신호. 위기 플레이북(완화=금리인하 트리거)과 연결. 투자권유 아님.",
  "rates": {
-  "ust10y": 5.0,
+  "ust10y": 5.02,
   "ust10yTrend": "상승",
-  "kr3y": 3.528,
-  "kr3yTrend": "하락",
+  "kr3y": 3.521,
+  "kr3yTrend": "상승",
   "krBase": 3.25,
   "usBase": 4.0,
   "phase": "동결·횡보"
@@ -19,24 +19,26 @@
   "tracked": true
  },
  "fx": {
-  "usdkrw": 1332.4,
-  "usdkrwTrend": "상승",
+  "usdkrw": 1334.2,
+  "usdkrwTrend": "하락",
   "dxy": 106.3,
-  "dxyTrend": "상승",
+  "dxyTrend": null,
   "level": "안정권",
-  "phase": "원화약세(위험회피)"
+  "phase": "원화강세(위험선호)"
  },
  "gold": {
-  "value": 3640.0,
+  "value": 3618.0,
   "trend": "하락",
-  "changePct": -2.0,
+  "changePct": -2.6,
   "tracked": true,
   "read": "안정/중립"
  },
- "staleAxes": [],
+ "staleAxes": [
+  "dxy"
+ ],
  "signal": {
-  "regime": "위험회피",
-  "tilt": -1,
-  "guidance": "긴축·물가가속·원화약세 → 방어(우량주·배당·현금) 우위. 성장주 비중 축소."
+  "regime": "위험선호",
+  "tilt": 1,
+  "guidance": "금리·물가·환율이 우호 방향 → 성장주·소형주에 유리. 위기 후라면 '완화→회복' 패턴 진행 신호."
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T04:52:23+09:00",
+ "updatedAt": "2026-12-22T12:18:31+09:00",
  "cases": [
   {
    "name": "제이엔비(452160)",
@@ -17,6 +17,10 @@
     {
      "date": "2026-12-21",
      "price": 3140.0
+    },
+    {
+     "date": "2026-12-22",
+     "price": 3060.0
     }
    ],
    "convScore": -1,
@@ -25,7 +29,9 @@
     "구체촉발재",
     "⚠️열세테마"
    ],
-   "convStampedAt": "2026-12-22"
+   "convStampedAt": "2026-12-22",
+   "flagPrice": 3060.0,
+   "flagPriceDate": "2026-12-22"
   },
   {
    "name": "DI동일(001530)",
@@ -42,6 +48,10 @@
     {
      "date": "2026-12-21",
      "price": 24950.0
+    },
+    {
+     "date": "2026-12-22",
+     "price": 26000.0
     }
    ],
    "convScore": 4,
@@ -50,7 +60,9 @@
     "승세테마",
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-22"
+   "convStampedAt": "2026-12-22",
+   "flagPrice": 26000.0,
+   "flagPriceDate": "2026-12-22"
   },
   {
    "name": "현대차(005380)",
@@ -67,8 +79,14 @@
     {
      "date": "2026-12-21",
      "price": 320000.0
+    },
+    {
+     "date": "2026-12-22",
+     "price": 313250.0
     }
-   ]
+   ],
+   "flagPrice": 313250.0,
+   "flagPriceDate": "2026-12-22"
   },
   {
    "name": "에이치케이(044780)",
@@ -90,6 +108,10 @@
     {
      "date": "2026-12-21",
      "price": 1409.0
+    },
+    {
+     "date": "2026-12-22",
+     "price": 1415.0
     }
    ],
    "convScore": 7,
@@ -122,6 +144,10 @@
     {
      "date": "2026-12-21",
      "price": 2280.0
+    },
+    {
+     "date": "2026-12-22",
+     "price": 2270.0
     }
    ],
    "convScore": 4,
@@ -153,6 +179,10 @@
     {
      "date": "2026-12-21",
      "price": 2640.0
+    },
+    {
+     "date": "2026-12-22",
+     "price": 2560.0
     }
    ],
    "convScore": 7,
@@ -72878,6 +72908,10 @@
     {
      "date": "2026-12-21",
      "price": 1814.0
+    },
+    {
+     "date": "2026-12-22",
+     "price": 1755.0
     }
    ],
    "finalVerdict": "빗나감"
@@ -79942,7 +79976,7 @@
     "구체촉발재(로봇부품공급)"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
+   "status": "verified",
    "checks": [
     {
      "horizon": "D+3",
@@ -79951,6 +79985,18 @@
      "changePct": -2.72,
      "indexPct": 3.48,
      "excessPct": -6.2,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-22",
+     "price": 2060.0,
+     "changePct": -6.58,
+     "indexPct": 5.51,
+     "excessPct": -12.09,
      "verdict": "빗나감",
      "index": "KOSDAQ",
      "baseDate": "2026-12-11",
@@ -79974,6 +80020,10 @@
     {
      "date": "2026-12-21",
      "price": 2110.0
+    },
+    {
+     "date": "2026-12-22",
+     "price": 2060.0
     }
    ],
    "finalVerdict": "빗나감"
@@ -79989,7 +80039,7 @@
     "삼성납품사"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
+   "status": "verified",
    "checks": [
     {
      "horizon": "D+3",
@@ -79998,6 +80048,18 @@
      "changePct": -2.72,
      "indexPct": 3.48,
      "excessPct": -6.2,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-22",
+     "price": 2060.0,
+     "changePct": -6.58,
+     "indexPct": 5.51,
+     "excessPct": -12.09,
      "verdict": "빗나감",
      "index": "KOSDAQ",
      "baseDate": "2026-12-11",
@@ -80021,6 +80083,10 @@
     {
      "date": "2026-12-21",
      "price": 2110.0
+    },
+    {
+     "date": "2026-12-22",
+     "price": 2060.0
     }
    ],
    "finalVerdict": "빗나감"
@@ -80035,7 +80101,7 @@
     "구체촉발재(매출추정)"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
+   "status": "verified",
    "checks": [
     {
      "horizon": "D+3",
@@ -80044,6 +80110,18 @@
      "changePct": 2.86,
      "indexPct": 3.48,
      "excessPct": -0.62,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-22",
+     "price": 15050.0,
+     "changePct": 4.88,
+     "indexPct": 5.51,
+     "excessPct": -0.63,
      "verdict": "빗나감",
      "index": "KOSDAQ",
      "baseDate": "2026-12-11",
@@ -80066,6 +80144,10 @@
     {
      "date": "2026-12-21",
      "price": 13890.0
+    },
+    {
+     "date": "2026-12-22",
+     "price": 15050.0
     }
    ],
    "finalVerdict": "빗나감"
@@ -80081,7 +80163,7 @@
     "기존기술전환"
    ],
    "theme": "로봇/휴머노이드",
-   "status": "pending",
+   "status": "verified",
    "checks": [
     {
      "horizon": "D+3",
@@ -80090,6 +80172,18 @@
      "changePct": 2.86,
      "indexPct": 3.48,
      "excessPct": -0.62,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-11",
+     "rule": "v2"
+    },
+    {
+     "horizon": "D+7",
+     "date": "2026-12-22",
+     "price": 15050.0,
+     "changePct": 4.88,
+     "indexPct": 5.51,
+     "excessPct": -0.63,
      "verdict": "빗나감",
      "index": "KOSDAQ",
      "baseDate": "2026-12-11",
@@ -80112,9 +80206,45 @@
     {
      "date": "2026-12-21",
      "price": 13890.0
+    },
+    {
+     "date": "2026-12-22",
+     "price": 15050.0
     }
    ],
    "finalVerdict": "빗나감"
+  },
+  {
+   "name": "티앤이코리아(0053F0)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-22",
+   "signals": [
+    "증설",
+    "세트납품전환"
+   ],
+   "theme": "AI전력/데이터센터",
+   "status": "pending",
+   "checks": [],
+   "convScore": -1,
+   "convTier": "low",
+   "convSignals": [
+    "구체촉발재",
+    "⚠️열세테마"
+   ],
+   "convStampedAt": "2026-12-22"
+  },
+  {
+   "name": "데스틴파워",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-22",
+   "signals": [
+    "상장첫날급등"
+   ],
+   "theme": "AI전력/데이터센터",
+   "status": "pending",
+   "checks": []
   }
  ],
  "stats": {
@@ -80124,8 +80254,8 @@
   "miss": 251,
   "hitRate": 22.9,
   "avgD3ChangePct": -0.12,
-  "pending": 308,
-  "total": 881,
+  "pending": 310,
+  "total": 883,
   "byType": {
    "leading": {
     "verified": 229,

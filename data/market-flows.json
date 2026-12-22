@@ -170,6 +170,11 @@
     "individual": -8689,
     "foreign": -4757,
     "institution": 13015
+   },
+   "2026-12-22": {
+    "individual": 7926,
+    "foreign": -7015,
+    "institution": -1627
    }
   },
   "KOSDAQ": {
@@ -342,58 +347,63 @@
     "individual": 155,
     "foreign": -1104,
     "institution": 1287
+   },
+   "2026-12-22": {
+    "individual": 2194,
+    "foreign": -1484,
+    "institution": -556
    }
   }
  },
- "updatedAt": "2026-12-22T04:47:01+09:00",
+ "updatedAt": "2026-12-22T12:13:22+09:00",
  "unit": "억원(지수) · 주(종목)",
  "source": "https://m.stock.naver.com/domestic/index/KOSPI/total",
  "sourceName": "네이버 증권 투자자별 매매동향(한국거래소 집계)",
  "note": "실제 순매수 집계값. 뉴스 언급량과 무관하며, 순매수 자체가 매수 근거는 아니다.",
  "summary": {
   "KOSPI": {
-   "observedAt": "2026-12-21",
+   "observedAt": "2026-12-22",
    "latest": {
-    "individual": -8689,
-    "foreign": -4757,
-    "institution": 13015
+    "individual": 7926,
+    "foreign": -7015,
+    "institution": -1627
    },
    "foreignStreak": {
     "direction": "순매도",
-    "days": 12,
-    "sum": -126593
+    "days": 13,
+    "sum": -133608
    },
    "institutionStreak": {
-    "direction": "순매수",
-    "days": 6,
-    "sum": 35230
-   },
-   "foreign5d": -49040,
-   "institution5d": 31105,
-   "foreign20d": -69975,
-   "days": 34
-  },
-  "KOSDAQ": {
-   "observedAt": "2026-12-21",
-   "latest": {
-    "individual": 155,
-    "foreign": -1104,
-    "institution": 1287
-   },
-   "foreignStreak": {
     "direction": "순매도",
     "days": 1,
-    "sum": -1104
+    "sum": -1627
+   },
+   "foreign5d": -28022,
+   "institution5d": 26552,
+   "foreign20d": -85120,
+   "days": 35
+  },
+  "KOSDAQ": {
+   "observedAt": "2026-12-22",
+   "latest": {
+    "individual": 2194,
+    "foreign": -1484,
+    "institution": -556
+   },
+   "foreignStreak": {
+    "direction": "순매도",
+    "days": 2,
+    "sum": -2588
    },
    "institutionStreak": {
-    "direction": "순매수",
-    "days": 3,
-    "sum": 3223
+    "direction": "순매도",
+    "days": 1,
+    "sum": -556
    },
-   "foreign5d": -4549,
-   "institution5d": 3790,
-   "foreign20d": 753,
-   "days": 34
+   "foreign5d": -4583,
+   "institution5d": 2132,
+   "foreign20d": -2030,
+   "days": 35
   }
  },
  "stocks": {
