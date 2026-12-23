@@ -175,6 +175,11 @@
     "individual": 10009,
     "foreign": -11294,
     "institution": 61
+   },
+   "2026-12-23": {
+    "individual": -6753,
+    "foreign": 1087,
+    "institution": 5718
    }
   },
   "KOSDAQ": {
@@ -352,58 +357,63 @@
     "individual": 3131,
     "foreign": -1463,
     "institution": -1492
+   },
+   "2026-12-23": {
+    "individual": 1290,
+    "foreign": -992,
+    "institution": -306
    }
   }
  },
- "updatedAt": "2026-12-23T02:30:41+09:00",
+ "updatedAt": "2026-12-23T11:04:38+09:00",
  "unit": "억원(지수) · 주(종목)",
  "source": "https://m.stock.naver.com/domestic/index/KOSPI/total",
  "sourceName": "네이버 증권 투자자별 매매동향(한국거래소 집계)",
  "note": "실제 순매수 집계값. 뉴스 언급량과 무관하며, 순매수 자체가 매수 근거는 아니다.",
  "summary": {
   "KOSPI": {
-   "observedAt": "2026-12-22",
+   "observedAt": "2026-12-23",
    "latest": {
-    "individual": 10009,
-    "foreign": -11294,
-    "institution": 61
+    "individual": -6753,
+    "foreign": 1087,
+    "institution": 5718
    },
    "foreignStreak": {
-    "direction": "순매도",
-    "days": 13,
-    "sum": -137887
+    "direction": "순매수",
+    "days": 1,
+    "sum": 1087
    },
    "institutionStreak": {
     "direction": "순매수",
-    "days": 7,
-    "sum": 35291
+    "days": 8,
+    "sum": 41009
    },
-   "foreign5d": -32301,
-   "institution5d": 28240,
-   "foreign20d": -89399,
-   "days": 35
+   "foreign5d": -21898,
+   "institution5d": 31812,
+   "foreign20d": -70119,
+   "days": 36
   },
   "KOSDAQ": {
-   "observedAt": "2026-12-22",
+   "observedAt": "2026-12-23",
    "latest": {
-    "individual": 3131,
-    "foreign": -1463,
-    "institution": -1492
+    "individual": 1290,
+    "foreign": -992,
+    "institution": -306
    },
    "foreignStreak": {
     "direction": "순매도",
-    "days": 2,
-    "sum": -2567
+    "days": 3,
+    "sum": -3559
    },
    "institutionStreak": {
     "direction": "순매도",
-    "days": 1,
-    "sum": -1492
+    "days": 2,
+    "sum": -1798
    },
-   "foreign5d": -4562,
-   "institution5d": 1196,
-   "foreign20d": -2009,
-   "days": 35
+   "foreign5d": -2389,
+   "institution5d": 1425,
+   "foreign20d": -3166,
+   "days": 36
   }
  },
  "stocks": {
@@ -793,7 +803,7 @@
      "foreign": 11434,
      "institution": 3983,
      "individual": -15260,
-     "close": 11820
+     "close": 11860
     },
     {
      "date": "2026-12-21",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T02:36:10+09:00",
+ "updatedAt": "2026-12-23T11:08:15+09:00",
  "asOf": "2026-12-23",
  "rule": {
   "base": "포착 이후 첫 거래 종가(오전 포착=포착일 종가, 오후·회차 미상·휴장일 포착=다음 거래일 종가)",
@@ -21,7 +21,7 @@
   "no_trade_on_D+7": "D+7 평가일에 거래 없음"
  },
  "summary": {
-  "total": 885,
+  "total": 887,
   "before": {
    "n": 573,
    "hit": 131,
@@ -41,7 +41,7 @@
   "legacyScored": 397,
   "legacyInvalid": 290,
   "issueCounts": {
-   "no_ticker": 31,
+   "no_ticker": 32,
    "no_price_data": 30,
    "no_trade_on_base": 13,
    "not_domestic": 7,
@@ -127,8 +127,8 @@
    }
   },
   "scored": 794,
-  "pending": 8,
-  "unscorable": 83,
+  "pending": 9,
+  "unscorable": 84,
   "d3VerdictFlips": {
    "same": 259,
    "changed": 125,
@@ -43552,6 +43552,34 @@
    "flagDate": "2026-12-23",
    "session": "AM",
    "legacy": {
+    "flagPrice": 4055.0,
+    "checks": {},
+    "issues": [],
+    "valid": false
+   },
+   "v2": {
+    "baseDate": "2026-12-23",
+    "basePrice": 4055.0,
+    "indexBase": 738.05,
+    "issues": [],
+    "checks": {},
+    "pending": [
+     "D+3",
+     "D+7"
+    ],
+    "index": "KOSDAQ"
+   },
+   "issues": [],
+   "final": false
+  },
+  {
+   "id": "2026-12-23|discovery|와이즈넛(096250)",
+   "name": "와이즈넛(096250)",
+   "type": "discovery",
+   "theme": "AI 에이전트",
+   "flagDate": "2026-12-23",
+   "session": null,
+   "legacy": {
     "flagPrice": null,
     "checks": {},
     "issues": [],
@@ -43573,10 +43601,38 @@
    "final": false
   },
   {
-   "id": "2026-12-23|discovery|와이즈넛(096250)",
-   "name": "와이즈넛(096250)",
-   "type": "discovery",
-   "theme": "AI 에이전트",
+   "id": "2026-12-23|warning|유니온머티리얼(047400)",
+   "name": "유니온머티리얼(047400)",
+   "type": "warning",
+   "theme": "희토류",
+   "flagDate": "2026-12-23",
+   "session": "AM",
+   "legacy": {
+    "flagPrice": 4225.0,
+    "checks": {},
+    "issues": [],
+    "valid": false
+   },
+   "v2": {
+    "baseDate": "2026-12-23",
+    "basePrice": 4225.0,
+    "indexBase": 5216.53,
+    "issues": [],
+    "checks": {},
+    "pending": [
+     "D+3",
+     "D+7"
+    ],
+    "index": "KOSPI"
+   },
+   "issues": [],
+   "final": false
+  },
+  {
+   "id": "2026-12-23|warning|엠디에스코리아",
+   "name": "엠디에스코리아",
+   "type": "warning",
+   "theme": "신규상장",
    "flagDate": "2026-12-23",
    "session": "AM",
    "legacy": {
@@ -43585,19 +43641,10 @@
     "issues": [],
     "valid": false
    },
-   "v2": {
-    "baseDate": null,
-    "basePrice": null,
-    "indexBase": null,
-    "issues": [],
-    "checks": {},
-    "pending": [
-     "D+3",
-     "D+7"
-    ],
-    "index": "KOSDAQ"
-   },
-   "issues": [],
+   "v2": null,
+   "issues": [
+    "no_ticker"
+   ],
    "final": false
   }
  ]

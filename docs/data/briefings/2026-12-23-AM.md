@@ -1,91 +1,89 @@
 # 📰 투자 브리핑 — 2026-12-23 오전
-*생성: 2026-12-23 02:50 KST · 회차: AM (⚠️ 美 12/22 정규장 **진행 중** — 미국 수치는 장중값, 한국 수치는 12/22 마감값)*
+*생성: 2026-12-23 11:20 KST · 회차: AM (美 수치는 12/22 마감값, 韓 12/23 수치는 장중값)*
 
 ## 🎯 한눈에 보기
-- **한국(12/22 마감)**: 코스피 5,173.41(-2.21%), 코스닥 744.27(-1.97%). 삼성전자 -3.61%, SK하이닉스 -5.21%. [한국경제](https://www.hankyung.com/article/2026122257466)
-- **실제 수급**: 코스피 외국인 -1조1,294억원(**13거래일째**, 누적 약 -13.8조원), 기관 +61억원(7일째 순매수). (`market-flows.json`, 관측일 12/22)
-- **美 장중(12/22)**: 반도체 매도로 4일 연속 상승이 멈출 흐름. 11:12(美 중부) 기준 S&P 500 -0.7%, 나스닥 -1.6%. [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html)
-- **유가**: 호르무즈 유조선 공격 보도에 3% 넘게 올라 브렌트 91달러, WTI 84달러를 웃돌았다(장중). [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html)
-- **오늘 밤**: 22:30 KST 美 11월 PCE. 근원 전월비 예상 +0.2%(이전 +0.3%). [investingLive](https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/)
+- **美 마감(12/22)**: S&P 500 7,318.07(-0.42%), 나스닥 24,745.98(-1.08%), 다우 49,781.23(-0.04%). 엔비디아 -4.60%. [한국경제](https://www.hankyung.com/article/2026122366606) 필라델피아 반도체 -4.57%. [CEOeconomy](https://ceoeconomy.com/article/nyse-market-close-2026-12-22)
+- **韓 오늘 장중**: 코스피 오전 10시경 5,271.62(+1.90%), 외국인 약 4,300억원 순매수로 14거래일 만에 전환(확정치 아님). [아시아경제](https://view.asiae.co.kr/article/2026122310131381810)
+- **트럼프**: 수출통제 법안에 "문제가 있다", 서명 여부는 "두고 보겠다". [뉴시스](https://www.newsis.com/view/NISX20261223_0003920380)
+- **유가**: 브렌트 93.90달러(+3.63%), WTI 84.34달러(+3.27%), 5거래일 연속 상승. [한국경제](https://www.hankyung.com/article/2026122366606)
+- **오늘 밤**: 22:30 KST 美 11월 PCE. [investingLive](https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/)
 
 ## ⭐ 관심종목 동향
-- **삼성전자(005930)**: 12/22 -3.61% [한국경제](https://www.hankyung.com/article/2026122257466). 다올투자증권은 4분기 영업이익 전망을 130.5조→123조원으로 낮췄다(일부 출하의 1분기 이연 판단, 전망치). [파이낸셜뉴스](https://www.fnnews.com/news/202612220830164243)
-- **SK하이닉스(000660)**: 12/22 -5.21% [한국경제](https://www.hankyung.com/article/2026122257466). 美 실리콘밸리에 AI 테스트베드를 구축한다. [연합인포맥스](https://news.einfomax.co.kr/news/articleView.html?idxno=4450892)
-- **한미반도체(042700)**: 새 개별 기사는 확인하지 못했다. 12/22 장비주 동반 약세 흐름. [한국경제](https://www.hankyung.com/article/202612225027i)
-- **HBM**: 내년 삼성전자의 점유율 역전 전망(전망치). [파이낸셜뉴스](https://www.fnnews.com/news/202612220620327295) **금리인하**: 관련 흐름 없음(인상 국면). **AI데이터센터**: 美 최대 전력망의 내년 여름 순환정전 우려. [뉴시스](https://www.newsis.com/view/NISX20261222_0003918986)
+- **삼성전자(005930)**: 12/23 9:33 기준 +3.47%(장중). [파이낸셜뉴스](https://www.fnnews.com/news/202612230939552325) KB증권은 내년 HBM 점유율 역전을 전망(전망치). [파이낸셜뉴스](https://www.fnnews.com/news/202612221507260670)
+- **SK하이닉스(000660)**: 9:33 기준 +2.37%(장중), 전날 -5.21% 뒤 반등. [파이낸셜뉴스](https://www.fnnews.com/news/202612230939552325)
+- **한미반도체(042700)**: 새 개별 기사는 확인하지 못했다.
+- **HBM·메모리**: 한국투자증권은 공급사 주도라 가격이 쉽게 내리지 않는다고 봤다. 한 시장조사기관의 내년 D램 소폭 공급과잉 전망도 있다. [파이낸셜뉴스](https://www.fnnews.com/news/202612230848082677) **금리인하**: 관련 흐름 없음(인상 국면). **AI데이터센터**: AI 기업 회사채 위험 프리미엄 확대 보도. [한국경제](https://www.hankyung.com/article/202612237012i)
 
 ## 📊 거시경제 지표·발표
 **미국**
-- 12/21 종가: S&P 500 7,349.16(+0.66%), 나스닥 25,017.28(+0.52%), 다우 49,799.83(+0.45%). [CEOeconomy](https://ceoeconomy.com/article/nyse-market-close-2026-12-21)
-- 12/22 장중: 10년물 약 5.01%, VIX 17.91. 소비자신뢰지수 92.2(이전 102.4)로 보도됐다(단일 출처, 컨센서스·원발표 미확인). [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html)
-- 금: 온스당 3,600달러 아래로 밀렸다(장중). [TMGM](https://www.tmgm.com/eng/analysis/market-news/article/gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112)
-- 예정: 11월 PCE — 헤드라인 전년비 예상 약 3.7%(이전 3.8%), 근원 전년비 예상 3.2~3.3%(조사기관별 차이). [investingLive](https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/)
+- 10년물 5.02%(보합), 2년물 4.85%, VIX 17.35(+2.06%). [CEOeconomy](https://ceoeconomy.com/article/nyse-market-close-2026-12-22)
+- 금 3,606.28달러(-0.50%), 달러인덱스 106.13(-0.03%). [Rio Times](https://www.riotimesonline.com/gold-silver-precious-metals-tuesday-december-22-2026)
+- 시장은 1월 0.25%p 인상(4.25~4.50%)을 널리 예상한다. [한국경제](https://www.hankyung.com/article/2026122366606)
+- 예정: 11월 PCE, 근원 전월비 예상 +0.2%(이전 +0.3%). [investingLive](https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/)
 
 **한국**
-- 원/달러 1,339.3원(+6.9원, 15:30). [연합뉴스](https://www.yna.co.kr/view/AKR20261222136500002)
-- 국고채 3년물 연 3.475%(하락). [연합뉴스](https://www.yna.co.kr/view/AKR20261222156000008)
-- 11월 생산자물가 전월비 -0.4%. [파이낸셜뉴스](https://www.fnnews.com/news/202612211705456189)
-- 2027년 정부 전망: 성장률 3.9%, 소비자물가 2.4%, 통관수출 +16.9%. [파이낸셜뉴스](https://www.fnnews.com/news/202612211611580377)
-- 산업용 전기료는 내년 4월부터 지역별 차등(지방 최대 17.4원/kWh 인하). [뉴시스](https://www.newsis.com/view/NISX20261222_0003918859)
+- 기준금리 3.25%(7·8·11월 각 0.25%p 인상). 한은 금융안정보고서: DSR 20% 안팎부터 신규 연체 진입률이 빠르게 상승, 청년층이 가장 민감. [파이낸셜뉴스](https://www.fnnews.com/news/202612230919185254)
+- 원/달러 1,339.3원(12/22, +6.9원). [연합뉴스](https://www.yna.co.kr/view/AKR20261222136500002) / 국고채 3년물 3.475%. [연합뉴스](https://www.yna.co.kr/view/AKR20261222156000008)
+- 2차 공공기관 이전: 174곳·약 3만5천명. 한국은행은 협의 후 추진. [파이낸셜뉴스](https://www.fnnews.com/news/202612231021006450)
+- 2027년 정부 전망: 성장률 3.9%. [파이낸셜뉴스](https://www.fnnews.com/news/202612221820577113)
 
 ## 🗣️ 주요 인물 발언 (팩트)
-- **존 윌리엄스(뉴욕 연은 총재, 12/18)**: AI 관련 수요가 물가를 올려 금리가 더 높아야 할 것이라는 취지. 할인율 부담 요인. [CNBC](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)
+- **트럼프(美 대통령, 12/22 WSJ 인터뷰)**: "이 법안은 반도체 기업들의 주가를 상당히 끌어내릴 수 있다", "두고 보겠다". 서명 불확실. [뉴시스](https://www.newsis.com/view/NISX20261223_0003920380)
 - **이재명 대통령**: "국가채무 늘더라도 가계빚 덜어줘야". 재정 확대 기조. [한국경제](https://www.hankyung.com/article/2026122262251)
-- **젠슨 황(엔비디아 CEO)**: "값비싼 교훈 얻었다"며 이사회 감독과 기술 보호 체계 정비를 약속. [한국경제](https://www.hankyung.com/article/202612224462i)
-- **트럼프**: 수출통제 법안에 대한 12/22 발언은 확인하지 못했다. 서명 대기 중이다. [SCMP](https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature)
+- **젠슨 황(엔비디아 CEO)**: "값비싼 교훈 얻었다"며 이사회 감독·기술 보호 정비를 약속. [한국경제](https://www.hankyung.com/article/202612224462i)
 
 ## 🏭 산업·사업 전망
-- **반도체**: 美 하원이 수출통제 법안을 331대 0으로 통과시켰다. AI칩 대중 수출을 건별 허가로 관리한다. [NPR](https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill) 장비주는 판매한 장비의 수리까지 허가 대상이 될지가 쟁점이다. [한국경제](https://www.hankyung.com/article/202612225027i)
-- **원전**: 베트남 닌투언 2호기에 한국이 적합하다는 단독 보도(수주 확정 아님). [파이낸셜뉴스](https://www.fnnews.com/news/202612221820546440)
-- **방산**: 내년 빅4 수주 150% 증가 전망(증권사 추정). [한국경제](https://www.hankyung.com/article/202612225695i)
-- **AI 자금조달**: 오라클·스페이스X 회사채 위험 프리미엄 확대. [한국경제](https://www.hankyung.com/article/202612224939i)
-- **보안**: 대규모 해킹 이후 사이버보안이 AI 관련 투자 테마로 거론. [MarketWatch](https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories)
+- **반도체**: 법안의 시행규칙 시한은 2027년 5월. 中의 희토류 등 보복 가능성이 거론된다(기고 분석). [CNBC](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html)
+- **희토류**: 보복 우려로 관련주 강세. [연합뉴스](https://www.yna.co.kr/view/AKR20261223048900008)
+- **전력·원전**: 두산에너빌리티 장중 +9.44%, 美 발전 프로젝트 수주 기대(증권사 관측). [파이낸셜뉴스](https://www.fnnews.com/news/202612231024417404) 베트남 닌투언 2호기 韓 적합 단독 보도(수주 확정 아님). [파이낸셜뉴스](https://www.fnnews.com/news/202612221820546440)
+- **AI 자금**: 오픈AI 상장 추진에 투심 악화·실적 부진 부담. [한국경제](https://www.hankyung.com/article/202612236837i)
 
 ## 📈 주목 상장사 & 조사 후보
 | 회사(티커) | 시장 | 주목 이유 | 고려 포인트(팩트) | 출처 |
 |---|---|---|---|---|
-| 제이티(089790) | 韓 | 삼성전자와 121억원 소터 공급계약 | 지난해 매출의 31.6%, 2027년 말까지 | [아시아경제](https://view.asiae.co.kr/article/2026122214533614580) |
-| 두산퓨얼셀(336260) | 韓 | 310억원 연료전지 공급계약 | 전년 연결매출의 6.82% | [파이낸셜뉴스](https://www.fnnews.com/news/202612220916138181) |
-| 와이즈넛(096250) | 韓 | AI 에이전트 매출 비중 50% 돌파·누적 흑자 전환 | 기사 기준, 실적 공시 확인 필요 | [아시아경제](https://view.asiae.co.kr/article/2026122116454952765) |
-| 엔비디아(NVDA) | 美 | 장중 약 -4% | 수출통제 법안·규제 조사 | [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html) |
+| 제이티(089790) | 韓 | 삼성전자 121억원 공급계약 | 지난해 매출의 31.6% | [아시아경제](https://view.asiae.co.kr/article/2026122214533614580) |
+| 제닉스로보틱스(381620) | 韓 | 30억원 AGV·STK 계약 | 매출의 13.24%, 2028년 3월까지 | [톱스타뉴스](https://topstarnews.net/news/articleView.html?idxno=16307495) |
+| 제이에스링크(127120) | 韓 | 100억원 희토류 영구자석 공급 | 북미 고객 비공개, 실제 납품 규모는 달라질 수 있음 | [한국경제](https://www.hankyung.com/article/2026122370097) |
+| 두산에너빌리티(034020) | 韓 | 장중 급등 | 대형, 수주는 아직 기대 단계 | [파이낸셜뉴스](https://www.fnnews.com/news/202612231024417404) |
+| 엔비디아(NVDA) | 美 | -4.60% | S&P 신용등급 AA→AA- | [한국경제](https://www.hankyung.com/article/2026122366606) |
 
 ## 🧠 분석가 패널 (해석·예측 — 투자권유 아님)
-- 🟢 **낙관**: 법안은 일괄 금지가 아닌 건별 허가다. / 🔴 **비관**: 금리 5%에 유가 급등이 겹쳤다. / ⚪ **객관**: PCE 전에는 방향을 정할 근거가 부족하다.
-- 🤝 **합의**: 오늘 한국장 **하~중립**(약세 우위). 美 마감 반도체 낙폭과 유가가 조건이다.
-- **국내 종목 흐름**: 삼성전자·SK하이닉스 언급은 악재성 증가. DI동일·에이치케이는 개별 재료 반복(뉴스 언급일 뿐 수급 아님).
-- **관전 포인트·리스크**: 법안 서명과 중국 대응, 호르무즈·유가, PCE.
+- 🟢 **낙관**: 악재 선반영 뒤 외국인이 돌아왔다. / 🔴 **비관**: 하루 장중 반등일 뿐이다. / ⚪ **객관**: 마감 수급과 PCE를 봐야 한다.
+- 🤝 **합의**: 오늘 한국장 **중립~상**. 외국인 순매수가 마감까지 유지되는 것이 조건.
+- **국내 종목 흐름**: 반도체 대형주 반등, 원전·희토류 언급 증가(뉴스 언급일 뿐 수급 아님).
+- **관전 포인트·리스크**: 법안 서명·中 대응, PCE, 유가.
 
 ## 🌱 성장사업 핵심부품 소형주 발굴 (정보용)
-- 🌱 **제이티(089790)·소** [첫등장 D-0·1회·신규] · [반도체 증설] 소터 · 매출 대비 큰 계약. 단 장비 테마 빗나감률이 높다. [아시아경제](https://view.asiae.co.kr/article/2026122214533614580)
-- 🌱 **티앤이코리아(0053F0)·소** [D-1·2회] · [데이터센터 전력] 연료전지 에어블로워 · 내년 세트 납품 전망. [아시아경제](https://view.asiae.co.kr/article/2026122117000501658)
-- 🔥 **에이치케이(044780)** [누적 31회] · 원전 밸류체인 확대 보도. 진입이 늦을 수 있다. [아시아경제](https://view.asiae.co.kr/article/2026122210041507303)
+- 🌱 **제이티·소** [첫등장 D-0·1회·신규] · [반도체 증설] 소터 · 큰 계약. [아시아경제](https://view.asiae.co.kr/article/2026122214533614580)
+- 🌱 **티앤이코리아·소** [D-1·2회·↗] · [데이터센터 전력] 연료전지 부품 · 납품 전망. [아시아경제](https://view.asiae.co.kr/article/2026122117000501658)
+- 🔥 **에이치케이** [누적 25회] · 원전 공급 확대. 진입이 늦을 수 있다. [아시아경제](https://view.asiae.co.kr/article/2026122210041507303)
 
 ## 🔮 선행 신호 (후발 진입 방지)
-- 🟢 **관찰 후보**: 하이젠알앤엠 — CES 2027 공개 로봇에 부품 공급. [아시아경제](https://view.asiae.co.kr/article/2026122208101675988) / 티앤이코리아 — 세트 납품 전환.
-- 🔴 **후발 경고**: 데스틴파워 — 상장 첫날 +44% 마감. [연합뉴스](https://www.yna.co.kr/view/AKR20261222045751008)
-- 🎯 **Top 3**: 하이젠알앤엠(실제 공급), 티앤이코리아(납품 전망), 제이티(계약 공시, 테마 주의). 주가 선반영 여부는 확인하지 못했다.
+- 🟢 **관찰 후보**: 하이젠알앤엠 — CES 로봇 부품 공급. [아시아경제](https://view.asiae.co.kr/article/2026122208101675988) / 티앤이코리아 — 세트 납품 전망. 주가 선반영 여부는 미확인.
+- 🔴 **후발 경고**: 유니온머티리얼(상한가) [한국경제](https://www.hankyung.com/article/2026122370296), 엠디에스코리아(상장 첫날 +115%) [파이낸셜뉴스](https://www.fnnews.com/news/202612230930388892).
+- 🎯 **Top 3**: 하이젠알앤엠(실제 공급·반복), 티앤이코리아(납품 전망), 제이티(계약 규모, 테마 주의).
 
 ## 🕵️ 중간보스 최종 검토
-- ✅ **검토 결과**: 한국 마감값은 확인. 미국은 장중값이라 마감 후 달라질 수 있다. 공포탐욕·DXY 미갱신.
-- 🔍 **추가**: 제이티(121억원 계약), 제이엔비(평택 스태커). [아시아경제](https://view.asiae.co.kr/article/2026122109420266875)
+- ✅ **검토 결과**: 美 마감값 확인, 韓 당일 값은 장중이라 변동 가능.
+- 🔍 **추가**: 제닉스로보틱스(30억원 계약), 제이에스링크(100억원 공급).
 - 🎯 **최종 의견**: 하이젠알앤엠, 티앤이코리아, 제이티 — 모두 조사 후보다.
 
 ## 🔑 키워드 빈도·트렌드
-*(인덱스는 주요 항목을 수작업 증분한 값이며 헤드라인 전수 집계가 아니다.)*
-- **오늘 급부상**: 대중반도체수출통제법(↑4), 2027경제정책방향(↑3), HBM(↑3), 해킹(↑3)
-- **누적 상위(기존 핵심어)**: HBM(298), 휴머노이드(148), 호르무즈해협(110)
-- **재부상**: 호르무즈해협·유가급등, 자사주소각, K방산수출
+*(같은 회차 재생성이라 인덱스는 늘리지 않았다. 누적값은 02:50 생성분 기준이며 전수 집계가 아니다.)*
+- **급부상(02:50 기준)**: 대중반도체수출통제법, 2027경제정책방향, HBM, 해킹
+- **누적 상위**: HBM(298), 휴머노이드(148), 호르무즈해협(110)
+- **오전에 새로 눈에 띈 이슈(체감)**: 희토류, 공공기관 지방이전, 한은 금융안정보고서
 
 ## 🔗 출처 링크 모음
-- https://www.hankyung.com/article/2026122257466
-- https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html
-- https://ceoeconomy.com/article/nyse-market-close-2026-12-21
-- https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/
-- https://www.yna.co.kr/view/AKR20261222136500002
-- https://www.fnnews.com/news/202612211611580377
-- https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill
+- https://www.hankyung.com/article/2026122366606
+- https://ceoeconomy.com/article/nyse-market-close-2026-12-22
+- https://view.asiae.co.kr/article/2026122310131381810
+- https://www.newsis.com/view/NISX20261223_0003920380
+- https://www.fnnews.com/news/202612230939552325
+- https://www.fnnews.com/news/202612230919185254
+- https://www.cnbc.com/2026/12/22/chip-export-controls-china.html
 
-> ※ 수급 주: 한국경제 마감 기사(외국인 -1조5,275억원)와 `market-flows.json`(-1조1,294억원)의 값이 다르다. 집계 시점·기준 차이로 추정되나 확인하지 못했다. 본문 수급은 지침에 따라 `market-flows.json`을 썼다.
+> ※ 수급 주: 12/22 확정 수급은 `market-flows.json`(외국인 -1조1,294억원, 13거래일 연속) 기준이다. 오늘 순매수액은 시점별 장중 보도값이다.
 
 ---
 > ⚠️ **면책**: 본 브리핑은 공개 정보를 요약한 자료이며 투자 권유가 아닙니다.
