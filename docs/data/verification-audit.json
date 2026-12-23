@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T11:08:15+09:00",
- "asOf": "2026-12-23",
+ "updatedAt": "2026-12-24T02:17:25+09:00",
+ "asOf": "2026-12-24",
  "rule": {
   "base": "포착 이후 첫 거래 종가(오전 포착=포착일 종가, 오후·회차 미상·휴장일 포착=다음 거래일 종가)",
   "alignment": "종목과 비교 지수의 기준일·평가일을 동일하게 맞춤. 그날 거래가 없으면 채점하지 않음",
@@ -21,7 +21,7 @@
   "no_trade_on_D+7": "D+7 평가일에 거래 없음"
  },
  "summary": {
-  "total": 887,
+  "total": 889,
   "before": {
    "n": 573,
    "hit": 131,
@@ -127,7 +127,7 @@
    }
   },
   "scored": 794,
-  "pending": 9,
+  "pending": 11,
   "unscorable": 84,
   "d3VerdictFlips": {
    "same": 259,
@@ -1224,6 +1224,62 @@
   }
  ],
  "cases": [
+  {
+   "id": "2026-12-24|discovery|퓨런티어(370090)",
+   "name": "퓨런티어(370090)",
+   "type": "discovery",
+   "theme": "기타",
+   "flagDate": "2026-12-24",
+   "session": "AM",
+   "legacy": {
+    "flagPrice": null,
+    "checks": {},
+    "issues": [],
+    "valid": false
+   },
+   "v2": {
+    "baseDate": null,
+    "basePrice": null,
+    "indexBase": null,
+    "issues": [],
+    "checks": {},
+    "pending": [
+     "D+3",
+     "D+7"
+    ],
+    "index": "KOSDAQ"
+   },
+   "issues": [],
+   "final": false
+  },
+  {
+   "id": "2026-12-24|warning|계룡건설(013580)",
+   "name": "계룡건설(013580)",
+   "type": "warning",
+   "theme": "기타",
+   "flagDate": "2026-12-24",
+   "session": "AM",
+   "legacy": {
+    "flagPrice": null,
+    "checks": {},
+    "issues": [],
+    "valid": false
+   },
+   "v2": {
+    "baseDate": null,
+    "basePrice": null,
+    "indexBase": null,
+    "issues": [],
+    "checks": {},
+    "pending": [
+     "D+3",
+     "D+7"
+    ],
+    "index": "KOSPI"
+   },
+   "issues": [],
+   "final": false
+  },
   {
    "id": "2026-12-22|leading|제이엔비(452160)",
    "name": "제이엔비(452160)",
@@ -43559,8 +43615,8 @@
    },
    "v2": {
     "baseDate": "2026-12-23",
-    "basePrice": 4055.0,
-    "indexBase": 738.05,
+    "basePrice": 4145.0,
+    "indexBase": 740.53,
     "issues": [],
     "checks": {},
     "pending": [
@@ -43616,7 +43672,7 @@
    "v2": {
     "baseDate": "2026-12-23",
     "basePrice": 4225.0,
-    "indexBase": 5216.53,
+    "indexBase": 5223.44,
     "issues": [],
     "checks": {},
     "pending": [

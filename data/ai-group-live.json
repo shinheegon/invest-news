@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T11:08:32+09:00",
+ "updatedAt": "2026-12-24T02:17:42+09:00",
  "note": "AI에 구조적으로 필수인 부품·밸류체인 기업을 '장기 전망·비전' 기준으로 선별한 관찰 그룹. 단기 모멘텀(검증 D+3)과는 별개 — 각 종목에 현재 모멘텀도 함께 표기. 투자권유 아님, 정보·관찰용.",
  "macroOverview": "거시 큰 그림: AI 데이터센터 capex는 경기 사이클과 디커플링된 '구조적 투자'다 — 빅테크(MS·구글·메타·아마존)의 설비투자는 경기와 무관하게 매년 증액되고 있다. 금리 인하 사이클 진입은 성장주 밸류에이션에 우호적(할인율↓). 시장의 병목이 HBM → 전력 → 냉각 → 광통신 순으로 '로테이션'하는 게 핵심 흐름이라, 어느 한 계층이 조정받아도 다음 병목으로 자금이 옮겨간다. 단기적으로는 메모리 고점론·급락장(위험회피)으로 소부장·전력이 눌려 있으나, 이는 '구조적 성장 vs 단기 수급'의 괴리 구간. 우리 그룹은 이 괴리를 계층별로 보여줘 '비전은 필수인데 아직 자금이 안 붙은' 눌림 구간을 포착하는 게 목적이다.",
  "categories": [
@@ -76,9 +76,9 @@
    "risk": "메모리 사이클·고점론",
    "official": "SK하이닉스",
    "tickerMismatch": false,
-   "price": 1190000,
-   "changeRate": "0.68",
-   "sinceAddedPct": -37.1,
+   "price": 1187000,
+   "changeRate": "0.42",
+   "sinceAddedPct": -36.2,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -691,6 +691,10 @@
     {
      "date": "2026-12-23",
      "price": 1170000
+    },
+    {
+     "date": "2026-12-24",
+     "price": 1187000
     }
    ],
    "momentum": "중립",
@@ -707,9 +711,9 @@
    "risk": "HBM 경쟁열위·파운드리 적자",
    "official": "삼성전자",
    "tickerMismatch": false,
-   "price": 181100,
-   "changeRate": "1.23",
-   "sinceAddedPct": -30.8,
+   "price": 182300,
+   "changeRate": "1.90",
+   "sinceAddedPct": -28.9,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -1322,6 +1326,10 @@
     {
      "date": "2026-12-23",
      "price": 177600
+    },
+    {
+     "date": "2026-12-24",
+     "price": 182300
     }
    ],
    "momentum": "중립",
@@ -1338,9 +1346,9 @@
    "risk": "고객사 편중·경쟁 진입",
    "official": "한미반도체",
    "tickerMismatch": false,
-   "price": 168200,
-   "changeRate": "0.06",
-   "sinceAddedPct": -19.0,
+   "price": 168700,
+   "changeRate": "0.36",
+   "sinceAddedPct": -18.1,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -1953,6 +1961,10 @@
     {
      "date": "2026-12-23",
      "price": 166900
+    },
+    {
+     "date": "2026-12-24",
+     "price": 168700
     }
    ],
    "momentum": "중립",
@@ -1969,9 +1981,9 @@
    "risk": "전방 투자 변동성",
    "official": "하나마이크론",
    "tickerMismatch": false,
-   "price": 23150,
-   "changeRate": "-0.64",
-   "sinceAddedPct": -40.9,
+   "price": 23250,
+   "changeRate": "-0.21",
+   "sinceAddedPct": -40.0,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -2584,6 +2596,10 @@
     {
      "date": "2026-12-23",
      "price": 22900
+    },
+    {
+     "date": "2026-12-24",
+     "price": 23250
     }
    ],
    "momentum": "중립",
@@ -2600,9 +2616,9 @@
    "risk": "기판 단가·소재장비 열세테마",
    "official": "심텍",
    "tickerMismatch": false,
-   "price": 102000,
-   "changeRate": "-2.76",
-   "sinceAddedPct": -4.8,
+   "price": 101800,
+   "changeRate": "-2.96",
+   "sinceAddedPct": -6.3,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -3215,6 +3231,10 @@
     {
      "date": "2026-12-23",
      "price": 103500
+    },
+    {
+     "date": "2026-12-24",
+     "price": 101800
     }
    ],
    "momentum": "중립",
@@ -3231,9 +3251,9 @@
    "risk": "IT 수요 둔화",
    "official": "삼성전기",
    "tickerMismatch": false,
-   "price": 926000,
-   "changeRate": "-1.80",
-   "sinceAddedPct": -28.3,
+   "price": 936000,
+   "changeRate": "-0.74",
+   "sinceAddedPct": -27.9,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -3846,6 +3866,10 @@
     {
      "date": "2026-12-23",
      "price": 931000
+    },
+    {
+     "date": "2026-12-24",
+     "price": 936000
     }
    ],
    "momentum": "중립",
@@ -3862,9 +3886,9 @@
    "risk": "양산 지연·2027~28 실적 시점",
    "official": "SKC",
    "tickerMismatch": false,
-   "price": 66400,
-   "changeRate": "-0.30",
-   "sinceAddedPct": -24.8,
+   "price": 66800,
+   "changeRate": "0.30",
+   "sinceAddedPct": -24.1,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -4477,6 +4501,10 @@
     {
      "date": "2026-12-23",
      "price": 66200
+    },
+    {
+     "date": "2026-12-24",
+     "price": 66800
     }
    ],
    "momentum": "중립",
@@ -4493,9 +4521,9 @@
    "risk": "테마 선반영·양산 시점",
    "official": "필옵틱스",
    "tickerMismatch": false,
-   "price": 25200,
-   "changeRate": "0.00",
-   "sinceAddedPct": -14.1,
+   "price": 25250,
+   "changeRate": "0.20",
+   "sinceAddedPct": -13.2,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -5108,6 +5136,10 @@
     {
      "date": "2026-12-23",
      "price": 25000
+    },
+    {
+     "date": "2026-12-24",
+     "price": 25250
     }
    ],
    "momentum": "중립",
@@ -5124,9 +5156,9 @@
    "risk": "고객 편중·밸류 부담",
    "official": "에이직랜드",
    "tickerMismatch": false,
-   "price": 16160,
-   "changeRate": "-3.29",
-   "sinceAddedPct": -21.8,
+   "price": 16250,
+   "changeRate": "-2.75",
+   "sinceAddedPct": -23.0,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -5739,6 +5771,10 @@
     {
      "date": "2026-12-23",
      "price": 16500
+    },
+    {
+     "date": "2026-12-24",
+     "price": 16250
     }
    ],
    "momentum": "중립",
@@ -5755,9 +5791,9 @@
    "risk": "실적 변동성",
    "official": "가온칩스",
    "tickerMismatch": false,
-   "price": 34700,
-   "changeRate": "-1.28",
-   "sinceAddedPct": -29.5,
+   "price": 35000,
+   "changeRate": "-0.43",
+   "sinceAddedPct": -29.4,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -6370,6 +6406,10 @@
     {
      "date": "2026-12-23",
      "price": 34950
+    },
+    {
+     "date": "2026-12-24",
+     "price": 35000
     }
    ],
    "momentum": "중립",
@@ -6386,9 +6426,9 @@
    "risk": "적자·라이선스 인식 시점",
    "official": "오픈엣지테크놀로지",
    "tickerMismatch": false,
-   "price": 8060,
-   "changeRate": "-2.30",
-   "sinceAddedPct": -23.5,
+   "price": 8170,
+   "changeRate": "-0.97",
+   "sinceAddedPct": -23.0,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -7001,6 +7041,10 @@
     {
      "date": "2026-12-23",
      "price": 8120
+    },
+    {
+     "date": "2026-12-24",
+     "price": 8170
     }
    ],
    "momentum": "중립",
@@ -7017,9 +7061,9 @@
    "risk": "단기 급등·전력 열세테마(모멘텀)",
    "official": "HD현대일렉트릭",
    "tickerMismatch": false,
-   "price": 551000,
-   "changeRate": "-0.54",
-   "sinceAddedPct": -30.6,
+   "price": 555000,
+   "changeRate": "0.18",
+   "sinceAddedPct": -29.6,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -7632,6 +7676,10 @@
     {
      "date": "2026-12-23",
      "price": 547000
+    },
+    {
+     "date": "2026-12-24",
+     "price": 555000
     }
    ],
    "momentum": "중립",
@@ -7648,9 +7696,9 @@
    "risk": "전력 모멘텀 열세(단기)",
    "official": "LS ELECTRIC",
    "tickerMismatch": false,
-   "price": 155900,
-   "changeRate": "1.23",
-   "sinceAddedPct": -17.5,
+   "price": 156600,
+   "changeRate": "1.69",
+   "sinceAddedPct": -14.7,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -8263,6 +8311,10 @@
     {
      "date": "2026-12-23",
      "price": 151400
+    },
+    {
+     "date": "2026-12-24",
+     "price": 156600
     }
    ],
    "momentum": "중립",
@@ -8279,9 +8331,9 @@
    "risk": "수주 편중·모멘텀",
    "official": "효성중공업",
    "tickerMismatch": false,
-   "price": 2220000,
-   "changeRate": "0.59",
-   "sinceAddedPct": -18.5,
+   "price": 2213000,
+   "changeRate": "0.27",
+   "sinceAddedPct": -17.4,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -8894,6 +8946,10 @@
     {
      "date": "2026-12-23",
      "price": 2182000
+    },
+    {
+     "date": "2026-12-24",
+     "price": 2213000
     }
    ],
    "momentum": "중립",
@@ -8910,9 +8966,9 @@
    "risk": "초기 시장·실적 미미·냉각 모멘텀",
    "official": "케이엔솔",
    "tickerMismatch": false,
-   "price": 8140,
-   "changeRate": "-0.97",
-   "sinceAddedPct": -5.5,
+   "price": 8190,
+   "changeRate": "-0.36",
+   "sinceAddedPct": -5.3,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -9525,6 +9581,10 @@
     {
      "date": "2026-12-23",
      "price": 8170
+    },
+    {
+     "date": "2026-12-24",
+     "price": 8190
     }
    ],
    "momentum": "중립",
@@ -9541,9 +9601,9 @@
    "risk": "실적 반영 지연·테마 변동성",
    "official": "퀄리타스반도체",
    "tickerMismatch": false,
-   "price": 8830,
-   "changeRate": "-1.56",
-   "sinceAddedPct": 5.8,
+   "price": 8820,
+   "changeRate": "-1.67",
+   "sinceAddedPct": 4.8,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -10156,6 +10216,10 @@
     {
      "date": "2026-12-23",
      "price": 8910
+    },
+    {
+     "date": "2026-12-24",
+     "price": 8820
     }
    ],
    "momentum": "중립",
@@ -10172,9 +10236,9 @@
    "risk": "범용 소재 변동성",
    "official": "대한광통신",
    "tickerMismatch": false,
-   "price": 13890,
-   "changeRate": "-1.00",
-   "sinceAddedPct": 25.8,
+   "price": 14040,
+   "changeRate": "0.07",
+   "sinceAddedPct": 26.8,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -10787,6 +10851,10 @@
     {
      "date": "2026-12-23",
      "price": 13930
+    },
+    {
+     "date": "2026-12-24",
+     "price": 14040
     }
    ],
    "momentum": "중립",
@@ -10803,9 +10871,9 @@
    "risk": "밸류 부담·양산 시점",
    "official": "레인보우로보틱스",
    "tickerMismatch": false,
-   "price": 518000,
-   "changeRate": "-0.77",
-   "sinceAddedPct": 23.9,
+   "price": 526000,
+   "changeRate": "0.77",
+   "sinceAddedPct": 25.8,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -11418,6 +11486,10 @@
     {
      "date": "2026-12-23",
      "price": 518000
+    },
+    {
+     "date": "2026-12-24",
+     "price": 526000
     }
    ],
    "momentum": "중립",
@@ -11434,9 +11506,9 @@
    "risk": "규모·수익성",
    "official": "로보티즈",
    "tickerMismatch": false,
-   "price": 258500,
-   "changeRate": "-1.90",
-   "sinceAddedPct": 26.3,
+   "price": 261500,
+   "changeRate": "-0.76",
+   "sinceAddedPct": 26.0,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -12049,6 +12121,10 @@
     {
      "date": "2026-12-23",
      "price": 262000
+    },
+    {
+     "date": "2026-12-24",
+     "price": 261500
     }
    ],
    "momentum": "중립",
@@ -12065,9 +12141,9 @@
    "risk": "전방 양산 속도",
    "official": "에스피지",
    "tickerMismatch": false,
-   "price": 105000,
-   "changeRate": "-1.41",
-   "sinceAddedPct": 51.4,
+   "price": 104100,
+   "changeRate": "-2.25",
+   "sinceAddedPct": 49.6,
    "priceLog": [
     {
      "date": "2026-07-13",
@@ -12680,6 +12756,10 @@
     {
      "date": "2026-12-23",
      "price": 105400
+    },
+    {
+     "date": "2026-12-24",
+     "price": 104100
     }
    ],
    "momentum": "중립",

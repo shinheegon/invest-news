@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-23T11:08:15+09:00",
+ "updatedAt": "2026-12-24T02:17:25+09:00",
  "companies": {
+  "퓨런티어(370090)": {
+   "market": "韓",
+   "type": "discovery",
+   "firstSeen": "2026-12-23",
+   "firstPrice": 5290.0,
+   "lastPrice": 5290.0,
+   "changePct": 0.0,
+   "points": 1,
+   "series": {
+    "2026-12-23": 5290.0
+   }
+  },
+  "계룡건설(013580)": {
+   "market": "韓",
+   "type": "warning",
+   "firstSeen": "2026-12-23",
+   "firstPrice": 29050.0,
+   "lastPrice": 29050.0,
+   "changePct": 0.0,
+   "points": 1,
+   "series": {
+    "2026-12-23": 29050.0
+   }
+  },
   "제이엔비(452160)": {
    "market": "韓",
    "type": "leading",

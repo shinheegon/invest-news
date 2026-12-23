@@ -1,24 +1,28 @@
 {
- "updatedAt": "2026-12-23T11:03:59+09:00",
+ "updatedAt": "2026-12-24T02:10:50+09:00",
  "note": "원본 헤드라인의 반복 언급을 탐지한 조사 후보이며 투자권유가 아니다. 동일 기사 재실행은 한 번만 집계하고, 순수 악재 반복과 모호한 회사명은 제외한다.",
  "window": 30,
- "corpusToday": 1000,
- "trackedCompanies": 599,
+ "corpusToday": 671,
+ "trackedCompanies": 601,
  "companies": [
   {
    "code": "044780",
    "name": "에이치케이",
    "market": "KOSDAQ",
    "cap": 254,
-   "total": 16,
-   "recent": 3,
-   "activeDays": 15,
+   "total": 17,
+   "recent": 4,
+   "activeDays": 16,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-23",
-   "score": 36.8,
+   "lastSeen": "2026-12-24",
+   "score": 43.2,
    "riskMentions": 0,
-   "catalystMentions": 3,
+   "catalystMentions": 4,
    "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "에이치케이, 원전 밸류체인 공급 확대…대형원전·SMR 시장 공략"
+    },
     {
      "date": "2026-12-23",
      "title": "에이치케이, 원전 밸류체인 공급 확대…대형원전·SMR 시장 공략"
@@ -26,10 +30,6 @@
     {
      "date": "2026-12-22",
      "title": "에이치케이, 원전 밸류체인 공급 확대…대형원전·SMR 시장 공략"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "에이치케이, 반도체 클러스터 1차 협력사에 대형 레이저 절단기 공급"
     }
    ]
   },
@@ -38,15 +38,19 @@
    "name": "에프앤가이드",
    "market": "KOSDAQ",
    "cap": 1549,
-   "total": 7,
-   "recent": 6,
-   "activeDays": 3,
+   "total": 8,
+   "recent": 7,
+   "activeDays": 4,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-23",
-   "score": 31.7,
+   "lastSeen": "2026-12-24",
+   "score": 38.1,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "에프앤가이드, 플룸과 업무협약…\"지수 토큰화 기술검증 추진\""
+    },
     {
      "date": "2026-12-23",
      "title": "에프앤가이드, 플룸과 업무협약…\"지수 토큰화 기술검증 추진\""
@@ -54,10 +58,6 @@
     {
      "date": "2026-12-23",
      "title": "에프앤가이드, 글로벌 RWA 플랫폼 플룸과 맞손…지수 토큰화 기술검증"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "에프앤가이드, 글로벌 RWA 플랫폼 플룸과 맞손…'지수 토큰화' 기술검증 추진"
     }
    ]
   },
@@ -66,15 +66,19 @@
    "name": "넥사다이내믹스",
    "market": "KOSDAQ",
    "cap": 1823,
-   "total": 12,
-   "recent": 4,
-   "activeDays": 9,
+   "total": 13,
+   "recent": 5,
+   "activeDays": 10,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-23",
-   "score": 31.6,
+   "lastSeen": "2026-12-24",
+   "score": 38.0,
    "riskMentions": 0,
    "catalystMentions": 2,
    "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "넥사다이내믹스, '연매출 30조' AI 서버 제조사 대만 인벤텍과 AI 서버 동맹"
+    },
     {
      "date": "2026-12-23",
      "title": "넥사다이내믹스, 대만 인벤텍과 AI 서버 국산화 추진…GPU·HBM 조달도 협력"
@@ -82,10 +86,34 @@
     {
      "date": "2026-12-23",
      "title": "넥사다이내믹스, '연매출 30조' AI 서버 제조사 대만 인벤텍과 AI 서버 동맹"
+    }
+   ]
+  },
+  {
+   "code": "307180",
+   "name": "아이엘",
+   "market": "KOSDAQ",
+   "cap": 1565,
+   "total": 15,
+   "recent": 2,
+   "activeDays": 14,
+   "firstSeen": "2026-11-27",
+   "lastSeen": "2026-12-24",
+   "score": 30.4,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "아이엘, 산업용 휴머노이드 넘어 로봇 대중화 도전…2027년 성장전략 공개"
     },
     {
      "date": "2026-12-22",
-     "title": "넥사다이내믹스, 대만 인벤텍과 AI 서버 국산화 추진…GPU·HBM 조달도 협력"
+     "title": "아이엘, 자동차부품 공장서 휴머노이드 작업 영상 공개…피지컬AI 사업 확대"
+    },
+    {
+     "date": "2026-12-20",
+     "title": "아이엘, 자동차부품 공장서 휴머노이드 작업 영상 공개…피지컬AI 사업 확대"
     }
    ]
   },
@@ -118,16 +146,72 @@
    ]
   },
   {
+   "code": "006490",
+   "name": "프리티",
+   "market": "KOSPI",
+   "cap": 161,
+   "total": 6,
+   "recent": 5,
+   "activeDays": 4,
+   "firstSeen": "2026-12-14",
+   "lastSeen": "2026-12-24",
+   "score": 29.3,
+   "riskMentions": 0,
+   "catalystMentions": 5,
+   "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "프리티 관계사 APUS, 최대 5000만달러 자금조달 계약 체결"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "프리티 관계사 APUS, 최대 5000만달러 자금조달 계약 체결"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "프리티 관계사 APUS, 블록체인 네트워크 계약 6건 체결…6개 산업 공략"
+    }
+   ]
+  },
+  {
+   "code": "086040",
+   "name": "바이오톡스텍",
+   "market": "KOSDAQ",
+   "cap": 366,
+   "total": 6,
+   "recent": 5,
+   "activeDays": 4,
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-24",
+   "score": 29.3,
+   "riskMentions": 0,
+   "catalystMentions": 5,
+   "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "바이오톡스텍, 모·자회사 동반 분기 흑자 전환…\"연결 수주잔고 599억, 시가총액 1.3배\""
+    },
+    {
+     "date": "2026-12-23",
+     "title": "바이오톡스텍, 모·자회사 동반 분기 흑자 전환…\"연결 수주잔고 599억, 시가총액 1.3배\""
+    },
+    {
+     "date": "2026-12-23",
+     "title": "\"바이오톡스텍, 3분기 흑자전환…주주보호 과제\"-독립리서치R"
+    }
+   ]
+  },
+  {
    "code": "030610",
    "name": "교보증권",
    "market": "KOSPI",
    "cap": 8559,
-   "total": 18,
+   "total": 16,
    "recent": 4,
-   "activeDays": 9,
-   "firstSeen": "2026-11-24",
+   "activeDays": 8,
+   "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-23",
-   "score": 28.7,
+   "score": 27.6,
    "riskMentions": 0,
    "catalystMentions": 3,
    "samples": [
@@ -202,6 +286,90 @@
    ]
   },
   {
+   "code": "038540",
+   "name": "상상인",
+   "market": "KOSDAQ",
+   "cap": 1065,
+   "total": 8,
+   "recent": 4,
+   "activeDays": 5,
+   "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-24",
+   "score": 25.5,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "상상인, 자사주 401만주 소각…발행주식 7.3% 줄인다"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "상상인, 자사주 401만주 소각…발행주식 7.3% 줄인다"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "상상인, 보유 자사주 전량 소각…\"발행주식 총수의 7.3%\""
+    }
+   ]
+  },
+  {
+   "code": "204620",
+   "name": "글로벌텍스프리",
+   "market": "KOSDAQ",
+   "cap": 4294,
+   "total": 4,
+   "recent": 4,
+   "activeDays": 3,
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-24",
+   "score": 23.5,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "외국인 씀씀이 더 커졌다…세금환급 글로벌텍스프리 목표가 9000원 [클릭 e종목]"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "외국인 씀씀이 더 커졌다…세금환급 글로벌텍스프리 목표가 9000원 [클릭 e종목]"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "외국인 관광객 소비 47% 급증…글로벌텍스프리, 목표주가 9000원 제시"
+    }
+   ]
+  },
+  {
+   "code": "094800",
+   "name": "맵스리얼티",
+   "market": "KOSPI",
+   "cap": 6303,
+   "total": 4,
+   "recent": 4,
+   "activeDays": 3,
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-24",
+   "score": 23.5,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "차파트너스, 맵스리얼티 주주행동 나서…\"운용보수 체계 바꿔야\""
+    },
+    {
+     "date": "2026-12-23",
+     "title": "차파트너스, 맵스리얼티 주주행동 나서…\"운용보수 체계 바꿔야\""
+    },
+    {
+     "date": "2026-12-23",
+     "title": "맵스리얼티, 주당 150원 배당 결정…당초 목표 웃돌아"
+    }
+   ]
+  },
+  {
    "code": "068930",
    "name": "디지털대성",
    "market": "KOSDAQ",
@@ -226,62 +394,6 @@
     {
      "date": "2026-12-22",
      "title": "디지털대성, '2028 대성패스' 판매량 전년 동기比 85% 증가"
-    }
-   ]
-  },
-  {
-   "code": "006490",
-   "name": "프리티",
-   "market": "KOSPI",
-   "cap": 161,
-   "total": 5,
-   "recent": 4,
-   "activeDays": 3,
-   "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-23",
-   "score": 23.0,
-   "riskMentions": 0,
-   "catalystMentions": 4,
-   "samples": [
-    {
-     "date": "2026-12-23",
-     "title": "프리티 관계사 APUS, 최대 5000만달러 자금조달 계약 체결"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "프리티 관계사 APUS, 블록체인 네트워크 계약 6건 체결…6개 산업 공략"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "프리티 관계사 APUS, 최대 5000만달러 자금조달 계약 체결"
-    }
-   ]
-  },
-  {
-   "code": "086040",
-   "name": "바이오톡스텍",
-   "market": "KOSDAQ",
-   "cap": 366,
-   "total": 5,
-   "recent": 4,
-   "activeDays": 3,
-   "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-23",
-   "score": 23.0,
-   "riskMentions": 0,
-   "catalystMentions": 4,
-   "samples": [
-    {
-     "date": "2026-12-23",
-     "title": "바이오톡스텍, 모·자회사 동반 분기 흑자 전환…\"연결 수주잔고 599억, 시가총액 1.3배\""
-    },
-    {
-     "date": "2026-12-23",
-     "title": "\"바이오톡스텍, 3분기 흑자전환…주주보호 과제\"-독립리서치R"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "바이오톡스텍, 모·자회사 동반 분기 흑자 전환…\"연결 수주잔고 599억, 시가총액 1.3배\""
     }
    ]
   },
@@ -314,6 +426,62 @@
    ]
   },
   {
+   "code": "0241D0",
+   "name": "KODEX 미국AI에이전트액티브",
+   "market": "KOSPI",
+   "cap": 354,
+   "total": 6,
+   "recent": 4,
+   "activeDays": 3,
+   "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-24",
+   "score": 22.5,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "삼성운용 'KODEX 미국AI에이전트액티브', 메타·앤스로픽 비중 42.55%"
+    },
+    {
+     "date": "2026-12-24",
+     "title": "KODEX 미국AI에이전트액티브, 메타·앤스로픽에 집중…42.6% 편입"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "삼성운용 'KODEX 미국AI에이전트액티브', 메타·앤스로픽 비중 42.55%"
+    }
+   ]
+  },
+  {
+   "code": "047920",
+   "name": "HLB제약",
+   "market": "KOSDAQ",
+   "cap": 3189,
+   "total": 5,
+   "recent": 3,
+   "activeDays": 5,
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-24",
+   "score": 22.1,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "HLB제약·HLB글로벌, '대한민국 강소기업대상'서 국회의장상·중기부 장관상 수상"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "HLB제약·HLB글로벌, '대한민국 강소기업대상'서 국회의장상·중기부 장관상 수상"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "HLB제약·HLB글로벌, '대한민국 강소기업대상'서 국회의장상·중기부 장관상 수상"
+    }
+   ]
+  },
+  {
    "code": "315640",
    "name": "딥노이드",
    "market": "KOSDAQ",
@@ -338,6 +506,62 @@
     {
      "date": "2026-12-10",
      "title": "\"건강검진 결과지까지 AI로…\" 딥노이드, KMI 첫 공급"
+    }
+   ]
+  },
+  {
+   "code": "119830",
+   "name": "아이텍",
+   "market": "KOSDAQ",
+   "cap": 1158,
+   "total": 10,
+   "recent": 3,
+   "activeDays": 6,
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-24",
+   "score": 21.7,
+   "riskMentions": 0,
+   "catalystMentions": 2,
+   "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "아이텍, 넥스플렉스 인수에 900억 유증…AI 반도체·첨단소재 시너지 기대"
+    },
+    {
+     "date": "2026-12-24",
+     "title": "매출 5.5배 큰 기업 품는 아이텍…900억 유증으로 AI 소재사업 승부수"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "아이텍, 넥스플렉스 인수 위해 900억 유증…\"25% 할인으로 주주와 과실 공유\""
+    }
+   ]
+  },
+  {
+   "code": "013580",
+   "name": "계룡건설",
+   "market": "KOSPI",
+   "cap": 2350,
+   "total": 6,
+   "recent": 3,
+   "activeDays": 5,
+   "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-24",
+   "score": 21.6,
+   "riskMentions": 0,
+   "catalystMentions": 1,
+   "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "공공기관 2차 이전 확정…계룡건설 등 중소형 건설주 '들썩'"
+    },
+    {
+     "date": "2026-12-24",
+     "title": "[오전시황]12일만에 돌아온 외국인…한은→세종 이전발표 후 계룡건설 급등"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "건설주 LNG 5조 수주·SOC 투자 겹호재…\"톱픽은 GS건설·계룡건설\""
     }
    ]
   },
@@ -370,30 +594,30 @@
    ]
   },
   {
-   "code": "038540",
-   "name": "상상인",
+   "code": "0147B0",
+   "name": "래블업",
    "market": "KOSDAQ",
-   "cap": 1065,
+   "cap": 2599,
    "total": 7,
-   "recent": 3,
-   "activeDays": 4,
-   "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-23",
-   "score": 19.2,
+   "recent": 2,
+   "activeDays": 7,
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-24",
+   "score": 20.3,
    "riskMentions": 0,
    "catalystMentions": 0,
    "samples": [
     {
-     "date": "2026-12-23",
-     "title": "상상인, 자사주 401만주 소각…발행주식 7.3% 줄인다"
+     "date": "2026-12-24",
+     "title": "래블업, CES 2027 참여…AI 에이전트 보안 기술 선보여"
     },
     {
      "date": "2026-12-23",
-     "title": "상상인, 보유 자사주 전량 소각…\"발행주식 총수의 7.3%\""
+     "title": "래블업, CES 2027 참여…AI 에이전트 보안 기술 선보여"
     },
     {
-     "date": "2026-12-23",
-     "title": "상상인, 142억원 규모 자사주 전량 소각…발행주식의 7.3%"
+     "date": "2026-12-20",
+     "title": "래블업, '토큰 팩토리 스위트' 정식 출시"
     }
    ]
   },
@@ -426,6 +650,34 @@
    ]
   },
   {
+   "code": "003580",
+   "name": "HLB글로벌",
+   "market": "KOSPI",
+   "cap": 594,
+   "total": 3,
+   "recent": 3,
+   "activeDays": 3,
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-24",
+   "score": 19.1,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "HLB제약·HLB글로벌, '대한민국 강소기업대상'서 국회의장상·중기부 장관상 수상"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "HLB제약·HLB글로벌, '대한민국 강소기업대상'서 국회의장상·중기부 장관상 수상"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "HLB제약·HLB글로벌, '대한민국 강소기업대상'서 국회의장상·중기부 장관상 수상"
+    }
+   ]
+  },
+  {
    "code": "187420",
    "name": "HLB제넥스",
    "market": "KOSDAQ",
@@ -450,34 +702,6 @@
     {
      "date": "2026-12-13",
      "title": "HLB제넥스, '700만불 수출의 탑' 수상"
-    }
-   ]
-  },
-  {
-   "code": "468530",
-   "name": "프로티나",
-   "market": "KOSDAQ",
-   "cap": 9206,
-   "total": 7,
-   "recent": 2,
-   "activeDays": 6,
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-23",
-   "score": 18.3,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-23",
-     "title": "초고수들, 삼성전자 하루 만에 매수 전환…'20% 폭등' 프로티나 차익실현"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "초고수들, 삼성전자 하루 만에 매수 전환…'20% 폭등' 프로티나 차익실현"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "프로티나, AI 항체 검증 첫 고객 확보…국내 연구기관에 실험 데이터 공급"
     }
    ]
   },
@@ -538,6 +762,34 @@
    ]
   },
   {
+   "code": "456160",
+   "name": "지투지바이오",
+   "market": "KOSDAQ",
+   "cap": 9948,
+   "total": 5,
+   "recent": 2,
+   "activeDays": 5,
+   "firstSeen": "2026-12-03",
+   "lastSeen": "2026-12-24",
+   "score": 17.3,
+   "riskMentions": 0,
+   "catalystMentions": 0,
+   "samples": [
+    {
+     "date": "2026-12-24",
+     "title": "지투지바이오, 메타바이오메드 공개매수 무산…489억원 회수"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "지투지바이오, 메타바이오메드 공개매수 무산…489억원 회수"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "지투지바이오, 삼성바이오에피스에 후속 기술이전…대사성질환 치료제 확대"
+    }
+   ]
+  },
+  {
    "code": "001120",
    "name": "LX인터내셔널",
    "market": "KOSPI",
@@ -566,266 +818,30 @@
    ]
   },
   {
-   "code": "204620",
-   "name": "글로벌텍스프리",
+   "code": "900070",
+   "name": "글로벌에스엠",
    "market": "KOSDAQ",
-   "cap": 4294,
+   "cap": 279,
    "total": 3,
    "recent": 3,
    "activeDays": 2,
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "score": 17.1,
    "riskMentions": 0,
-   "catalystMentions": 0,
+   "catalystMentions": 3,
    "samples": [
     {
-     "date": "2026-12-23",
-     "title": "외국인 씀씀이 더 커졌다…세금환급 글로벌텍스프리 목표가 9000원 [클릭 e종목]"
+     "date": "2026-12-24",
+     "title": "\"글로벌에스엠, 폴더블·로봇 수요 확대 수혜…기업가치 재평가 기대\""
+    },
+    {
+     "date": "2026-12-24",
+     "title": "\"글로벌에스엠, 보유 현금이 시총 웃돌아…로봇 부품 양산 주목\""
     },
     {
      "date": "2026-12-23",
-     "title": "외국인 관광객 소비 47% 급증…글로벌텍스프리, 목표주가 9000원 제시"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "\"글로벌텍스프리, 이익 가시성 높아지는 시점…기업분석 개시\"-IBK"
-    }
-   ]
-  },
-  {
-   "code": "094800",
-   "name": "맵스리얼티",
-   "market": "KOSPI",
-   "cap": 6303,
-   "total": 3,
-   "recent": 3,
-   "activeDays": 2,
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23",
-   "score": 17.1,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-23",
-     "title": "차파트너스, 맵스리얼티 주주행동 나서…\"운용보수 체계 바꿔야\""
-    },
-    {
-     "date": "2026-12-23",
-     "title": "맵스리얼티, 주당 150원 배당 결정…당초 목표 웃돌아"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "맵스리얼티, 주당 150원 배당 결정…당초 목표 웃돌아"
-    }
-   ]
-  },
-  {
-   "code": "003470",
-   "name": "유안타증권",
-   "market": "KOSPI",
-   "cap": 7900,
-   "total": 4,
-   "recent": 2,
-   "activeDays": 4,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-23",
-   "score": 15.8,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-23",
-     "title": "유안타증권, LG 목표가↑…\"계열사 배당 늘어 주주환원 기대\""
-    },
-    {
-     "date": "2026-12-22",
-     "title": "유안타증권 \"산타랠리, 코스피보다 코스닥 주목\""
-    },
-    {
-     "date": "2026-12-08",
-     "title": "유안타증권, MEGA센터잠실지점서 투자설명회 개최"
-    }
-   ]
-  },
-  {
-   "code": "304840",
-   "name": "타임X AI",
-   "market": "KOSDAQ",
-   "cap": 298,
-   "total": 4,
-   "recent": 2,
-   "activeDays": 4,
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-23",
-   "score": 15.8,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-23",
-     "title": "타임X AI, 혈액 진단 기술에 AI 접목…치매 예방 플랫폼 사업 검토"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "타임X AI, 혈액 진단 기술에 AI 접목…치매 예방 플랫폼 사업 검토"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "타임X AI, 삼성동 제2 데이터센터 추진…최대주주와 5MW 사업 검토"
-    }
-   ]
-  },
-  {
-   "code": "047920",
-   "name": "HLB제약",
-   "market": "KOSDAQ",
-   "cap": 3189,
-   "total": 4,
-   "recent": 2,
-   "activeDays": 4,
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-23",
-   "score": 15.8,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-23",
-     "title": "HLB제약·HLB글로벌, '대한민국 강소기업대상'서 국회의장상·중기부 장관상 수상"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "HLB제약·HLB글로벌, '대한민국 강소기업대상'서 국회의장상·중기부 장관상 수상"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "HLB제약, '2026 대한민국 디지털 광고 대상' 우수상"
-    }
-   ]
-  },
-  {
-   "code": "0241D0",
-   "name": "KODEX 미국AI에이전트액티브",
-   "market": "KOSPI",
-   "cap": 354,
-   "total": 6,
-   "recent": 2,
-   "activeDays": 3,
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-23",
-   "score": 12.8,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-23",
-     "title": "삼성운용 'KODEX 미국AI에이전트액티브', 메타·앤스로픽 비중 42.55%"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "KODEX 미국AI에이전트액티브, 메타·앤스로픽에 집중…42.6% 편입"
-    },
-    {
-     "date": "2026-11-25",
-     "title": "KODEX 미국AI에이전트액티브, 美앤트로픽 19.4% 비중 편입"
-    }
-   ]
-  },
-  {
-   "code": "189300",
-   "name": "인텔리안테크",
-   "market": "KOSDAQ",
-   "cap": 6604,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-23",
-     "title": "\"스페이스X에 가려진 인텔리안테크…위성통신 판도 변화 주목\"-IBK"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "\"스페이스X에 가려진 인텔리안테크…위성통신 판도 변화 주목\"-IBK"
-    }
-   ]
-  },
-  {
-   "code": "0053F0",
-   "name": "티앤이코리아",
-   "market": "KOSDAQ",
-   "cap": 2838,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 2,
-   "samples": [
-    {
-     "date": "2026-12-23",
-     "title": "\"티앤이코리아, 내년 연료전지 세트 납품 효과 기대\" [클릭 e종목]"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "\"티앤이코리아, 내년 연료전지 세트 납품 효과 기대\" [클릭 e종목]"
-    }
-   ]
-  },
-  {
-   "code": "096250",
-   "name": "와이즈넛",
-   "market": "KOSDAQ",
-   "cap": 826,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 2,
-   "samples": [
-    {
-     "date": "2026-12-23",
-     "title": "AI 에이전트 매출 비중 50% 돌파…\"와이즈넛, 올해 누적 흑자 전환\" [클릭 e종목]"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "AI 에이전트 매출 비중 50% 돌파…\"와이즈넛, 올해 누적 흑자 전환\" [클릭 e종목]"
-    }
-   ]
-  },
-  {
-   "code": "003580",
-   "name": "HLB글로벌",
-   "market": "KOSPI",
-   "cap": 594,
-   "total": 2,
-   "recent": 2,
-   "activeDays": 2,
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23",
-   "score": 12.7,
-   "riskMentions": 0,
-   "catalystMentions": 0,
-   "samples": [
-    {
-     "date": "2026-12-23",
-     "title": "HLB제약·HLB글로벌, '대한민국 강소기업대상'서 국회의장상·중기부 장관상 수상"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "HLB제약·HLB글로벌, '대한민국 강소기업대상'서 국회의장상·중기부 장관상 수상"
+     "title": "\"글로벌에스엠, 폴더블·로봇 수요 확대 수혜…기업가치 재평가 기대\""
     }
    ]
   }

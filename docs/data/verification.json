@@ -1,6 +1,49 @@
 {
- "updatedAt": "2026-12-23T11:08:01+09:00",
+ "updatedAt": "2026-12-24T02:17:11+09:00",
  "cases": [
+  {
+   "name": "퓨런티어(370090)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-24",
+   "signals": [
+    "공급계약19억",
+    "매출15.9%"
+   ],
+   "theme": "기타",
+   "status": "pending",
+   "checks": [],
+   "priceLog": [
+    {
+     "date": "2026-12-23",
+     "price": 5290.0
+    }
+   ],
+   "convScore": 2,
+   "convTier": "low",
+   "convSignals": [
+    "구체촉발재"
+   ],
+   "convStampedAt": "2026-12-24"
+  },
+  {
+   "name": "계룡건설(013580)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-24",
+   "signals": [
+    "공공기관이전테마급등"
+   ],
+   "theme": "기타",
+   "status": "pending",
+   "checks": [],
+   "priceLog": [
+    {
+     "date": "2026-12-23",
+     "price": 29050.0
+    }
+   ]
+  },
   {
    "name": "제이엔비(452160)",
    "type": "leading",
@@ -80375,8 +80418,8 @@
   "miss": 251,
   "hitRate": 22.9,
   "avgD3ChangePct": -0.12,
-  "pending": 314,
-  "total": 887,
+  "pending": 316,
+  "total": 889,
   "byType": {
    "leading": {
     "verified": 229,
