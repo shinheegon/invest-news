@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T11:25:23+09:00",
- "briefingDate": "2026-12-24",
+ "updatedAt": "2026-12-25T02:16:53+09:00",
+ "briefingDate": "2026-12-25",
  "session": "AM",
  "note": "관측일=값이 실제로 찍힌 날, 발표일=통계가 공표된 날. 미갱신 지표는 추세·신호 계산에서 제외.",
  "staleCount": 3,
@@ -19,24 +19,24 @@
   },
   {
    "name": "코스피",
-   "value": "5,223.44",
-   "change": "+0.97%",
-   "source": "https://view.asiae.co.kr/article/2026122315415114721",
+   "value": "5,246.43",
+   "change": "+0.44%",
+   "source": "https://www.fnnews.com/news/202612241538094057",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-23",
+   "observedAt": "2026-12-24",
    "releasedAt": null,
    "stale": false,
    "staleReason": null
   },
   {
    "name": "코스닥",
-   "value": "740.53",
-   "change": "-0.50%",
-   "source": "https://view.asiae.co.kr/article/2026122315420219715",
+   "value": "737.23",
+   "change": "-0.45%",
+   "source": "https://view.asiae.co.kr/article/2026122415400133011",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-23",
+   "observedAt": "2026-12-24",
    "releasedAt": null,
    "stale": false,
    "staleReason": null
@@ -92,23 +92,23 @@
   {
    "name": "美 10년물",
    "value": "5.02%",
-   "change": "",
-   "source": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
-   "kind": "daily",
-   "period": null,
-   "observedAt": "2026-12-22",
-   "releasedAt": null,
-   "stale": true,
-   "staleReason": "12/23 종가를 확정하지 못함"
-  },
-  {
-   "name": "국고채 3년물",
-   "value": "3.463%",
-   "change": "하락",
-   "source": "https://www.yna.co.kr/view/AKR20261223146600008",
+   "change": "+0.00",
+   "source": "https://cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
    "kind": "daily",
    "period": null,
    "observedAt": "2026-12-23",
+   "releasedAt": null,
+   "stale": false,
+   "staleReason": null
+  },
+  {
+   "name": "국고채 3년물",
+   "value": "3.456%",
+   "change": "하락",
+   "source": "https://www.yna.co.kr/view/AKR20261224142400008",
+   "kind": "daily",
+   "period": null,
+   "observedAt": "2026-12-24",
    "releasedAt": null,
    "stale": false,
    "staleReason": null
@@ -123,16 +123,16 @@
    "observedAt": "2026-12-22",
    "releasedAt": null,
    "stale": true,
-   "staleReason": "12/23 종가를 확정하지 못함"
+   "staleReason": "새 종가를 확인하지 못함"
   },
   {
    "name": "원/달러",
-   "value": "1,338.9",
-   "change": "-0.4",
-   "source": "https://view.asiae.co.kr/article/2026122315334885756",
+   "value": "1,335.4",
+   "change": "-3.5",
+   "source": "https://www.yna.co.kr/view/AKR20261224121500002",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-23",
+   "observedAt": "2026-12-24",
    "releasedAt": null,
    "stale": false,
    "staleReason": null
@@ -194,8 +194,8 @@
    "period": null,
    "observedAt": "2026-12-23",
    "releasedAt": null,
-   "stale": false,
-   "staleReason": null
+   "stale": true,
+   "staleReason": "12/24 값을 확인하지 못함"
   }
  ]
 }

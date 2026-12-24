@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T11:25:33+09:00",
+ "updatedAt": "2026-12-25T02:17:05+09:00",
  "cases": [
   {
    "name": "퓨런티어(370090)",
@@ -80501,6 +80501,44 @@
    "theme": "신규상장",
    "status": "pending",
    "checks": []
+  },
+  {
+   "name": "동부건설(005960)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-25",
+   "signals": [
+    "대형수주",
+    "연속수주"
+   ],
+   "theme": "반도체 설비투자",
+   "status": "pending",
+   "checks": [],
+   "priceLog": [
+    {
+     "date": "2026-12-24",
+     "price": 7120.0
+    }
+   ],
+   "convScore": 4,
+   "convTier": "mid",
+   "convSignals": [
+    "구체촉발재",
+    "틈새레이더"
+   ],
+   "convStampedAt": "2026-12-25"
+  },
+  {
+   "name": "제논",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-25",
+   "signals": [
+    "상장첫날급등"
+   ],
+   "theme": "신규상장",
+   "status": "pending",
+   "checks": []
   }
  ],
  "stats": {
@@ -80510,8 +80548,8 @@
   "miss": 253,
   "hitRate": 22.7,
   "avgD3ChangePct": -0.12,
-  "pending": 313,
-  "total": 889,
+  "pending": 315,
+  "total": 891,
   "byType": {
    "leading": {
     "verified": 230,

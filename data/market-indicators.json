@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-24T11:30:00+09:00",
+ "updatedAt": "2026-12-25T02:30:00+09:00",
  "session": "AM",
- "note": "韓은 12/23 마감값(12/24는 장중이라 제외), 美는 12/23 마감값. stale 항목은 해석에 쓰지 않음. 투자권유 아님.",
+ "note": "韓은 12/24 마감값. 美는 마지막 확정 마감(12/23). 12/24 美 장은 수집 시점에 진행 중. stale 항목은 해석에 쓰지 않음. 투자권유 아님.",
  "stock_fng": { "value": 40, "label": "Fear", "observedAt": "2026-12-22", "stale": true, "staleReason": "이번 회차에 새 값을 확인하지 않음", "source": "https://en.macromicro.me/charts/80897/CNN-Fear-and-Greed-Index" },
  "indices": [
-  { "name": "코스피", "value": "5,223.44", "change": "+0.97%", "observedAt": "2026-12-23", "source": "https://view.asiae.co.kr/article/2026122315415114721" },
-  { "name": "코스닥", "value": "740.53", "change": "-0.50%", "observedAt": "2026-12-23", "source": "https://view.asiae.co.kr/article/2026122315420219715" },
+  { "name": "코스피", "value": "5,246.43", "change": "+0.44%", "observedAt": "2026-12-24", "source": "https://www.fnnews.com/news/202612241538094057" },
+  { "name": "코스닥", "value": "737.23", "change": "-0.45%", "observedAt": "2026-12-24", "source": "https://view.asiae.co.kr/article/2026122415400133011" },
   { "name": "나스닥", "value": "25,028.96", "change": "+1.14%", "observedAt": "2026-12-23", "source": "https://www.hankyung.com/article/2026122494136" },
   { "name": "S&P 500", "value": "7,378.44", "change": "+0.82%", "observedAt": "2026-12-23", "source": "https://www.hankyung.com/article/2026122494136" },
   { "name": "다우존스", "value": "50,106.46", "change": "+0.65%", "observedAt": "2026-12-23", "source": "https://www.hankyung.com/article/2026122494136" },
   { "name": "VIX", "value": "15.68", "change": "-9.63%", "observedAt": "2026-12-23", "source": "https://stockmarketwatch.com/digest/2026-12-23" },
-  { "name": "美 10년물", "value": "5.02%", "change": "", "observedAt": "2026-12-22", "stale": true, "staleReason": "12/23 종가를 확정하지 못함", "source": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22" },
-  { "name": "국고채 3년물", "value": "3.463%", "change": "하락", "observedAt": "2026-12-23", "source": "https://www.yna.co.kr/view/AKR20261223146600008" },
-  { "name": "달러인덱스(DXY)", "value": "106.13", "change": "", "observedAt": "2026-12-22", "stale": true, "staleReason": "12/23 종가를 확정하지 못함", "source": "https://www.riotimesonline.com/gold-silver-precious-metals-tuesday-december-22-2026" },
-  { "name": "원/달러", "value": "1,338.9", "change": "-0.4", "observedAt": "2026-12-23", "source": "https://view.asiae.co.kr/article/2026122315334885756" },
+  { "name": "美 10년물", "value": "5.02%", "change": "+0.00", "observedAt": "2026-12-23", "source": "https://cnbc.com/2026/12/23/treasury-yields-bonds-fed.html" },
+  { "name": "국고채 3년물", "value": "3.456%", "change": "하락", "observedAt": "2026-12-24", "source": "https://www.yna.co.kr/view/AKR20261224142400008" },
+  { "name": "달러인덱스(DXY)", "value": "106.13", "change": "", "observedAt": "2026-12-22", "stale": true, "staleReason": "새 종가를 확인하지 못함", "source": "https://www.riotimesonline.com/gold-silver-precious-metals-tuesday-december-22-2026" },
+  { "name": "원/달러", "value": "1,335.4", "change": "-3.5", "observedAt": "2026-12-24", "source": "https://www.yna.co.kr/view/AKR20261224121500002" },
   { "name": "美 기준금리", "value": "4.00~4.25%", "change": "0", "observedAt": "2026-12-10", "releasedAt": "2026-12-10", "source": "https://www.newsis.com/view/NISX20261210_0003902801" },
   { "name": "한국 기준금리", "value": "3.25%", "change": "0", "observedAt": "2026-12-23", "source": "https://www.fnnews.com/news/202612232113037693" },
   { "name": "美 CPI", "value": "3.7%", "change": "11월 전년비", "period": "11월", "releasedAt": "2026-12-10", "observedAt": "2026-12-10", "source": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html" },
   { "name": "韓 CPI", "value": "2.7%", "change": "변동 없음", "period": "11월", "releasedAt": "2026-12-02", "observedAt": "2026-12-02", "source": "https://www.newspim.com/news/view/20261202000035" },
-  { "name": "금(Gold)", "value": "3,638.6", "change": "+0.87%", "observedAt": "2026-12-23", "source": "https://stockmarketwatch.com/digest/2026-12-23" }
+  { "name": "금(Gold)", "value": "3,638.6", "change": "+0.87%", "observedAt": "2026-12-23", "stale": true, "staleReason": "12/24 값을 확인하지 못함", "source": "https://stockmarketwatch.com/digest/2026-12-23" }
  ]
 }
