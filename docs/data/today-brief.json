@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-24", "session": "AM", "generatedAt": "2026-12-24T02:45:00+09:00",
-  "headline": "美 물가가 예상보다 높았고, 코스피는 기관 매수로 5,200선을 되찾았습니다.",
+  "date": "2026-12-24", "session": "AM", "generatedAt": "2026-12-24T11:30:00+09:00",
+  "headline": "미·중 휴전 연장에 美 증시가 올랐고, 코스피는 높게 출발한 뒤 상승폭을 줄였습니다.",
   "sections": [
     { "key": "regime", "title": "경제 국면",
       "facts": [
         { "text": "美 11월 근원 PCE 물가는 1년 전보다 3.4% 올랐습니다. 예상은 3.3%였습니다.", "observedAt": "2026-12-23", "period": "11월", "source": "https://www.newsis.com/view/NISX20261223_0003922088", "sourceName": "뉴시스" },
         { "text": "美 3분기 성장률(확정)은 연율 4.3%였습니다.", "observedAt": "2026-12-23", "period": "3분기", "source": "https://www.hankyung.com/article/202612239223i", "sourceName": "한국경제" },
-        { "text": "美 12월 소비자신뢰지수는 92.2로 한 달 새 10.2포인트 떨어졌습니다.", "observedAt": "2026-12-22", "period": "12월", "source": "https://www.newsis.com/view/NISX20261223_0003920912", "sourceName": "뉴시스" }
+        { "text": "12/23 나스닥은 1.14% 올랐습니다.", "observedAt": "2026-12-23", "source": "https://www.hankyung.com/article/2026122494136", "sourceName": "한국경제" }
       ],
-      "interpretation": "경기는 강한데 물가도 쉽게 안 내려갑니다. 금리를 더 올릴 수 있다는 걱정이 남아 비싼 성장주에는 부담입니다.",
-      "wrongIf": ["다음 근원 PCE가 전년비 3.3% 아래로 내려갈 때", "美 10년물 금리가 5% 아래로 안정적으로 내려갈 때"],
-      "terms": ["PPI", "CPI", "기준금리", "시장금리"] },
+      "interpretation": "주가는 반등했지만 물가는 아직 높습니다. 금리를 더 올릴 수 있다는 걱정은 남아 있습니다.",
+      "wrongIf": ["다음 근원 PCE가 전년비 3.3% 아래로 내려갈 때", "美 10년물 금리가 5% 아래에 자리 잡을 때"],
+      "terms": ["CPI", "기준금리", "시장금리"] },
     { "key": "flows", "title": "실제 수급",
       "facts": [
-        { "text": "12/23 코스피에서 기관은 9,548억원을 순매수했습니다. 8거래일 연속입니다.", "observedAt": "2026-12-23", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" },
-        { "text": "12/23 코스피 외국인은 206억원 순매수였습니다(기사에 따라 소폭 순매도로 다름).", "observedAt": "2026-12-23", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" },
-        { "text": "12/23 코스닥에서 외국인은 796억원 순매도였습니다. 3거래일 연속입니다.", "observedAt": "2026-12-23", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" }
+        { "text": "12/23 코스피에서 기관은 9,548억원, 외국인은 206억원을 순매수했습니다.", "observedAt": "2026-12-23", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" },
+        { "text": "12/24 11시 21분 장중 잠정치는 코스피 외국인 2,993억원 순매도, 기관 7,413억원 순매수입니다.", "observedAt": "2026-12-24", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" },
+        { "text": "12/23 코스닥에서 외국인은 796억원을 순매도했습니다.", "observedAt": "2026-12-23", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" }
       ],
-      "interpretation": "어제 지수를 올린 것은 기관입니다. 외국인은 거의 사지도 팔지도 않아, 돌아왔다고 말하기는 이릅니다.",
-      "wrongIf": ["외국인이 여러 날 연속 큰 금액을 순매수할 때", "기관이 순매도로 바뀌어 지수가 5,200 아래로 밀릴 때"],
+      "interpretation": "지금 시장을 받치는 쪽은 기관입니다. 외국인이 돌아왔다고 말하기는 이릅니다. 장중 수치는 바뀔 수 있습니다.",
+      "wrongIf": ["외국인이 여러 날 연속 크게 순매수할 때", "기관이 순매도로 바뀔 때"],
       "terms": ["외국인·기관 수급"] },
     { "key": "earnings", "title": "기업 실적과 기대",
       "facts": [
         { "text": "태성은 심텍과 133억원(2025년 매출의 35.25%) 장비 공급계약을 공시했습니다.", "observedAt": "2026-12-23", "source": "https://www.specialtimes.co.kr/news/articleView.html?idxno=501745", "sourceName": "스페셜타임스" },
-        { "text": "대신증권은 하나마이크론의 목표주가를 5만7천원에서 3만3천원으로 낮췄습니다(한 증권사의 전망).", "observedAt": "2026-12-23", "source": "https://view.asiae.co.kr/article/2026122316354245598", "sourceName": "아시아경제" },
-        { "text": "한 증권사는 공급과잉 우려에도 메모리 가격이 쉽게 안 떨어진다고 봤습니다(전망).", "observedAt": "2026-12-23", "source": "https://www.fnnews.com/news/202612230848082677", "sourceName": "파이낸셜뉴스" }
+        { "text": "제닉스로보틱스는 30억원(매출의 13.24%) 공급계약을 공시했습니다.", "observedAt": "2026-12-23", "source": "https://www.specialtimes.co.kr/news/articleView.html?idxno=501596", "sourceName": "스페셜타임스" },
+        { "text": "비에이치는 로봇 부품 기대 속에 장초반 19% 넘게 올랐습니다. 증권사의 로봇 매출 전망은 2027년부터입니다.", "observedAt": "2026-12-24", "source": "https://www.hankyung.com/article/2026122498386", "sourceName": "한국경제" }
       ],
-      "interpretation": "계약 같은 확인된 일감과 증권사의 전망은 다릅니다. 메모리 업황은 시각이 갈려 실제 가격을 봐야 합니다.",
-      "wrongIf": ["메모리 거래가격 하락이 실제로 확인될 때", "공시한 계약이 정정·해지될 때"],
+      "interpretation": "확정된 계약과 앞으로의 기대는 다릅니다. 기대만으로 크게 오른 종목은 실제 매출을 확인해야 합니다.",
+      "wrongIf": ["공시한 계약이 정정·해지될 때", "로봇 부품 샘플 승인·양산이 무산될 때"],
       "terms": ["컨센서스", "선반영"] },
     { "key": "next", "title": "다음에 확인할 조건",
       "facts": [
-        { "text": "트럼프 대통령은 반도체 수출통제 법안의 거부권 여부를 정하지 않았습니다.", "observedAt": "2026-12-23", "source": "https://www.newsis.com/view/NISX20261223_0003922097", "sourceName": "뉴시스" },
-        { "text": "中이 희토류 수출제한 확대를 검토 중이라는 보도가 나왔습니다(공식 확인 없음).", "observedAt": "2026-12-23", "source": "https://www.newsis.com/view/NISX20261223_0003922107", "sourceName": "뉴시스" }
+        { "text": "미·중은 무역 휴전을 2027년 7월 10일까지 연장했습니다.", "observedAt": "2026-12-23", "source": "https://www.newsis.com/view/NISX20261224_0003922136", "sourceName": "뉴시스" },
+        { "text": "中 상무부는 반도체 수출규제 법안이 제정되면 대응하겠다고 예고했습니다.", "observedAt": "2026-12-24", "source": "https://www.newsis.com/view/NISX20261224_0003922298", "sourceName": "뉴시스" }
       ],
-      "interpretation": "법안 서명과 中의 대응에 따라 반도체와 희토류 관련주가 크게 흔들릴 수 있습니다.",
-      "wrongIf": ["거부권이나 폭넓은 예외가 확정되면 규제 우려를 다시 봅니다", "中이 보복하지 않기로 하면 희토류 급등 해석을 버립니다", "美 물가가 뚜렷이 둔화하면 금리 부담 해석을 다시 봅니다"],
+      "interpretation": "휴전이 늘어나도 수출통제 법안은 남아 있습니다. 서명 여부와 中의 대응을 확인해야 합니다.",
+      "wrongIf": ["코스피가 전일 종가 5,223 아래로 마감하면 반등 해석을 다시 봅니다", "거부권이 확정되면 규제 우려를 다시 봅니다", "美 물가가 뚜렷이 둔화하면 금리 부담 해석을 다시 봅니다"],
       "terms": ["선반영"] }
   ]
 }

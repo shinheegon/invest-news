@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-24T02:16:59+09:00",
+ "updatedAt": "2026-12-24T11:25:23+09:00",
  "briefingDate": "2026-12-24",
  "session": "AM",
  "note": "관측일=값이 실제로 찍힌 날, 발표일=통계가 공표된 날. 미갱신 지표는 추세·신호 계산에서 제외.",
- "staleCount": 1,
+ "staleCount": 3,
  "indicators": [
   {
    "name": "주식 공포·탐욕",
@@ -33,7 +33,7 @@
    "name": "코스닥",
    "value": "740.53",
    "change": "-0.50%",
-   "source": "https://www.hankyung.com/article/202612238391i",
+   "source": "https://view.asiae.co.kr/article/2026122315420219715",
    "kind": "daily",
    "period": null,
    "observedAt": "2026-12-23",
@@ -43,48 +43,48 @@
   },
   {
    "name": "나스닥",
-   "value": "24,745.98",
-   "change": "-1.08%",
-   "source": "https://www.hankyung.com/article/2026122366606",
+   "value": "25,028.96",
+   "change": "+1.14%",
+   "source": "https://www.hankyung.com/article/2026122494136",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-22",
+   "observedAt": "2026-12-23",
    "releasedAt": null,
    "stale": false,
    "staleReason": null
   },
   {
    "name": "S&P 500",
-   "value": "7,318.07",
-   "change": "-0.42%",
-   "source": "https://www.hankyung.com/article/2026122366606",
+   "value": "7,378.44",
+   "change": "+0.82%",
+   "source": "https://www.hankyung.com/article/2026122494136",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-22",
+   "observedAt": "2026-12-23",
    "releasedAt": null,
    "stale": false,
    "staleReason": null
   },
   {
    "name": "다우존스",
-   "value": "49,781.23",
-   "change": "-0.04%",
-   "source": "https://www.hankyung.com/article/2026122366606",
+   "value": "50,106.46",
+   "change": "+0.65%",
+   "source": "https://www.hankyung.com/article/2026122494136",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-22",
+   "observedAt": "2026-12-23",
    "releasedAt": null,
    "stale": false,
    "staleReason": null
   },
   {
    "name": "VIX",
-   "value": "17.35",
-   "change": "+2.06%",
-   "source": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
+   "value": "15.68",
+   "change": "-9.63%",
+   "source": "https://stockmarketwatch.com/digest/2026-12-23",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-22",
+   "observedAt": "2026-12-23",
    "releasedAt": null,
    "stale": false,
    "staleReason": null
@@ -92,14 +92,14 @@
   {
    "name": "美 10년물",
    "value": "5.02%",
-   "change": "0.00",
+   "change": "",
    "source": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
    "kind": "daily",
    "period": null,
    "observedAt": "2026-12-22",
    "releasedAt": null,
-   "stale": false,
-   "staleReason": null
+   "stale": true,
+   "staleReason": "12/23 종가를 확정하지 못함"
   },
   {
    "name": "국고채 3년물",
@@ -116,14 +116,14 @@
   {
    "name": "달러인덱스(DXY)",
    "value": "106.13",
-   "change": "-0.03%",
+   "change": "",
    "source": "https://www.riotimesonline.com/gold-silver-precious-metals-tuesday-december-22-2026",
    "kind": "daily",
    "period": null,
    "observedAt": "2026-12-22",
    "releasedAt": null,
-   "stale": false,
-   "staleReason": null
+   "stale": true,
+   "staleReason": "12/23 종가를 확정하지 못함"
   },
   {
    "name": "원/달러",
@@ -187,12 +187,12 @@
   },
   {
    "name": "금(Gold)",
-   "value": "3,606",
-   "change": "-0.50%",
-   "source": "https://www.riotimesonline.com/gold-silver-precious-metals-tuesday-december-22-2026",
+   "value": "3,638.6",
+   "change": "+0.87%",
+   "source": "https://stockmarketwatch.com/digest/2026-12-23",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-22",
+   "observedAt": "2026-12-23",
    "releasedAt": null,
    "stale": false,
    "staleReason": null

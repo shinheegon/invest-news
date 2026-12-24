@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T02:17:11+09:00",
+ "updatedAt": "2026-12-24T11:25:33+09:00",
  "cases": [
   {
    "name": "퓨런티어(370090)",
@@ -17,6 +17,10 @@
     {
      "date": "2026-12-23",
      "price": 5290.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 5230.0
     }
    ],
    "convScore": 2,
@@ -41,6 +45,10 @@
     {
      "date": "2026-12-23",
      "price": 29050.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 28900.0
     }
    ]
   },
@@ -68,6 +76,10 @@
     {
      "date": "2026-12-23",
      "price": 3000.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 3035.0
     }
    ],
    "convScore": -1,
@@ -103,6 +115,10 @@
     {
      "date": "2026-12-23",
      "price": 25650.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 26600.0
     }
    ],
    "convScore": 4,
@@ -138,6 +154,10 @@
     {
      "date": "2026-12-23",
      "price": 309500.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 330500.0
     }
    ],
    "flagPrice": 313250.0,
@@ -154,7 +174,20 @@
    ],
    "theme": "반도체후공정/레이저가공",
    "status": "pending",
-   "checks": [],
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-24",
+     "price": 1424.0,
+     "changePct": 1.06,
+     "indexPct": -2.91,
+     "excessPct": 3.98,
+     "verdict": "중립",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-21",
+     "rule": "v2"
+    }
+   ],
    "priceLog": [
     {
      "date": "2026-12-18",
@@ -171,6 +204,10 @@
     {
      "date": "2026-12-23",
      "price": 1415.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 1424.0
     }
    ],
    "convScore": 7,
@@ -182,7 +219,8 @@
    ],
    "convStampedAt": "2026-12-20",
    "flagPrice": 1409.0,
-   "flagPriceDate": "2026-12-21"
+   "flagPriceDate": "2026-12-21",
+   "finalVerdict": "중립"
   },
   {
    "name": "삼기(122350)",
@@ -194,7 +232,20 @@
    ],
    "theme": "로봇/휴머노이드",
    "status": "pending",
-   "checks": [],
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-24",
+     "price": 2145.0,
+     "changePct": -5.92,
+     "indexPct": -2.91,
+     "excessPct": -3.01,
+     "verdict": "빗나감",
+     "index": "KOSDAQ",
+     "baseDate": "2026-12-21",
+     "rule": "v2"
+    }
+   ],
    "priceLog": [
     {
      "date": "2026-12-18",
@@ -211,6 +262,10 @@
     {
      "date": "2026-12-23",
      "price": 2290.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 2145.0
     }
    ],
    "convScore": 4,
@@ -221,7 +276,8 @@
    ],
    "convStampedAt": "2026-12-20",
    "flagPrice": 2280.0,
-   "flagPriceDate": "2026-12-21"
+   "flagPriceDate": "2026-12-21",
+   "finalVerdict": "빗나감"
   },
   {
    "name": "한국주강(025890)",
@@ -233,7 +289,20 @@
    ],
    "theme": "조선·원전부품",
    "status": "pending",
-   "checks": [],
+   "checks": [
+    {
+     "horizon": "D+3",
+     "date": "2026-12-24",
+     "price": 2560.0,
+     "changePct": -3.03,
+     "indexPct": -0.71,
+     "excessPct": -2.32,
+     "verdict": "빗나감",
+     "index": "KOSPI",
+     "baseDate": "2026-12-21",
+     "rule": "v2"
+    }
+   ],
    "priceLog": [
     {
      "date": "2026-12-18",
@@ -250,6 +319,10 @@
     {
      "date": "2026-12-23",
      "price": 2585.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 2560.0
     }
    ],
    "convScore": 7,
@@ -261,7 +334,8 @@
    ],
    "convStampedAt": "2026-12-20",
    "flagPrice": 2640.0,
-   "flagPriceDate": "2026-12-21"
+   "flagPriceDate": "2026-12-21",
+   "finalVerdict": "빗나감"
   },
   {
    "name": "노타",
@@ -72983,6 +73057,10 @@
     {
      "date": "2026-12-23",
      "price": 1717.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 1697.0
     }
    ],
    "finalVerdict": "빗나감"
@@ -80337,6 +80415,10 @@
     {
      "date": "2026-12-23",
      "price": 4055.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 4090.0
     }
    ],
    "convScore": -1,
@@ -80369,6 +80451,10 @@
     {
      "date": "2026-12-23",
      "price": 7780.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 7850.0
     }
    ],
    "convScore": 2,
@@ -80376,7 +80462,9 @@
    "convSignals": [
     "틈새레이더"
    ],
-   "convStampedAt": "2026-12-23"
+   "convStampedAt": "2026-12-23",
+   "flagPrice": 7850.0,
+   "flagPriceDate": "2026-12-24"
   },
   {
    "name": "유니온머티리얼(047400)",
@@ -80395,6 +80483,10 @@
     {
      "date": "2026-12-23",
      "price": 4225.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 3810.0
     }
    ]
   },
@@ -80412,30 +80504,30 @@
   }
  ],
  "stats": {
-  "verified": 573,
+  "verified": 576,
   "hit": 131,
-  "neutral": 191,
-  "miss": 251,
-  "hitRate": 22.9,
+  "neutral": 192,
+  "miss": 253,
+  "hitRate": 22.7,
   "avgD3ChangePct": -0.12,
-  "pending": 316,
+  "pending": 313,
   "total": 889,
   "byType": {
    "leading": {
-    "verified": 229,
+    "verified": 230,
     "hit": 41,
-    "neutral": 52,
+    "neutral": 53,
     "miss": 136,
-    "hitRate": 17.9,
-    "avgD3ChangePct": -0.76
+    "hitRate": 17.8,
+    "avgD3ChangePct": -0.74
    },
    "discovery": {
-    "verified": 143,
+    "verified": 145,
     "hit": 28,
     "neutral": 42,
-    "miss": 73,
-    "hitRate": 19.6,
-    "avgD3ChangePct": 1.07
+    "miss": 75,
+    "hitRate": 19.3,
+    "avgD3ChangePct": 1.02
    }
   }
  }

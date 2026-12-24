@@ -1,19 +1,50 @@
 {
- "updatedAt": "2026-12-24T02:17:25+09:00",
+ "updatedAt": "2026-12-24T11:25:47+09:00",
  "note": "빗나감 자동 원인분류 + 자기발전 필터. 투자권유 아님.",
  "summary": {
-  "resolved": 372,
-  "miss": 209,
-  "missRate": 56.2,
+  "resolved": 375,
+  "miss": 211,
+  "missRate": 56.3,
   "preventable": 98,
-  "preventableShare": 46.9
+  "preventableShare": 46.4
  },
  "byCause": [
+  {
+   "cause": "idiosyncratic",
+   "label": "개별 악재(불가피)",
+   "n": 92,
+   "share": 43.6,
+   "avgExcess": -5.33,
+   "preventable": false,
+   "examples": [
+    {
+     "name": "아이씨에이치(368600)",
+     "flagDate": "2026-08-12",
+     "excessPct": -19.57,
+     "theme": "로봇/휴머노이드",
+     "tags": []
+    },
+    {
+     "name": "세미파이브(490470)",
+     "flagDate": "2026-11-17",
+     "excessPct": -19.53,
+     "theme": "AI반도체설계(팹리스/IP)",
+     "tags": []
+    },
+    {
+     "name": "PS일렉트로닉스(332570)",
+     "flagDate": "2026-08-25",
+     "excessPct": -17.44,
+     "theme": "AI전력/데이터센터",
+     "tags": []
+    }
+   ]
+  },
   {
    "cause": "weak_signal",
    "label": "신호 약함(구체 촉발재 없음)",
    "n": 92,
-   "share": 44.0,
+   "share": 43.6,
    "avgExcess": -5.71,
    "preventable": true,
    "examples": [
@@ -45,37 +76,6 @@
       "weak_signal",
       "macro_riskoff"
      ]
-    }
-   ]
-  },
-  {
-   "cause": "idiosyncratic",
-   "label": "개별 악재(불가피)",
-   "n": 90,
-   "share": 43.1,
-   "avgExcess": -5.38,
-   "preventable": false,
-   "examples": [
-    {
-     "name": "아이씨에이치(368600)",
-     "flagDate": "2026-08-12",
-     "excessPct": -19.57,
-     "theme": "로봇/휴머노이드",
-     "tags": []
-    },
-    {
-     "name": "세미파이브(490470)",
-     "flagDate": "2026-11-17",
-     "excessPct": -19.53,
-     "theme": "AI반도체설계(팹리스/IP)",
-     "tags": []
-    },
-    {
-     "name": "PS일렉트로닉스(332570)",
-     "flagDate": "2026-08-25",
-     "excessPct": -17.44,
-     "theme": "AI전력/데이터센터",
-     "tags": []
     }
    ]
   },
@@ -193,24 +193,24 @@
  ],
  "learnedFilter": {
   "themeMissRate": {
+   "반도체소재/장비": 69.7,
+   "로봇/휴머노이드": 54.6,
+   "신재생에너지": 75.0,
    "기타": 49.4,
    "우주/방산": 57.9,
-   "반도체소재/장비": 71.9,
-   "로봇/휴머노이드": 54.3,
    "AI전력/데이터센터": 57.9,
    "AI반도체설계(팹리스/IP)": 56.4,
    "바이오/의료": 71.4,
-   "신재생에너지": 71.4,
    "이차전지": 40.0
   },
   "signalMissRate": {
-   "weak": 54.1,
-   "concrete": 57.9
+   "concrete": 58.0,
+   "weak": 54.1
   },
   "rules": [
-   "'반도체소재/장비' 테마는 빗나감률 71.9% — 강한 회피(구체촉발재+승세 아니면 제외).",
+   "'신재생에너지' 테마는 빗나감률 75.0% — 강한 회피(구체촉발재+승세 아니면 제외).",
    "'바이오/의료' 테마는 빗나감률 71.4% — 강한 회피(구체촉발재+승세 아니면 제외).",
-   "'신재생에너지' 테마는 빗나감률 71.4% — 강한 회피(구체촉발재+승세 아니면 제외)."
+   "'반도체소재/장비' 테마는 빗나감률 69.7% — 강한 회피(구체촉발재+승세 아니면 제외)."
   ]
  },
  "macro": {
@@ -218,7 +218,7 @@
   "kospi5d": 3.65,
   "kosdaq5d": 1.09,
   "fearGreed": 40.0,
-  "vix": 17.35,
+  "vix": 15.68,
   "guidance": "선별 유지 — 승세테마+구체촉발재 우선, 약신호·열세테마 경계.",
   "asOf": "2026-12-24"
  },
@@ -933,16 +933,16 @@
   },
   {
    "date": "2026-12-24",
-   "resolved": 372,
-   "missRate": 56.2,
+   "resolved": 375,
+   "missRate": 56.3,
    "causeShares": {
-    "weak_signal": 44.0,
-    "idiosyncratic": 43.1,
+    "idiosyncratic": 43.6,
+    "weak_signal": 43.6,
     "macro_riskoff": 10.0,
     "late_entry": 1.4,
     "theme_headwind": 1.4
    }
   }
  ],
- "develop": "직전(2026-12-23) 대비 빗나감률 56.2%→56.2% (+0.0p). 최다 원인=‘신호 약함(구체 촉발재 없음)’. 필터에 반영됨."
+ "develop": "직전(2026-12-23) 대비 빗나감률 56.2%→56.3% (+0.1p). 최다 원인=‘개별 악재(불가피)’. 필터에 반영됨."
 }
