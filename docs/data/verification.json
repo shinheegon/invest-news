@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T11:24:26+09:00",
+ "updatedAt": "2026-12-26T02:17:09+09:00",
  "cases": [
   {
    "name": "퓨런티어(370090)",
@@ -80581,6 +80581,30 @@
      "price": 23500.0
     }
    ]
+  },
+  {
+   "name": "하나마이크론(067310)",
+   "type": "discovery",
+   "market": "韓",
+   "flagDate": "2026-12-26",
+   "signals": [
+    "증권사리포트"
+   ],
+   "theme": "반도체소재/장비",
+   "status": "pending",
+   "checks": [],
+   "priceLog": [
+    {
+     "date": "2026-12-24",
+     "price": 22850.0
+    }
+   ],
+   "convScore": -3,
+   "convTier": "low",
+   "convSignals": [
+    "⚠️열세테마"
+   ],
+   "convStampedAt": "2026-12-26"
   }
  ],
  "stats": {
@@ -80590,8 +80614,8 @@
   "miss": 253,
   "hitRate": 22.7,
   "avgD3ChangePct": -0.12,
-  "pending": 317,
-  "total": 893,
+  "pending": 318,
+  "total": 894,
   "byType": {
    "leading": {
     "verified": 230,

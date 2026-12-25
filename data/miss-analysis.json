@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T11:24:44+09:00",
+ "updatedAt": "2026-12-26T02:17:26+09:00",
  "note": "빗나감 자동 원인분류 + 자기발전 필터. 투자권유 아님.",
  "summary": {
   "resolved": 375,
@@ -220,21 +220,9 @@
   "fearGreed": 40.0,
   "vix": 14.83,
   "guidance": "선별 유지 — 승세테마+구체촉발재 우선, 약신호·열세테마 경계.",
-  "asOf": "2026-12-25"
+  "asOf": "2026-12-26"
  },
  "history": [
-  {
-   "date": "2026-10-23",
-   "resolved": 263,
-   "missRate": 51.7,
-   "causeShares": {
-    "weak_signal": 45.6,
-    "idiosyncratic": 39.7,
-    "macro_riskoff": 11.0,
-    "theme_headwind": 2.2,
-    "late_entry": 1.5
-   }
-  },
   {
    "date": "2026-10-24",
    "resolved": 263,
@@ -942,7 +930,19 @@
     "late_entry": 1.4,
     "theme_headwind": 1.4
    }
+  },
+  {
+   "date": "2026-12-26",
+   "resolved": 375,
+   "missRate": 56.3,
+   "causeShares": {
+    "idiosyncratic": 43.6,
+    "weak_signal": 43.6,
+    "macro_riskoff": 10.0,
+    "late_entry": 1.4,
+    "theme_headwind": 1.4
+   }
   }
  ],
- "develop": "직전(2026-12-24) 대비 빗나감률 56.3%→56.3% (+0.0p). 최다 원인=‘개별 악재(불가피)’. 필터에 반영됨."
+ "develop": "직전(2026-12-25) 대비 빗나감률 56.3%→56.3% (+0.0p). 최다 원인=‘개별 악재(불가피)’. 필터에 반영됨."
 }
