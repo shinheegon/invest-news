@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T02:17:05+09:00",
+ "updatedAt": "2026-12-25T11:24:26+09:00",
  "cases": [
   {
    "name": "퓨런티어(370090)",
@@ -80539,6 +80539,48 @@
    "theme": "신규상장",
    "status": "pending",
    "checks": []
+  },
+  {
+   "name": "세보엠이씨(011560)",
+   "type": "leading",
+   "market": "韓",
+   "flagDate": "2026-12-25",
+   "signals": [
+    "공급계약"
+   ],
+   "theme": "반도체 설비투자",
+   "status": "pending",
+   "checks": [],
+   "priceLog": [
+    {
+     "date": "2026-12-24",
+     "price": 23200.0
+    }
+   ],
+   "convScore": 2,
+   "convTier": "low",
+   "convSignals": [
+    "구체촉발재"
+   ],
+   "convStampedAt": "2026-12-25"
+  },
+  {
+   "name": "제이에스링크(127120)",
+   "type": "warning",
+   "market": "韓",
+   "flagDate": "2026-12-25",
+   "signals": [
+    "수주발표당일급등"
+   ],
+   "theme": "로봇/휴머노이드",
+   "status": "pending",
+   "checks": [],
+   "priceLog": [
+    {
+     "date": "2026-12-24",
+     "price": 23500.0
+    }
+   ]
   }
  ],
  "stats": {
@@ -80548,8 +80590,8 @@
   "miss": 253,
   "hitRate": 22.7,
   "avgD3ChangePct": -0.12,
-  "pending": 315,
-  "total": 891,
+  "pending": 317,
+  "total": 893,
   "byType": {
    "leading": {
     "verified": 230,

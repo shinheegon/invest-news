@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-25", "session": "AM", "generatedAt": "2026-12-25T02:30:00+09:00",
-  "headline": "12/24 코스피는 기관 매수로 0.44% 올랐고, 외국인은 다시 팔았습니다.",
+  "date": "2026-12-25", "session": "AM", "generatedAt": "2026-12-25T11:40:00+09:00",
+  "headline": "12/24 美 증시는 올랐지만 반도체는 내렸고, 트럼프는 칩 통제법 서명을 예고했습니다.",
   "sections": [
     { "key": "regime", "title": "경제 국면",
       "facts": [
         { "text": "美 11월 근원 PCE 물가는 1년 전보다 3.4% 올라 3년 만에 가장 높았습니다.", "observedAt": "2026-12-23", "period": "11월", "source": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html", "sourceName": "CNBC" },
-        { "text": "美 10년 만기 국채금리는 5.02%로 마감했습니다.", "observedAt": "2026-12-23", "source": "https://cnbc.com/2026/12/23/treasury-yields-bonds-fed.html", "sourceName": "CNBC" },
+        { "text": "美 10년 만기 국채금리는 5.03%였습니다.", "observedAt": "2026-12-24", "source": "https://pro.thestreet.com/stock-market-today/2026-12-24", "sourceName": "TheStreet" },
         { "text": "美 11월 코어 자본재 수주는 전달보다 1.5% 줄었습니다. 예상은 0.7% 증가였습니다.", "observedAt": "2026-12-24", "period": "11월", "source": "https://www.newsis.com/view/NISX20261224_0003923466", "sourceName": "뉴시스" }
       ],
-      "interpretation": "물가는 높고 금리도 높습니다. 동시에 기업의 설비 주문은 약해지는 신호가 나왔습니다.",
+      "interpretation": "물가와 금리가 높은데 기업의 설비 주문은 약해지는 신호가 나왔습니다. 지수가 올라도 편한 환경은 아닙니다.",
       "wrongIf": ["다음 근원 PCE가 전년비 3.3% 아래로 내려갈 때", "코어 자본재 수주가 다음 달 다시 늘 때"],
       "terms": ["기준금리", "시장금리", "CPI"] },
     { "key": "flows", "title": "실제 수급",
       "facts": [
-        { "text": "12/24 코스피에서 기관은 15,421억원을 순매수했습니다.", "observedAt": "2026-12-24", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" },
+        { "text": "12/24 코스피에서 기관은 15,421억원을 순매수했습니다. 12/21부터 4거래일 연속 순매수입니다.", "observedAt": "2026-12-24", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" },
         { "text": "같은 날 외국인은 3,987억원, 개인은 11,889억원을 순매도했습니다.", "observedAt": "2026-12-24", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" },
-        { "text": "12/23에는 외국인이 206억원을 순매수했습니다.", "observedAt": "2026-12-23", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" }
+        { "text": "12/21~24 외국인 합계는 약 19,832억원 순매도입니다.", "observedAt": "2026-12-24", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" }
       ],
       "interpretation": "시장을 받친 쪽은 기관입니다. 외국인이 돌아왔다고 보기는 어렵습니다.",
       "wrongIf": ["외국인이 여러 날 연속 크게 순매수할 때", "기관이 순매도로 바뀔 때"],
       "terms": ["외국인·기관 수급"] },
     { "key": "earnings", "title": "기업 실적과 기대",
       "facts": [
-        { "text": "파두는 472억원(2025년 매출의 51.11%) 공급계약을 공시했습니다.", "observedAt": "2026-12-24", "source": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502075", "sourceName": "스페셜타임스" },
-        { "text": "동부건설은 4,446억원 규모 공장 증축공사를 수주했습니다.", "observedAt": "2026-12-24", "source": "https://www.newsis.com/view/NISX20261224_0003923503", "sourceName": "뉴시스" },
-        { "text": "LX인터내셔널의 4분기 영업이익은 1,125억원으로 시장 기대를 밑돌 것이라는 전망이 나왔습니다.", "observedAt": "2026-12-24", "period": "4분기 전망", "source": "https://www.fnnews.com/news/202612240828089214", "sourceName": "파이낸셜뉴스" }
+        { "text": "파두는 472억원(매출의 51.11%) 공급계약을 공시했습니다.", "observedAt": "2026-12-24", "source": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502075", "sourceName": "스페셜타임스" },
+        { "text": "세보엠이씨는 875.5억원(매출의 12.23%) 배관공사 계약을 공시했습니다.", "observedAt": "2026-12-24", "source": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502182", "sourceName": "스페셜타임스" },
+        { "text": "D램 DDR5 16Gb 현물가는 12/1~22에 약 16% 내렸습니다.", "observedAt": "2026-12-22", "source": "https://www.hankyung.com/article/2026122412871", "sourceName": "한국경제" }
       ],
-      "interpretation": "계약은 확정된 사실이지만 이익은 아직 아닙니다. 전망치는 실제 발표로 확인해야 합니다.",
-      "wrongIf": ["공시한 계약이 정정·해지될 때", "4분기 실제 이익이 전망과 크게 다를 때"],
+      "interpretation": "개별 계약은 확정됐지만 이익은 아직 아닙니다. 메모리 현물가 하락은 반도체 이익 기대를 점검해야 할 신호입니다.",
+      "wrongIf": ["메모리 고정거래가격이 오르거나 유지될 때", "공시한 계약이 정정·해지될 때"],
       "terms": ["컨센서스", "영업이익", "선반영"] },
     { "key": "next", "title": "다음에 확인할 조건",
       "facts": [
-        { "text": "국민연금의 국내주식 허용범위가 2027년 1월부터 ±6%p에서 ±4%p로 좁아집니다.", "observedAt": "2026-12-24", "source": "https://www.fnnews.com/news/202612242046085714", "sourceName": "파이낸셜뉴스" },
-        { "text": "미·중은 무역 휴전을 2027년 7월 10일까지 연장했습니다.", "observedAt": "2026-12-23", "source": "https://www.newsis.com/view/NISX20261224_0003922136", "sourceName": "뉴시스" }
+        { "text": "트럼프 대통령은 반도체 수출통제 법안에 곧 서명하겠다고 말했습니다.", "observedAt": "2026-12-24", "source": "https://www.newspim.com/news/view/20261225000006", "sourceName": "뉴스핌" },
+        { "text": "국민연금의 국내주식 상단은 2027년 1월부터 24.8%입니다. 2026년 9월 말 비중은 26.2%였습니다.", "observedAt": "2026-12-25", "source": "https://view.asiae.co.kr/article/2026122510240490567", "sourceName": "아시아경제" }
       ],
-      "interpretation": "휴전은 호재지만 국민연금의 매수 여력은 줄어듭니다. 다음 거래일인 12/28에 수급을 확인하세요.",
-      "wrongIf": ["코스피가 5,223 아래로 마감하면 반등 해석을 다시 봅니다", "수출통제 법안이 발효되면 반도체 반등 해석을 버립니다", "연기금 순매수가 1월에도 이어지면 수급 부담 해석을 다시 봅니다"],
+      "interpretation": "12/28에는 반도체 주가와 기관 매수가 유지되는지 먼저 확인하세요.",
+      "wrongIf": ["통제법이 서명되지 않거나 예외가 넓게 정해지면 반도체 부담 해석을 다시 봅니다", "코스피가 5,223 아래로 마감하면 중립 해석을 버립니다", "연기금이 1월에도 순매수하면 수급 부담 해석을 다시 봅니다"],
       "terms": ["선반영"] }
   ]
 }

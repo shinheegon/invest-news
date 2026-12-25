@@ -1,21 +1,21 @@
 {
- "updatedAt": "2026-12-25T02:16:53+09:00",
+ "updatedAt": "2026-12-25T11:24:12+09:00",
  "briefingDate": "2026-12-25",
  "session": "AM",
  "note": "관측일=값이 실제로 찍힌 날, 발표일=통계가 공표된 날. 미갱신 지표는 추세·신호 계산에서 제외.",
- "staleCount": 3,
+ "staleCount": 1,
  "indicators": [
   {
    "name": "주식 공포·탐욕",
    "value": 40,
    "change": "",
-   "source": "https://en.macromicro.me/charts/80897/CNN-Fear-and-Greed-Index",
+   "source": "https://aktiencheck.de/en/artikel/angst-und-gier-index-heute-22-12-2026",
    "kind": "daily",
    "period": null,
    "observedAt": "2026-12-22",
    "releasedAt": null,
    "stale": true,
-   "staleReason": "이번 회차에 새 값을 확인하지 않음"
+   "staleReason": "12/24 값을 확인하지 못함"
   },
   {
    "name": "코스피",
@@ -43,60 +43,60 @@
   },
   {
    "name": "나스닥",
-   "value": "25,028.96",
-   "change": "+1.14%",
-   "source": "https://www.hankyung.com/article/2026122494136",
+   "value": "25,187.15",
+   "change": "+0.63%",
+   "source": "https://www.newspim.com/news/view/20261225000006",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-23",
+   "observedAt": "2026-12-24",
    "releasedAt": null,
    "stale": false,
    "staleReason": null
   },
   {
    "name": "S&P 500",
-   "value": "7,378.44",
-   "change": "+0.82%",
-   "source": "https://www.hankyung.com/article/2026122494136",
+   "value": "7,430.93",
+   "change": "+0.71%",
+   "source": "https://www.newspim.com/news/view/20261225000006",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-23",
+   "observedAt": "2026-12-24",
    "releasedAt": null,
    "stale": false,
    "staleReason": null
   },
   {
    "name": "다우존스",
-   "value": "50,106.46",
-   "change": "+0.65%",
-   "source": "https://www.hankyung.com/article/2026122494136",
+   "value": "50,539.15",
+   "change": "+0.86%",
+   "source": "https://www.newspim.com/news/view/20261225000006",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-23",
+   "observedAt": "2026-12-24",
    "releasedAt": null,
    "stale": false,
    "staleReason": null
   },
   {
    "name": "VIX",
-   "value": "15.68",
-   "change": "-9.63%",
-   "source": "https://stockmarketwatch.com/digest/2026-12-23",
+   "value": "14.83",
+   "change": "-5.4%",
+   "source": "https://pro.thestreet.com/stock-market-today/2026-12-24",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-23",
+   "observedAt": "2026-12-24",
    "releasedAt": null,
    "stale": false,
    "staleReason": null
   },
   {
    "name": "美 10년물",
-   "value": "5.02%",
-   "change": "+0.00",
-   "source": "https://cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "value": "5.03%",
+   "change": "+0.01",
+   "source": "https://pro.thestreet.com/stock-market-today/2026-12-24",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-23",
+   "observedAt": "2026-12-24",
    "releasedAt": null,
    "stale": false,
    "staleReason": null
@@ -115,15 +115,15 @@
   },
   {
    "name": "달러인덱스(DXY)",
-   "value": "106.13",
-   "change": "",
-   "source": "https://www.riotimesonline.com/gold-silver-precious-metals-tuesday-december-22-2026",
+   "value": "106.30",
+   "change": "장 초반 하락",
+   "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-22",
+   "observedAt": "2026-12-24",
    "releasedAt": null,
-   "stale": true,
-   "staleReason": "새 종가를 확인하지 못함"
+   "stale": false,
+   "staleReason": null
   },
   {
    "name": "원/달러",
@@ -187,15 +187,15 @@
   },
   {
    "name": "금(Gold)",
-   "value": "3,638.6",
-   "change": "+0.87%",
-   "source": "https://stockmarketwatch.com/digest/2026-12-23",
+   "value": "3,642.6",
+   "change": "+0.49%",
+   "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts",
    "kind": "daily",
    "period": null,
-   "observedAt": "2026-12-23",
+   "observedAt": "2026-12-24",
    "releasedAt": null,
-   "stale": true,
-   "staleReason": "12/24 값을 확인하지 못함"
+   "stale": false,
+   "staleReason": null
   }
  ]
 }
