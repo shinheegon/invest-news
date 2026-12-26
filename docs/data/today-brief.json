@@ -1,40 +1,42 @@
 {
-  "date": "2026-12-26", "session": "AM", "generatedAt": "2026-12-26T02:40:00+09:00",
-  "headline": "성탄 휴장으로 새 가격은 없고, 中이 美 칩 통제법에 강한 맞대응을 예고했습니다.",
+  "date": "2026-12-26", "session": "AM", "generatedAt": "2026-12-26T11:20:00+09:00",
+  "headline": "휴장으로 새 가격은 없고, 다음 주에는 배당락과 반도체 통제법 대응을 확인해야 합니다.",
   "sections": [
     { "key": "regime", "title": "경제 국면",
       "facts": [
         { "text": "美 11월 근원 PCE 물가는 1년 전보다 3.4% 올랐습니다(예상 3.3%).", "observedAt": "2026-12-23", "period": "11월", "source": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html", "sourceName": "CNBC" },
         { "text": "美 10년 만기 국채금리는 5.03%였습니다.", "observedAt": "2026-12-24", "source": "https://pro.thestreet.com/stock-market-today/2026-12-24", "sourceName": "TheStreet" },
-        { "text": "韓 12월 1~20일 수출은 약 789억달러로 1년 전보다 83.5% 늘었습니다(잠정).", "observedAt": "2026-12-21", "period": "12월 1~20일", "source": "https://mobile.newsis.com/view/NISX20261221_0003916905", "sourceName": "뉴시스" }
+        { "text": "韓 1~11월 무역흑자 증가분의 약 96%가 메모리반도체에서 나왔습니다(잠정).", "observedAt": "2026-12-24", "period": "1~11월", "source": "https://www.newsis.com/view/NISX20261224_0003923093", "sourceName": "뉴시스" }
       ],
-      "interpretation": "수출은 강하지만 물가와 금리가 높습니다. 좋은 지표와 부담 요인이 함께 있는 상태입니다.",
-      "wrongIf": ["다음 근원 PCE가 전년비 3.3% 아래로 내려갈 때", "월간 수출 증가세가 크게 꺾일 때"],
+      "interpretation": "수출은 강하지만 메모리에 크게 기대고 있고, 물가와 금리는 높습니다. 좋은 지표와 부담 요인이 함께 있습니다.",
+      "wrongIf": ["다음 근원 PCE가 전년비 3.3% 아래로 내려갈 때", "메모리를 뺀 무역수지가 흑자로 돌아설 때"],
       "terms": ["시장금리", "CPI"] },
     { "key": "flows", "title": "실제 수급",
       "facts": [
-        { "text": "12/24(직전 거래일) 코스피에서 기관은 15,421억원을 순매수했습니다. 12/21부터 4거래일 연속입니다.", "observedAt": "2026-12-24", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" },
+        { "text": "12/24 코스피에서 기관은 15,421억원을 순매수했습니다. 4거래일 연속입니다.", "observedAt": "2026-12-24", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" },
         { "text": "같은 날 외국인은 3,987억원, 개인은 11,889억원을 순매도했습니다.", "observedAt": "2026-12-24", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" },
-        { "text": "12/21~24 외국인 합계는 약 19,832억원 순매도입니다.", "observedAt": "2026-12-24", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" }
+        { "text": "12/21~24 외국인 합계는 약 19,832억원 순매도입니다.", "observedAt": "2026-12-24", "source": "https://m.stock.naver.com/domestic/index/KOSPI/total", "sourceName": "네이버 증권" },
+        { "text": "외국인의 코스피 시가총액 비중은 12/23 기준 37.27%로 약 8개월 만에 가장 낮다고 보도됐습니다.", "observedAt": "2026-12-23", "source": "https://www.fnnews.com/news/202612260839077637", "sourceName": "파이낸셜뉴스" }
       ],
-      "interpretation": "시장을 받친 쪽은 기관입니다. 외국인이 돌아왔다고 보기는 어렵습니다.",
-      "wrongIf": ["외국인이 여러 날 연속 크게 순매수할 때", "기관이 순매도로 바뀔 때"],
-      "terms": ["외국인·기관 수급"] },
+      "interpretation": "시장을 받친 쪽은 기관입니다. 외국인이 돌아왔다고 보기는 어렵습니다. 연말 배당을 노린 매수가 섞였을 수 있습니다.",
+      "wrongIf": ["외국인이 여러 날 연속 크게 순매수할 때", "배당락 뒤에도 기관 순매수가 이어지면 배당 목적이라는 해석을 버립니다"],
+      "terms": ["외국인·기관 수급", "시가총액"] },
     { "key": "earnings", "title": "기업 실적과 기대",
       "facts": [
-        { "text": "삼성전기는 부산 MLCC 라인에 8,000억원을 투자해 2028년 양산한다는 계획이 보도됐습니다.", "observedAt": "2026-12-25", "source": "https://www.hankyung.com/article/202612251927i", "sourceName": "한국경제" },
-        { "text": "대신증권은 하나마이크론 목표가를 57,000원에서 33,000원으로 낮추고 매수 의견은 유지했습니다(한 증권사 의견).", "observedAt": "2026-12-23", "source": "https://view.asiae.co.kr/article/2026122316354245598", "sourceName": "아시아경제" },
+        { "text": "삼성전기가 부산 MLCC 라인에 8,000억원을 투자해 2028년 양산한다는 계획이 보도됐습니다.", "observedAt": "2026-12-25", "source": "https://www.hankyung.com/article/202612251927i", "sourceName": "한국경제" },
+        { "text": "대신증권은 하나마이크론 목표가를 57,000원에서 33,000원으로 낮췄습니다(한 증권사 의견).", "observedAt": "2026-12-23", "source": "https://view.asiae.co.kr/article/2026122316354245598", "sourceName": "아시아경제" },
         { "text": "세보엠이씨는 875.5억원(매출의 12.23%) 배관공사 계약을 공시했습니다.", "observedAt": "2026-12-24", "source": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502182", "sourceName": "스페셜타임스" }
       ],
-      "interpretation": "투자와 수주는 이어지지만 아직 이익으로 확인된 것은 아닙니다. 목표가 하향은 반도체 기대가 낮아진 면을 보여줍니다.",
-      "wrongIf": ["메모리 고정거래가격이 오르거나 유지될 때", "공시한 계약이나 투자 계획이 정정·취소될 때"],
+      "interpretation": "투자와 수주는 이어지지만 아직 이익으로 확인된 것은 아닙니다. 기대만으로 오른 종목은 따로 봐야 합니다.",
+      "wrongIf": ["공시한 계약이나 투자 계획이 정정·취소될 때", "다음 실적이 시장 기대에 크게 못 미칠 때"],
       "terms": ["영업이익", "선반영"] },
     { "key": "next", "title": "다음에 확인할 조건",
       "facts": [
-        { "text": "中 외교부는 美 반도체 수출통제법이 발효되면 강하게 맞대응하겠다고 밝혔습니다.", "observedAt": "2026-12-25", "source": "https://www.newsis.com/view/NISX20261225_0003924112", "sourceName": "뉴시스" },
-        { "text": "이란군은 호르무즈에서 유조선 3척이 기뢰에 부딪혔다고 주장했으나 독립 확인은 없습니다.", "observedAt": "2026-12-25", "source": "https://www.newsis.com/view/NISX20261225_0003924056", "sourceName": "뉴시스" }
+        { "text": "12/28은 배당 관련 매매 마감, 12/29는 삼성전자 등의 배당락일입니다.", "observedAt": "2026-12-26", "source": "https://www.hankyung.com/article/202612252526i", "sourceName": "한국경제" },
+        { "text": "FOMC 의사록이 현지 30일 공개됩니다.", "observedAt": "2026-12-25", "source": "https://view.asiae.co.kr/article/2026122411135747930", "sourceName": "아시아경제" },
+        { "text": "中 외교부는 美 반도체 수출통제법이 발효되면 강하게 맞대응하겠다고 밝혔습니다.", "observedAt": "2026-12-25", "source": "https://www.newsis.com/view/NISX20261225_0003924112", "sourceName": "뉴시스" }
       ],
-      "interpretation": "12/28에는 반도체 주가, 기관 매수, 유가를 먼저 확인하세요.",
+      "interpretation": "12/28에는 반도체 주가와 기관 매수를 먼저 확인하세요. 배당락일의 하락은 배당 효과를 감안해 봐야 합니다.",
       "wrongIf": ["통제법이 서명되지 않거나 예외가 넓게 정해지면 반도체 부담 해석을 다시 봅니다", "코스피가 5,223 아래로 마감하면 중립 해석을 버립니다", "유조선 피해가 확인되고 유가가 급등하면 물가·환율 해석을 다시 봅니다"],
       "terms": ["선반영"] }
   ]

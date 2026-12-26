@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:17:26+09:00",
+ "updatedAt": "2026-12-26T11:14:30+09:00",
  "asOf": "2026-12-26",
  "rule": {
   "base": "포착 이후 첫 거래 종가(오전 포착=포착일 종가, 오후·회차 미상·휴장일 포착=다음 거래일 종가)",
@@ -43863,7 +43863,7 @@
    "type": "discovery",
    "theme": "반도체소재/장비",
    "flagDate": "2026-12-26",
-   "session": "AM",
+   "session": null,
    "legacy": {
     "flagPrice": null,
     "checks": {},
